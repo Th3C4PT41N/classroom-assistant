@@ -1,0 +1,662 @@
+[
+  {
+    "unit": 1,
+    "theme": "Unit 1: Personal Relations",
+    "weeks": [
+      {
+        "week_number": 1,
+        "lessons": [
+          {
+            "lesson_id": "cc_w1_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w1_l2",
+            "title": "Grammar: Verb to be; subject pronouns",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w1_l3",
+            "title": "Functions: Introducing self & others; greeting",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 2,
+        "lessons": [
+          {
+            "lesson_id": "cc_w2_l1",
+            "title": "Vocabulary: Countries, nationalities, languages & family",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w2_l2",
+            "title": "Grammar: Possessive adjectives",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w2_l3",
+            "title": "Reading: Reading for specific information",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 3,
+        "lessons": [
+          {
+            "lesson_id": "cc_w3_l1",
+            "title": "Grammar: Wh-questions",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w3_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w3_l3",
+            "title": "Writing: A short text following a model",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "theme": "Unit 2: Education",
+    "weeks": [
+      {
+        "week_number": 4,
+        "lessons": [
+          {
+            "lesson_id": "cc_w4_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w4_l2",
+            "title": "Grammar: Possessive case; simple present",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w4_l3",
+            "title": "Functions: Exchanging personal information; timetables",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 5,
+        "lessons": [
+          {
+            "lesson_id": "cc_w5_l1",
+            "title": "Vocabulary: Classroom objects, occupations, subjects",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w5_l2",
+            "title": "Grammar: Prepositions of time",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w5_l3",
+            "title": "Reading: Predicting; reference; scanning & skimming",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 6,
+        "lessons": [
+          {
+            "lesson_id": "cc_w6_l1",
+            "title": "Grammar: Frequency adverbs",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w6_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w6_l3",
+            "title": "Writing: Short texts following a model",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "theme": "Unit 3: Food",
+    "weeks": [
+      {
+        "week_number": 7,
+        "lessons": [
+          {
+            "lesson_id": "cc_w7_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w7_l2",
+            "title": "Grammar: Intensifiers: some, any, a lot",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w7_l3",
+            "title": "Functions: Ordering a meal; inviting, accepting, declining",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 8,
+        "lessons": [
+          {
+            "lesson_id": "cc_w8_l1",
+            "title": "Vocabulary: Food items & containers",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w8_l2",
+            "title": "Grammar: Quantifiers: much, many",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w8_l3",
+            "title": "Reading: Menus; predicting; understanding a process",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 9,
+        "lessons": [
+          {
+            "lesson_id": "cc_w9_l1",
+            "title": "Grammar: A few, a little",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w9_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w9_l3",
+            "title": "Writing: Describing a process; paragraph from cues",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "theme": "Unit 4: Shopping",
+    "weeks": [
+      {
+        "week_number": 10,
+        "lessons": [
+          {
+            "lesson_id": "cc_w10_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w10_l2",
+            "title": "Grammar: Comparatives",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w10_l3",
+            "title": "Functions: Asking about prices; preferences; comparisons",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 11,
+        "lessons": [
+          {
+            "lesson_id": "cc_w11_l1",
+            "title": "Vocabulary: Shopping places, clothes, colours",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w11_l2",
+            "title": "Grammar: Demonstratives",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w11_l3",
+            "title": "Reading: Main idea; meaning from context; reading ads",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 12,
+        "lessons": [
+          {
+            "lesson_id": "cc_w12_l1",
+            "title": "Grammar: Present continuous",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w12_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w12_l3",
+            "title": "Writing: Capitalisation; scrambled sentences",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "theme": "Unit 5: Recreation",
+    "weeks": [
+      {
+        "week_number": 13,
+        "lessons": [
+          {
+            "lesson_id": "cc_w13_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w13_l2",
+            "title": "Grammar: Comparatives & superlatives",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w13_l3",
+            "title": "Functions: Likes & dislikes; invitations; opinions",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 14,
+        "lessons": [
+          {
+            "lesson_id": "cc_w14_l1",
+            "title": "Vocabulary: Recreation activities: outdoors & indoors",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w14_l2",
+            "title": "Grammar: Future: present continuous",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w14_l3",
+            "title": "Reading: Cohesive devices; newspaper listings & brochures",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 15,
+        "lessons": [
+          {
+            "lesson_id": "cc_w15_l1",
+            "title": "Grammar: Future: going to, will",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w15_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w15_l3",
+            "title": "Writing: Capitalisation; a text from interview notes",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "theme": "Unit 6: Health & Welfare",
+    "weeks": [
+      {
+        "week_number": 16,
+        "lessons": [
+          {
+            "lesson_id": "cc_w16_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w16_l2",
+            "title": "Grammar: Modals: can, may, must, have to",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w16_l3",
+            "title": "Functions: Making suggestions; asking permission; ability",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 17,
+        "lessons": [
+          {
+            "lesson_id": "cc_w17_l1",
+            "title": "Vocabulary: Parts of the body, health problems, medications",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w17_l2",
+            "title": "Grammar: If + imperative",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w17_l3",
+            "title": "Reading: Medical labels; deducing meaning; statistics",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 18,
+        "lessons": [
+          {
+            "lesson_id": "cc_w18_l1",
+            "title": "Grammar: Conjunctions: and, but, so, because",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w18_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w18_l3",
+            "title": "Writing: Scrambled words & sentences; a short letter",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "theme": "Unit 7: The Arts",
+    "weeks": [
+      {
+        "week_number": 19,
+        "lessons": [
+          {
+            "lesson_id": "cc_w19_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w19_l2",
+            "title": "Grammar: Simple past: regular verbs",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w19_l3",
+            "title": "Functions: Describing past events; talking about art forms",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 20,
+        "lessons": [
+          {
+            "lesson_id": "cc_w20_l1",
+            "title": "Vocabulary: Art forms: music, cinema, painting",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w20_l2",
+            "title": "Grammar: Simple past: irregular verbs",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w20_l3",
+            "title": "Reading: Answering factual questions; scanning",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 21,
+        "lessons": [
+          {
+            "lesson_id": "cc_w21_l1",
+            "title": "Grammar: Wh-questions in the past",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w21_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w21_l3",
+            "title": "Writing: Copying a short text; writing a biography",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "theme": "Unit 8: Science & Technology",
+    "weeks": [
+      {
+        "week_number": 22,
+        "lessons": [
+          {
+            "lesson_id": "cc_w22_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w22_l2",
+            "title": "Grammar: Question tags",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w22_l3",
+            "title": "Functions: Giving & eliciting information about past events",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 23,
+        "lessons": [
+          {
+            "lesson_id": "cc_w23_l1",
+            "title": "Vocabulary: Science & technology, computers",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w23_l2",
+            "title": "Grammar: Reflexive pronouns",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w23_l3",
+            "title": "Reading: Scanning & skimming; inferring; acronyms",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 24,
+        "lessons": [
+          {
+            "lesson_id": "cc_w24_l1",
+            "title": "Grammar: Past continuous vs simple past",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w24_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w24_l3",
+            "title": "Writing: A bio sketch; short e-mail messages",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "theme": "Unit 9: Environment & Ecology",
+    "weeks": [
+      {
+        "week_number": 25,
+        "lessons": [
+          {
+            "lesson_id": "cc_w25_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w25_l2",
+            "title": "Grammar: Present perfect with yet, already",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w25_l3",
+            "title": "Functions: Talking about environmental issues; possibility",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 26,
+        "lessons": [
+          {
+            "lesson_id": "cc_w26_l1",
+            "title": "Vocabulary: Environment: pollution, deforestation",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w26_l2",
+            "title": "Grammar: Present perfect with ever, never",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w26_l3",
+            "title": "Reading: Cause & effect; main idea; deducing meaning",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 27,
+        "lessons": [
+          {
+            "lesson_id": "cc_w27_l1",
+            "title": "Grammar: Present perfect vs simple past; may=could",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w27_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w27_l3",
+            "title": "Writing: Reviewing & rewriting; a formal letter",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "theme": "Unit 10: Economy",
+    "weeks": [
+      {
+        "week_number": 28,
+        "lessons": [
+          {
+            "lesson_id": "cc_w28_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "cc_w28_l2",
+            "title": "Grammar: Review of tenses (present)",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w28_l3",
+            "title": "Functions: Rehearsed oral presentation; giving directions",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 29,
+        "lessons": [
+          {
+            "lesson_id": "cc_w29_l1",
+            "title": "Vocabulary: Economy: money, banking, agriculture",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "cc_w29_l2",
+            "title": "Grammar: Review of tenses (past & future)",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w29_l3",
+            "title": "Reading: Deducing meaning; interpreting graphs",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 30,
+        "lessons": [
+          {
+            "lesson_id": "cc_w30_l1",
+            "title": "Grammar: Comparatives & superlatives",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "cc_w30_l2",
+            "title": "Flex Slot (Grammar Review or Culture)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "cc_w30_l3",
+            "title": "Writing: Completing sentences; short messages",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  }
+]

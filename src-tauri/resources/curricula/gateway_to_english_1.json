@@ -1,0 +1,562 @@
+[
+  {
+    "unit": 1,
+    "theme": "Unit 1: Our Cultural Heritage",
+    "weeks": [
+      {
+        "week_number": 1,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w1_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w1_l2",
+            "title": "Vocabulary: Cultural heritage",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w1_l3",
+            "title": "Listening: A chat (predicting, inferring)",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w1_l4",
+            "title": "Functions: Expressing beliefs & opinions",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 2,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w2_l1",
+            "title": "Reading: A brief history of Morocco",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w2_l2",
+            "title": "Grammar: Simple past; definite & indefinite articles",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w2_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w2_l4",
+            "title": "Writing: Punctuation & capitalisation; an e-mail",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "theme": "Unit 2: Education",
+    "weeks": [
+      {
+        "week_number": 3,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w3_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w3_l2",
+            "title": "Vocabulary: Education & exams",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w3_l3",
+            "title": "Listening: An audio chat on the net",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w3_l4",
+            "title": "Functions: Asking for & giving advice",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 4,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w4_l1",
+            "title": "Reading: Illiteracy & schooling",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w4_l2",
+            "title": "Grammar: Simple past vs past continuous; used to",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w4_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w4_l4",
+            "title": "Writing: Brainstorming & outlining",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "theme": "Unit 3: Media",
+    "weeks": [
+      {
+        "week_number": 5,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w5_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w5_l2",
+            "title": "Vocabulary: Media & categorising",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w5_l3",
+            "title": "Listening: Reality TV",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w5_l4",
+            "title": "Functions: Expressing surprise & interest",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 6,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w6_l1",
+            "title": "Reading: TV, the Internet & newspapers",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w6_l2",
+            "title": "Grammar: Present perfect simple & continuous",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w6_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w6_l4",
+            "title": "Writing: A personal letter",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "theme": "Unit 4: Leisure & Entertainment",
+    "weeks": [
+      {
+        "week_number": 7,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w7_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w7_l2",
+            "title": "Vocabulary: Leisure & entertainment",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w7_l3",
+            "title": "Listening: Entertainment in China",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w7_l4",
+            "title": "Functions: Expressing feelings & emotions",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 8,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w8_l1",
+            "title": "Reading: The Empty Orchestra",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w8_l2",
+            "title": "Grammar: too & enough; future; prepositions",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w8_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w8_l4",
+            "title": "Writing: An e-mail (correct format)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "theme": "Unit 5: Celebrations",
+    "weeks": [
+      {
+        "week_number": 9,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w9_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w9_l2",
+            "title": "Vocabulary: Celebrations & festivals",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w9_l3",
+            "title": "Listening: Radio programme on celebrations",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w9_l4",
+            "title": "Functions: Expressing promises",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 10,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w10_l1",
+            "title": "Reading: The Imilchil Festival",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w10_l2",
+            "title": "Grammar: Relative pronouns; the passive voice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w10_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w10_l4",
+            "title": "Writing: An article (outline & draft)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "theme": "Unit 6: Health & Welfare",
+    "weeks": [
+      {
+        "week_number": 11,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w11_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w11_l2",
+            "title": "Vocabulary: Health & welfare, collocations",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w11_l3",
+            "title": "Listening: Health talk (note-taking)",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w11_l4",
+            "title": "Functions: Expressing & responding to complaints",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 12,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w12_l1",
+            "title": "Reading: Child health & obesity",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w12_l2",
+            "title": "Grammar: Conditionals 0 & 1; modal auxiliaries",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w12_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w12_l4",
+            "title": "Writing: A personal letter about healthy habits",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "theme": "Unit 7: Ecology",
+    "weeks": [
+      {
+        "week_number": 13,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w13_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w13_l2",
+            "title": "Vocabulary: Ecology & word derivation",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w13_l3",
+            "title": "Listening: Saving fish species",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w13_l4",
+            "title": "Functions: Expressing hopes & wishes",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 14,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w14_l1",
+            "title": "Reading: Ecology problems",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w14_l2",
+            "title": "Grammar: Conditional type 2; hope vs wish",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w14_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w14_l4",
+            "title": "Writing: A formal letter",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "theme": "Unit 8: Society & Social Problems",
+    "weeks": [
+      {
+        "week_number": 15,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w15_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w15_l2",
+            "title": "Vocabulary: Social problems",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w15_l3",
+            "title": "Listening: Solving some social problems",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w15_l4",
+            "title": "Functions: Making suggestions",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 16,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w16_l1",
+            "title": "Reading: Street children",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w16_l2",
+            "title": "Grammar: Reported speech 1; phrasal verbs 1; reflexive pronouns",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w16_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w16_l4",
+            "title": "Writing: An article",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "theme": "Unit 9: Human Rights",
+    "weeks": [
+      {
+        "week_number": 17,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w17_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w17_l2",
+            "title": "Vocabulary: Human & child rights; suffixes",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w17_l3",
+            "title": "Listening: The right to be a child",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w17_l4",
+            "title": "Functions: Apologising",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 18,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w18_l1",
+            "title": "Reading: Trafficked people: Questions and answers",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w18_l2",
+            "title": "Grammar: Phrasal verbs 2",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w18_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w18_l4",
+            "title": "Writing: A report on child rights violated",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "theme": "Unit 10: Travel",
+    "weeks": [
+      {
+        "week_number": 19,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w19_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "1bac_w19_l2",
+            "title": "Vocabulary: Travel; guessing meaning",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "1bac_w19_l3",
+            "title": "Listening: Promoting rural tourism in Morocco",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "1bac_w19_l4",
+            "title": "Functions: Expressing possibility",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 20,
+        "lessons": [
+          {
+            "lesson_id": "1bac_w20_l1",
+            "title": "Reading: The future of travel",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "1bac_w20_l2",
+            "title": "Grammar: Reported speech 2",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "1bac_w20_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "1bac_w20_l4",
+            "title": "Writing: A biography",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  }
+]

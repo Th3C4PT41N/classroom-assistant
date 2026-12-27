@@ -1,0 +1,52 @@
+# Dependencies & frontend builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri build outputs
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Databases & backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backups/
+
+# Exports / potential student data
+*.csv
+*.xlsx
+*.xls
+
+# Packaged installers & binaries
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+
+# Environment, secrets & signing keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.sig
+
+# Logs & OS/editor noise
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json

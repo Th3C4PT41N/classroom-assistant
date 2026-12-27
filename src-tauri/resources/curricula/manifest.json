@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "textbooks": [
+    {
+      "id": "almassar",
+      "title": "Al Massar",
+      "grade": "common_core",
+      "default_sessions_per_week": 3,
+      "file": "almassar_planning_detailed.json"
+    },
+    {
+      "id": "outlook",
+      "title": "Outlook",
+      "grade": "common_core",
+      "default_sessions_per_week": 3,
+      "file": "outlook_planning_detailed.json"
+    },
+    {
+      "id": "visa_to_the_world",
+      "title": "Visa to the World",
+      "grade": "common_core",
+      "default_sessions_per_week": 3,
+      "file": "visa_to_the_world_planning.json"
+    },
+    {
+      "id": "gateway_1",
+      "title": "Gateway to English 1",
+      "grade": "1st_bac",
+      "default_sessions_per_week": 4,
+      "file": "gateway_to_english_1.json"
+    },
+    {
+      "id": "ticket_1",
+      "title": "Ticket to English 1",
+      "grade": "1st_bac",
+      "default_sessions_per_week": 4,
+      "file": "ticket1_planning_detailed.json"
+    },
+    {
+      "id": "gateway_2",
+      "title": "Gateway to English 2",
+      "grade": "2nd_bac",
+      "default_sessions_per_week": 4,
+      "file": "gateway_to_english_2.json"
+    },
+    {
+      "id": "ticket_2",
+      "title": "Ticket to English 2",
+      "grade": "2nd_bac",
+      "default_sessions_per_week": 4,
+      "file": "ticket2_planning_detailed.json"
+    }
+  ]
+}

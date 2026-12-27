@@ -1,0 +1,562 @@
+[
+  {
+    "unit": 1,
+    "theme": "Unit 1: The Gifts of Youth",
+    "weeks": [
+      {
+        "week_number": 1,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w1_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w1_l2",
+            "title": "Vocabulary: Qualities of youth, talent",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w1_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w1_l4",
+            "title": "Functions: Expressing opinions, agreeing",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 2,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w2_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w2_l2",
+            "title": "Grammar: Infinitive & gerund",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w2_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w2_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "theme": "Unit 2: Humor",
+    "weeks": [
+      {
+        "week_number": 3,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w4_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w4_l2",
+            "title": "Vocabulary: Humor lexis, positive/negative emotions",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w4_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w4_l4",
+            "title": "Functions: Expressing lack of understanding, requests",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 4,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w5_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w5_l2",
+            "title": "Grammar: Modals (present and past)",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w5_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w5_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "theme": "Unit 3: Formal, Informal & Non-formal Education",
+    "weeks": [
+      {
+        "week_number": 5,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w7_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w7_l2",
+            "title": "Vocabulary: Types of education, literacy",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w7_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w7_l4",
+            "title": "Functions: Expressing purpose",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 6,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w8_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w8_l2",
+            "title": "Grammar: Past perfect",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w8_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w8_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "theme": "Unit 4: Sustainable Development",
+    "weeks": [
+      {
+        "week_number": 7,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w10_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w10_l2",
+            "title": "Vocabulary: Social, economic issues, renewable energy",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w10_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w10_l4",
+            "title": "Functions: Expressing cause & effect",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 8,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w11_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w11_l2",
+            "title": "Grammar: Future perfect",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w11_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w11_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "theme": "Unit 5: Women and Power",
+    "weeks": [
+      {
+        "week_number": 9,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w13_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w13_l2",
+            "title": "Vocabulary: Women's roles, emancipation",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w13_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w13_l4",
+            "title": "Functions: Expressing addition & concession",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 10,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w14_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w14_l2",
+            "title": "Grammar: Passive voice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w14_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w14_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "theme": "Unit 6: Cultural Values",
+    "weeks": [
+      {
+        "week_number": 11,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w16_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w16_l2",
+            "title": "Vocabulary: Values, cultural diversity",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w16_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w16_l4",
+            "title": "Functions: Defining, complaining & apologising",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 12,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w17_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w17_l2",
+            "title": "Grammar: Phrasal verbs",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w17_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w17_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "theme": "Unit 7: Citizenship",
+    "weeks": [
+      {
+        "week_number": 13,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w19_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w19_l2",
+            "title": "Vocabulary: Rights, volunteering, lobbying",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w19_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w19_l4",
+            "title": "Functions: Asking for and giving advice",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 14,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w20_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w20_l2",
+            "title": "Grammar: Reported speech",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w20_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w20_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "theme": "Unit 8: International Organisations",
+    "weeks": [
+      {
+        "week_number": 15,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w22_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w22_l2",
+            "title": "Vocabulary: Acronyms, charter, diplomacy",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w22_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w22_l4",
+            "title": "Functions: Responding to good and bad news",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 16,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w23_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w23_l2",
+            "title": "Grammar: Linking words",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w23_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w23_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "theme": "Unit 9: Advances in Science & Technology",
+    "weeks": [
+      {
+        "week_number": 17,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w25_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w25_l2",
+            "title": "Vocabulary: Branches of science, prefixes",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w25_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w25_l4",
+            "title": "Functions: Expressing certainty & uncertainty",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 18,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w26_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w26_l2",
+            "title": "Grammar: Conditional type 3, wish/if only",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w26_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w26_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "theme": "Unit 10: Brain Drain",
+    "weeks": [
+      {
+        "week_number": 19,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w28_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "ticket2_w28_l2",
+            "title": "Vocabulary: Skilled workers, low pay",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "ticket2_w28_l3",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "ticket2_w28_l4",
+            "title": "Functions: Expressing regret",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 20,
+        "lessons": [
+          {
+            "lesson_id": "ticket2_w29_l1",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "ticket2_w29_l2",
+            "title": "Grammar: Relative clauses",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "ticket2_w29_l3",
+            "title": "Grammar Practice / Language Check",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "ticket2_w29_l4",
+            "title": "Writing (Drafting)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  }
+]

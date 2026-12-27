@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-main: var(--bg-main);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+}
+
+:root {
+  /* Active theme tokens (default: Obsidian Bento) */
+  --bg-main: #0A0A0D;
+  --bg-surface: #131418;
+  --bg-elevated: #1B1D23;
+  --text-main: #F5F6FA;
+  --text-muted: #8B90A0;
+  --accent: #639BFF;
+  --border: rgba(255, 255, 255, 0.08);
+
+  /* Protected Semantic Status Colors (Invariant #4 — theme-independent) */
+  --status-good: #22c55e;
+  --status-good-border: #86efac;
+  --status-noisy: #eab308;
+  --status-noisy-border: #fef08a;
+  --status-misbehavior: #ef4444;
+  --status-misbehavior-border: #fca5a5;
+  --status-disinterest: #000000;
+  --status-disinterest-border: #ffffff;
+  --status-task: #a855f7;
+  --status-task-border: #d8b4fe;
+
+  /* Protected Attendance Status Colors */
+  --attendance-present: #22c55e;
+  --attendance-late: #f59e0b;
+  --attendance-absent: #ef4444;
+  --attendance-excused: #3b82f6;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+}
+
+/* Protected semantic marker helper classes */
+.status-marker-good {
+  background-color: var(--status-good);
+  border: 2px solid var(--status-good-border);
+  color: #052e16;
+}
+.status-marker-noisy {
+  background-color: var(--status-noisy);
+  border: 2px solid var(--status-noisy-border);
+  color: #422006;
+}
+.status-marker-misbehavior {
+  background-color: var(--status-misbehavior);
+  border: 2px solid var(--status-misbehavior-border);
+  color: #fef2f2;
+}
+.status-marker-disinterest {
+  background-color: var(--status-disinterest);
+  border: 2px solid var(--status-disinterest-border);
+  color: #f8fafc;
+}
+.status-marker-task {
+  background-color: var(--status-task);
+  border: 2px solid var(--status-task-border);
+  color: #faf5ff;
+}
+
+/* Protected Attendance Badges (theme-independent) */
+.attendance-badge-present {
+  background-color: var(--attendance-present);
+  border: 1.5px solid #86efac;
+  color: #052e16;
+}
+.attendance-badge-late {
+  background-color: var(--attendance-late);
+  border: 1.5px solid #fde68a;
+  color: #451a03;
+}
+.attendance-badge-absent {
+  background-color: var(--attendance-absent);
+  border: 1.5px solid #fca5a5;
+  color: #fef2f2;
+}
+
+/* Warning alert styling using fixed high-contrast semantic amber/red */
+.wcag-warning-banner {
+  background-color: rgba(245, 158, 11, 0.14);
+  border: 1px solid #f59e0b;
+  color: var(--text-main);
+}
+.wcag-pass-badge {
+  background-color: rgba(34, 197, 94, 0.16);
+  border: 1px solid #22c55e;
+  color: var(--text-main);
+}
+
+@keyframes picker-reveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(12px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-picker-reveal {
+  animation: picker-reveal 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Obsidian Bento reusable surface & control utilities */
+.bento-card {
+  border-radius: 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.segmented-track {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.75rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  padding: 0.25rem;
+  gap: 0.25rem;
+}
+
+.segmented-pill-active {
+  background-color: var(--text-main);
+  color: var(--bg-main);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+.calendar-hatched {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 4px,
+    var(--border) 4px,
+    var(--border) 5px
+  );
+}
+
+/* Subtle theme-aware scrollbars */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--bg-elevated);
+}

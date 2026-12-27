@@ -1,0 +1,562 @@
+[
+  {
+    "unit": 1,
+    "theme": "Unit 1: Formal, Informal & Non-formal Education",
+    "weeks": [
+      {
+        "week_number": 1,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w1_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w1_l2",
+            "title": "Vocabulary: Education vocab & linking words",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w1_l3",
+            "title": "Listening: Listen for specific content, infer meaning",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w1_l4",
+            "title": "Functions: Talking about forms of education; requests",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 2,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w2_l1",
+            "title": "Reading: Predict main idea, survey the text",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w2_l2",
+            "title": "Grammar: Infinitive & gerund",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w2_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w2_l4",
+            "title": "Writing: A paragraph using cohesive devices",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "theme": "Unit 2: Cultural Issues & Values",
+    "weeks": [
+      {
+        "week_number": 3,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w3_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w3_l2",
+            "title": "Vocabulary: Cultural values & compound adjectives",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w3_l3",
+            "title": "Listening: Predict topic, listen for specific content",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w3_l4",
+            "title": "Functions: Expressing lack of understanding; clarification",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 4,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w4_l1",
+            "title": "Reading: Read for main idea, order ideas",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w4_l2",
+            "title": "Grammar: Past perfect; linking words",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w4_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w4_l4",
+            "title": "Writing: Describe a process & narrate events",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "theme": "Unit 3: Gifts of Youth",
+    "weeks": [
+      {
+        "week_number": 5,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w5_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w5_l2",
+            "title": "Vocabulary: Youth & talent; idiomatic expressions",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w5_l3",
+            "title": "Listening: Check information, explain from context",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w5_l4",
+            "title": "Functions: Making and responding to complaints",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 6,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w6_l1",
+            "title": "Reading: Read a poem & infer meaning",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w6_l2",
+            "title": "Grammar: Phrasal verbs",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w6_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w6_l4",
+            "title": "Writing: An email using cause & effect",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "theme": "Unit 4: Women and Power",
+    "weeks": [
+      {
+        "week_number": 7,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w7_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w7_l2",
+            "title": "Vocabulary: Women's roles; suffixes & prefixes",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w7_l3",
+            "title": "Listening: Listen for specific information, interpret",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w7_l4",
+            "title": "Functions: Making and responding to apologies",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 8,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w8_l1",
+            "title": "Reading: Question & survey the text, infer",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w8_l2",
+            "title": "Grammar: Passive voice (all tenses & modals)",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w8_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w8_l4",
+            "title": "Writing: Process writing: an argumentative essay",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "theme": "Unit 5: Advances in Science & Technology",
+    "weeks": [
+      {
+        "week_number": 9,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w9_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w9_l2",
+            "title": "Vocabulary: Science & technology; data language",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w9_l3",
+            "title": "Listening: Listen for main idea, discuss ideas",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w9_l4",
+            "title": "Functions: Expressing and responding to opinions",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 10,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w10_l1",
+            "title": "Reading: Read for specific information, notes",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w10_l2",
+            "title": "Grammar: Future perfect",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w10_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w10_l4",
+            "title": "Writing: A descriptive essay",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "theme": "Unit 6: Humour",
+    "weeks": [
+      {
+        "week_number": 11,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w11_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w11_l2",
+            "title": "Vocabulary: Humour; collocations with make & do",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w11_l3",
+            "title": "Listening: Guess the topic, specific information",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w11_l4",
+            "title": "Functions: Expressing agreement & disagreement",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 12,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w12_l1",
+            "title": "Reading: Question & survey content, interpret",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w12_l2",
+            "title": "Grammar: Conditional type 3",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w12_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w12_l4",
+            "title": "Writing: An informal letter (supporting arguments)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "theme": "Unit 7: Citizenship",
+    "weeks": [
+      {
+        "week_number": 13,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w13_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w13_l2",
+            "title": "Vocabulary: Citizenship; idiomatic expressions",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w13_l3",
+            "title": "Listening: Predict main idea, specify attitude",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w13_l4",
+            "title": "Functions: Expressing regret",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 14,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w14_l1",
+            "title": "Reading: Survey the text for main idea, paraphrase",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w14_l2",
+            "title": "Grammar: Reported speech; if only / wish in the past",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w14_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w14_l4",
+            "title": "Writing: Argumentative essay (informal letter format)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "theme": "Unit 8: Brain Drain",
+    "weeks": [
+      {
+        "week_number": 15,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w15_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w15_l2",
+            "title": "Vocabulary: Brain drain; metaphors & similes",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w15_l3",
+            "title": "Listening: Guess the topic, relate to personal experience",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w15_l4",
+            "title": "Functions: Giving and asking for advice",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 16,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w16_l1",
+            "title": "Reading: Identify topic sentences, make inferences",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w16_l2",
+            "title": "Grammar: Restrictive & non-restrictive relative clauses",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w16_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w16_l4",
+            "title": "Writing: A formal letter with cause and effect",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "theme": "Unit 9: Sustainable Development",
+    "weeks": [
+      {
+        "week_number": 17,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w17_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w17_l2",
+            "title": "Vocabulary: Sustainable development; action-plan",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w17_l3",
+            "title": "Listening: Interpret title, listen for detail",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w17_l4",
+            "title": "Functions: Expressing certainty & uncertainty",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 18,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w18_l1",
+            "title": "Reading: Match paragraphs, relate to experience",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w18_l2",
+            "title": "Grammar: Modals: present, past and passive",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w18_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w18_l4",
+            "title": "Writing: A film review; a report on an action plan",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "theme": "Unit 10: International Organisations",
+    "weeks": [
+      {
+        "week_number": 19,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w19_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "2bac_w19_l2",
+            "title": "Vocabulary: International organisations; prefixes",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "2bac_w19_l3",
+            "title": "Listening: Guess the topic, infer word meaning",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "2bac_w19_l4",
+            "title": "Functions: Responding to good and bad news",
+            "type": "Functions"
+          }
+        ]
+      },
+      {
+        "week_number": 20,
+        "lessons": [
+          {
+            "lesson_id": "2bac_w20_l1",
+            "title": "Reading: Predict & survey content, infer meaning",
+            "type": "Reading"
+          },
+          {
+            "lesson_id": "2bac_w20_l2",
+            "title": "Grammar: More about phrasal verbs",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "2bac_w20_l3",
+            "title": "Flex slot (Culture / Learner Training)",
+            "type": "Flex"
+          },
+          {
+            "lesson_id": "2bac_w20_l4",
+            "title": "Writing: Writing about similarities (comparison/contrast)",
+            "type": "Writing"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "unit": 1,
+    "theme": "Unit 1: Personal Relations",
+    "weeks": [
+      {
+        "week_number": 1,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w1_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w1_l2",
+            "title": "Vocabulary: Classroom objects, numbers, family",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w1_l3",
+            "title": "Grammar: Verb to be, demonstratives, wh-questions",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 2,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w2_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w2_l2",
+            "title": "Functions: Introduce self & others",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w2_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 3,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w3_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w3_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w3_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "theme": "Unit 2: Technology",
+    "weeks": [
+      {
+        "week_number": 4,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w4_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w4_l2",
+            "title": "Vocabulary: Technology items, furniture",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w4_l3",
+            "title": "Grammar: Have got, there is/are, plurals",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 5,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w5_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w5_l2",
+            "title": "Functions: Talk about possessions, describe home",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w5_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 6,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w6_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w6_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w6_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "theme": "Unit 3: Entertainment",
+    "weeks": [
+      {
+        "week_number": 7,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w7_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w7_l2",
+            "title": "Vocabulary: Numbers, months, birthdays",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w7_l3",
+            "title": "Grammar: Present progressive, going to",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 8,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w8_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w8_l2",
+            "title": "Functions: Talk about celebrations & future plans",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w8_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 9,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w9_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w9_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w9_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "theme": "Unit 4: Economy and Education",
+    "weeks": [
+      {
+        "week_number": 10,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w10_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w10_l2",
+            "title": "Vocabulary: Occupations, country facts",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w10_l3",
+            "title": "Grammar: Simple present, possessives, prepositions",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 11,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w11_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w11_l2",
+            "title": "Functions: Opinions on jobs, directions",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w11_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 12,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w12_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w12_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w12_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "theme": "Unit 5: Recreation, Sports and Education",
+    "weeks": [
+      {
+        "week_number": 13,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w13_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w13_l2",
+            "title": "Vocabulary: Sports collocations",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w13_l3",
+            "title": "Grammar: Simple present + frequency, comparatives",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 14,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w14_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w14_l2",
+            "title": "Functions: Give opinions, compare sports",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w14_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 15,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w15_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w15_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w15_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "theme": "Unit 6: Food and Holidays",
+    "weeks": [
+      {
+        "week_number": 16,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w16_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w16_l2",
+            "title": "Vocabulary: Food items, vegetables, fruit",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w16_l3",
+            "title": "Grammar: Simple past, modals, quantifiers",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 17,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w17_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w17_l2",
+            "title": "Functions: Likes & dislikes, talk about food",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w17_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 18,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w18_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w18_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w18_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "theme": "Unit 7: Shopping",
+    "weeks": [
+      {
+        "week_number": 19,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w19_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w19_l2",
+            "title": "Vocabulary: Colors, clothes",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w19_l3",
+            "title": "Grammar: Will future, simple past, exclamations",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 20,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w20_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w20_l2",
+            "title": "Functions: Future activities, shopping expressions",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w20_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 21,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w21_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w21_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w21_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "theme": "Unit 8: Arts and Education",
+    "weeks": [
+      {
+        "week_number": 22,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w22_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w22_l2",
+            "title": "Vocabulary: Types of entertainment, music",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w22_l3",
+            "title": "Grammar: Reflexive pronouns, tag questions, gerunds",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 23,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w23_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w23_l2",
+            "title": "Functions: Interview about likes, ask permission",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w23_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 24,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w24_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w24_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w24_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "theme": "Unit 9: Health, Welfare and Science",
+    "weeks": [
+      {
+        "week_number": 25,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w25_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w25_l2",
+            "title": "Vocabulary: Parts of the body, health problems",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w25_l3",
+            "title": "Grammar: Present perfect, can/may for requests",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 26,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w26_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w26_l2",
+            "title": "Functions: Talk about health, give suggestions",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w26_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 27,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w27_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w27_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w27_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "unit": 10,
+    "theme": "Unit 10: Environment and Ecology",
+    "weeks": [
+      {
+        "week_number": 28,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w28_l1",
+            "title": "Unit Theme Intro",
+            "type": "Intro"
+          },
+          {
+            "lesson_id": "almassar_w28_l2",
+            "title": "Vocabulary: Seasons, weather, environment",
+            "type": "Vocabulary"
+          },
+          {
+            "lesson_id": "almassar_w28_l3",
+            "title": "Grammar: Modals (must, have to), past continuous vs simple past",
+            "type": "Grammar"
+          }
+        ]
+      },
+      {
+        "week_number": 29,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w29_l1",
+            "title": "Listening Comprehension",
+            "type": "Listening"
+          },
+          {
+            "lesson_id": "almassar_w29_l2",
+            "title": "Functions: Weather effect, invitations",
+            "type": "Functions"
+          },
+          {
+            "lesson_id": "almassar_w29_l3",
+            "title": "Reading Comprehension",
+            "type": "Reading"
+          }
+        ]
+      },
+      {
+        "week_number": 30,
+        "lessons": [
+          {
+            "lesson_id": "almassar_w30_l1",
+            "title": "Grammar Review & Practice",
+            "type": "Grammar"
+          },
+          {
+            "lesson_id": "almassar_w30_l2",
+            "title": "Writing Practice",
+            "type": "Writing"
+          },
+          {
+            "lesson_id": "almassar_w30_l3",
+            "title": "Check Your Progress / Flex",
+            "type": "Flex"
+          }
+        ]
+      }
+    ]
+  }
+]
