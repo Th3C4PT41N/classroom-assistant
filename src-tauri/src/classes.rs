@@ -19,6 +19,8 @@ const DEFAULT_GRADE_COLUMNS: &[(&str, f64, f64, i32)] = &[
 pub struct ScheduleSlot {
     pub day: String,
     pub start_time: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub end_time: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

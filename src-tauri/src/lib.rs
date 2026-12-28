@@ -2,6 +2,7 @@ mod backup;
 mod classes;
 mod curriculum;
 mod db;
+mod gcal;
 mod gradebook;
 mod holidays;
 mod progression;
@@ -45,6 +46,7 @@ pub fn run() {
             let db_state = db::init_db(app.handle())?;
             let shortcut_state = shortcuts::init_shortcuts(app.handle(), &db_state);
             app.manage(projector::ProjectorStateStore::default());
+            app.manage(gcal::GcalSyncState::default());
             app.manage(shortcut_state);
             app.manage(db_state);
             Ok(())
@@ -119,6 +121,11 @@ pub fn run() {
             backup::get_db_file_info,
             backup::backup_database,
             backup::restore_database,
+            gcal::gcal_get_status,
+            gcal::gcal_save_config,
+            gcal::gcal_connect,
+            gcal::gcal_disconnect,
+            gcal::gcal_sync_now,
         ])
         .build(tauri::generate_context!());
 

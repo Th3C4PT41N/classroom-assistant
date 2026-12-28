@@ -102,6 +102,17 @@ CREATE TABLE IF NOT EXISTS lesson_resources (
     file_path TEXT,
     resource_type TEXT
 );
+
+CREATE TABLE IF NOT EXISTS calendar_sync_map (
+    sync_key TEXT PRIMARY KEY,
+    class_id TEXT NOT NULL,
+    session_date TEXT NOT NULL,
+    start_time TEXT NOT NULL,
+    lesson_id TEXT,
+    google_event_id TEXT NOT NULL,
+    payload_hash TEXT NOT NULL,
+    synced_at TEXT NOT NULL
+);
 "#;
 
 fn migrate_students_roster_order(conn: &Connection) -> Result<(), rusqlite::Error> {
@@ -371,6 +382,7 @@ mod tests {
             .collect();
 
         let expected = vec![
+            "calendar_sync_map",
             "classes",
             "grade_columns",
             "grades",

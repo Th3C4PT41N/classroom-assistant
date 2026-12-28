@@ -225,3 +225,36 @@ export interface DbFileInfo {
   size_bytes: number;
   table_count: number;
 }
+
+export interface GcalStatus {
+  connected: boolean;
+  has_client_id: boolean;
+  client_id: string;
+  client_id_masked: string | null;
+  has_client_secret: boolean;
+  calendar_id: string | null;
+  horizon_weeks: number;
+  session_duration_min: number;
+  timezone: string;
+  auto_sync: boolean;
+  last_sync_at: string | null;
+  last_error: string | null;
+  connected_email: string | null;
+}
+
+export interface GcalConfigInput {
+  client_id: string;
+  client_secret?: string | null;
+  horizon_weeks: number;
+  session_duration_min: number;
+  timezone: string;
+  auto_sync: boolean;
+}
+
+export interface GcalSyncSummary {
+  created: number;
+  updated: number;
+  deleted: number;
+  unchanged: number;
+  errors: string[];
+}

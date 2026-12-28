@@ -7,6 +7,7 @@ import {
   GitBranch,
   Loader2,
   PlusCircle,
+  RefreshCw,
   RotateCcw,
   SkipForward,
   Undo2,
@@ -18,6 +19,7 @@ import { InsertSessionModal } from "../components/dashboard/InsertSessionModal";
 import { MiniScheduleCalendar } from "../components/dashboard/MiniScheduleCalendar";
 import { SegmentedTickMeter } from "../components/dashboard/SegmentedTickMeter";
 import { LessonResourceChips } from "../components/resources/LessonResourceChips";
+import { useGcalSync } from "../context/GcalSyncContext";
 import { formatShortDate, getTodayIso } from "../lib/rosterParser";
 import {
   deleteSessionLog,
@@ -70,6 +72,8 @@ interface DashboardViewProps {
 }
 
 export function DashboardView({ onOpenClasses }: DashboardViewProps) {
+  const { status: gcalStatus, syncing: gcalSyncing, syncNow, scheduleAutoSync } =
+    useGcalSync();
   const todayIso = useMemo(() => getTodayIso(), []);
   const weekRange = useMemo(() => getCurrentWeekRangeIso(todayIso), [todayIso]);
   const todayReadable = useMemo(
@@ -227,6 +231,7 @@ export function DashboardView({ onOpenClasses }: DashboardViewProps) {
         session_date: todayIso,
       });
       await loadQueue();
+      scheduleAutoSync();
       showUndoToast(
         log.id,
         card.class_name,
@@ -248,6 +253,7 @@ export function DashboardView({ onOpenClasses }: DashboardViewProps) {
     try {
       await deleteSessionLog(logId);
       await loadQueue();
+      scheduleAutoSync();
     } catch (err) {
       setError(String(err));
     }
@@ -298,6 +304,35 @@ export function DashboardView({ onOpenClasses }: DashboardViewProps) {
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
+              {gcalStatus?.connected && (
+                <button
+                  type="button"
+                  disabled={gcalSyncing}
+                  onClick={() => void syncNow(false)}
+                  title={
+                    gcalStatus.last_error
+                      ? `Calendar sync issue: ${gcalStatus.last_error}`
+                      : "Click to sync Google Calendar now"
+                  }
+                  className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold cursor-pointer transition-colors disabled:opacity-60 ${
+                    gcalStatus.last_error
+                      ? "wcag-warning-banner"
+                      : "bg-bg-elevated border-border text-text-main hover:border-accent"
+                  }`}
+                >
+                  {gcalSyncing ? (
+                    <RefreshCw className="h-3 w-3 text-accent animate-spin" />
+                  ) : (
+                    <span
+                      className="h-1.5 w-1.5 rounded-full shrink-0"
+                      style={{
+                        backgroundColor: gcalStatus.last_error ? "#f59e0b" : "#34d399",
+                      }}
+                    />
+                  )}
+                  <span>{gcalSyncing ? "Syncing..." : "Calendar"}</span>
+                </button>
+              )}
               <span className="inline-flex items-center gap-1.5 rounded-full bg-bg-elevated border border-border px-3 py-1 text-xs font-semibold text-text-main tabular-nums">
                 {cards.length} Class{cards.length === 1 ? "" : "es"}
               </span>
@@ -578,6 +613,7 @@ export function DashboardView({ onOpenClasses }: DashboardViewProps) {
           onInserted={() => {
             setInsertTarget(null);
             void loadQueue();
+            scheduleAutoSync();
           }}
         />
       )}
@@ -587,7 +623,10 @@ export function DashboardView({ onOpenClasses }: DashboardViewProps) {
         <CurriculumTreeModal
           classId={treeClassId}
           onClose={() => setTreeClassId(null)}
-          onChanged={() => void loadQueue()}
+          onChanged={() => {
+            void loadQueue();
+            scheduleAutoSync();
+          }}
         />
       )}
 

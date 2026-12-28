@@ -214,7 +214,7 @@ pub fn compute_lesson_states(
     }
 }
 
-fn day_str_to_weekday(day: &str) -> Option<Weekday> {
+pub(crate) fn day_str_to_weekday(day: &str) -> Option<Weekday> {
     match day {
         "Mon" => Some(Weekday::Mon),
         "Tue" => Some(Weekday::Tue),
@@ -227,7 +227,7 @@ fn day_str_to_weekday(day: &str) -> Option<Weekday> {
     }
 }
 
-fn is_holiday(date: NaiveDate, holidays: &[(NaiveDate, NaiveDate)]) -> bool {
+pub(crate) fn is_holiday(date: NaiveDate, holidays: &[(NaiveDate, NaiveDate)]) -> bool {
     holidays
         .iter()
         .any(|(start, end)| date >= *start && date <= *end)
@@ -287,7 +287,7 @@ pub fn compute_projected_slots(
     projected
 }
 
-fn load_class_logs(conn: &Connection, class_id: &str) -> Result<Vec<SessionLogRecord>, String> {
+pub(crate) fn load_class_logs(conn: &Connection, class_id: &str) -> Result<Vec<SessionLogRecord>, String> {
     let mut stmt = conn
         .prepare(
             "SELECT id, class_id, session_date, lesson_id, status, custom_title, notes, COALESCE(created_at, '')
@@ -833,10 +833,12 @@ mod tests {
             ScheduleSlot {
                 day: "Mon".to_string(),
                 start_time: "08:30".to_string(),
+                end_time: None,
             },
             ScheduleSlot {
                 day: "Wed".to_string(),
                 start_time: "10:30".to_string(),
+                end_time: None,
             },
         ];
         // Monday 2026-12-28; holiday covers Wed 2026-12-30 through Fri 2027-01-01

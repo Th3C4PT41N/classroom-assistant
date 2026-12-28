@@ -10,6 +10,9 @@ import type {
   ClassRecord,
   CreateClassInput,
   DbFileInfo,
+  GcalConfigInput,
+  GcalStatus,
+  GcalSyncSummary,
   GradebookResponse,
   GradeColumnRecord,
   HolidayRecord,
@@ -451,4 +454,42 @@ export async function backupDatabase(destinationPath: string): Promise<number> {
 
 export async function restoreDatabase(sourcePath: string): Promise<void> {
   return invoke<void>("restore_database", { sourcePath });
+}
+
+// --- Google Calendar Push-Only Sync ---
+export async function gcalGetStatus(): Promise<GcalStatus> {
+  if (!isTauriRuntime()) {
+    return {
+      connected: false,
+      has_client_id: false,
+      client_id: "",
+      client_id_masked: null,
+      has_client_secret: false,
+      calendar_id: null,
+      horizon_weeks: 4,
+      session_duration_min: 55,
+      timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC",
+      auto_sync: false,
+      last_sync_at: null,
+      last_error: null,
+      connected_email: null,
+    };
+  }
+  return invoke<GcalStatus>("gcal_get_status");
+}
+
+export async function gcalSaveConfig(input: GcalConfigInput): Promise<GcalStatus> {
+  return invoke<GcalStatus>("gcal_save_config", { input });
+}
+
+export async function gcalConnect(): Promise<GcalStatus> {
+  return invoke<GcalStatus>("gcal_connect");
+}
+
+export async function gcalDisconnect(): Promise<GcalStatus> {
+  return invoke<GcalStatus>("gcal_disconnect");
+}
+
+export async function gcalSyncNow(): Promise<GcalSyncSummary> {
+  return invoke<GcalSyncSummary>("gcal_sync_now");
 }

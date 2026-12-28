@@ -1,10 +1,16 @@
-import { BookOpen, Database, Keyboard, Palette } from "lucide-react";
+import { BookOpen, Calendar, Database, Keyboard, Palette } from "lucide-react";
 import { AppearancePanel } from "../components/settings/AppearancePanel";
+import { CalendarSyncPanel } from "../components/settings/CalendarSyncPanel";
 import { CurriculumInspector } from "../components/settings/CurriculumInspector";
 import { DataPanel } from "../components/settings/DataPanel";
 import { ShortcutsPanel } from "../components/settings/ShortcutsPanel";
 
-export type SettingsTab = "appearance" | "shortcuts" | "data" | "curriculum";
+export type SettingsTab =
+  | "appearance"
+  | "shortcuts"
+  | "calendar_sync"
+  | "data"
+  | "curriculum";
 
 interface SettingsViewProps {
   activeTab: SettingsTab;
@@ -41,6 +47,18 @@ export function SettingsView({ activeTab, onTabChange }: SettingsViewProps) {
         </button>
         <button
           type="button"
+          onClick={() => onTabChange("calendar_sync")}
+          className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-xs cursor-pointer transition-colors ${
+            activeTab === "calendar_sync"
+              ? "segmented-pill-active"
+              : "font-medium text-text-muted hover:text-text-main"
+          }`}
+        >
+          <Calendar className="h-3.5 w-3.5" />
+          Calendar Sync
+        </button>
+        <button
+          type="button"
           onClick={() => onTabChange("data")}
           className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-xs cursor-pointer transition-colors ${
             activeTab === "data"
@@ -67,6 +85,7 @@ export function SettingsView({ activeTab, onTabChange }: SettingsViewProps) {
 
       {activeTab === "appearance" && <AppearancePanel />}
       {activeTab === "shortcuts" && <ShortcutsPanel />}
+      {activeTab === "calendar_sync" && <CalendarSyncPanel />}
       {activeTab === "data" && <DataPanel />}
       {activeTab === "curriculum" && <CurriculumInspector />}
     </div>

@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { BulkRosterModal } from "../components/classes/BulkRosterModal";
 import { ClassFormModal } from "../components/classes/ClassFormModal";
+import { useGcalSync } from "../context/GcalSyncContext";
 import {
   addStudent,
   deleteClass,
@@ -42,6 +43,7 @@ function parseScheduleSlots(raw: string): ScheduleSlot[] {
 }
 
 export function ClassesRostersView() {
+  const { scheduleAutoSync } = useGcalSync();
   const [classes, setClasses] = useState<ClassRecord[]>([]);
   const [textbooks, setTextbooks] = useState<TextbookManifestEntry[]>([]);
   const [selectedClassId, setSelectedClassId] = useState<string | null>(null);
@@ -113,6 +115,7 @@ export function ClassesRostersView() {
     setClassModalOpen(false);
     setEditingClass(null);
     await loadData(saved.id);
+    scheduleAutoSync();
   };
 
   const handleDeleteClass = async (classId: string) => {
@@ -120,6 +123,7 @@ export function ClassesRostersView() {
       await deleteClass(classId);
       setConfirmDeleteClassId(null);
       await loadData(selectedClassId === classId ? null : selectedClassId);
+      scheduleAutoSync();
     } catch (err) {
       setError(String(err));
     }

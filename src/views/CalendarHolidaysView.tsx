@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { CalendarOff, Pencil, Plus, Save, Trash2, X } from "lucide-react";
+import { CalendarOff, Pencil, Plus, RefreshCw, Save, Trash2, X } from "lucide-react";
+import { useGcalSync } from "../context/GcalSyncContext";
 import {
   countDaysInclusive,
   formatShortDate,
@@ -14,6 +15,8 @@ import {
 import type { HolidayRecord } from "../types/models";
 
 export function CalendarHolidaysView() {
+  const { status: gcalStatus, syncing: gcalSyncing, syncNow, scheduleAutoSync } =
+    useGcalSync();
   const today = useMemo(() => getTodayIso(), []);
   const [holidays, setHolidays] = useState<HolidayRecord[]>([]);
   const [loading, setLoading] = useState(true);
@@ -97,6 +100,7 @@ export function CalendarHolidaysView() {
       }
       resetForm();
       await loadHolidays();
+      scheduleAutoSync();
     } catch (err) {
       setError(String(err));
     } finally {
@@ -109,6 +113,7 @@ export function CalendarHolidaysView() {
       await deleteHoliday(id);
       if (editingId === id) resetForm();
       await loadHolidays();
+      scheduleAutoSync();
     } catch (err) {
       setError(String(err));
     }
@@ -196,16 +201,31 @@ export function CalendarHolidaysView() {
               </p>
             </div>
           </div>
-          {editingId && (
-            <button
-              type="button"
-              onClick={resetForm}
-              className="inline-flex items-center gap-1 rounded-lg bg-bg-main border border-border px-2.5 py-1.5 text-xs text-text-muted hover:text-text-main cursor-pointer"
-            >
-              <X className="h-3.5 w-3.5" />
-              Cancel Edit
-            </button>
-          )}
+          <div className="flex items-center gap-2 shrink-0">
+            {gcalStatus?.connected && (
+              <button
+                type="button"
+                disabled={gcalSyncing}
+                onClick={() => void syncNow(false)}
+                className="inline-flex items-center gap-1.5 rounded-full bg-bg-elevated border border-border px-3 py-1.5 text-xs font-semibold text-text-main hover:border-accent cursor-pointer disabled:opacity-50 transition-colors"
+              >
+                <RefreshCw
+                  className={`h-3.5 w-3.5 text-accent ${gcalSyncing ? "animate-spin" : ""}`}
+                />
+                {gcalSyncing ? "Syncing..." : "Sync Calendar"}
+              </button>
+            )}
+            {editingId && (
+              <button
+                type="button"
+                onClick={resetForm}
+                className="inline-flex items-center gap-1 rounded-lg bg-bg-elevated border border-border px-2.5 py-1.5 text-xs text-text-muted hover:text-text-main cursor-pointer"
+              >
+                <X className="h-3.5 w-3.5" />
+                Cancel Edit
+              </button>
+            )}
+          </div>
         </div>
 
         <form onSubmit={handleSubmit} className="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { GcalSyncProvider } from "./context/GcalSyncContext";
 import { LiveCockpitProvider } from "./context/LiveCockpitContext";
 import { ToastProvider } from "./context/ToastContext";
 import { TeacherThemeProvider } from "./theme/ThemeContext";
@@ -31,7 +32,9 @@ export function App() {
     <ToastProvider>
       <TeacherThemeProvider>
         <LiveCockpitProvider>
-          <TeacherShell />
+          <GcalSyncProvider>
+            <TeacherShell />
+          </GcalSyncProvider>
         </LiveCockpitProvider>
       </TeacherThemeProvider>
     </ToastProvider>
