@@ -11,6 +11,7 @@ export interface CurriculumLesson {
   lesson_id: string;
   title: string;
   type: string;
+  sub_points?: string[];
 }
 
 export interface CurriculumWeek {

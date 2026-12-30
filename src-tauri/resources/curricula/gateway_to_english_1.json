@@ -9,22 +9,38 @@
           {
             "lesson_id": "1bac_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 13–17",
+              "Introduce unit theme: Our Cultural Heritage",
+              "S: Talking about local & national heritage"
+            ]
           },
           {
             "lesson_id": "1bac_w1_l2",
             "title": "Vocabulary: Cultural heritage",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Cultural heritage vocabulary",
+              "Categorising aspects of Moroccan culture"
+            ]
           },
           {
             "lesson_id": "1bac_w1_l3",
             "title": "Listening: A chat (predicting, inferring)",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "A chat: predicting, listening for details, inferring meaning"
+            ]
           },
           {
             "lesson_id": "1bac_w1_l4",
             "title": "Functions: Expressing beliefs & opinions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing beliefs & opinions",
+              "Asking & answering general-knowledge questions"
+            ]
           }
         ]
       },
@@ -34,22 +50,38 @@
           {
             "lesson_id": "1bac_w2_l1",
             "title": "Reading: A brief history of Morocco",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"A brief history of Morocco\" (skimming & scanning)"
+            ]
           },
           {
             "lesson_id": "1bac_w2_l2",
             "title": "Grammar: Simple past; definite & indefinite articles",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple past (review)",
+              "Definite & indefinite articles"
+            ]
           },
           {
             "lesson_id": "1bac_w2_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Local, national & world cultural heritage",
+              "LT: Managing time; taking notes",
+              "Project 1: Portfolio on national cultural heritage"
+            ]
           },
           {
             "lesson_id": "1bac_w2_l4",
             "title": "Writing: Punctuation & capitalisation; an e-mail",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Punctuation & capitalisation",
+              "Writing an e-mail"
+            ]
           }
         ]
       }
@@ -65,22 +97,38 @@
           {
             "lesson_id": "1bac_w3_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 18–23",
+              "Introduce unit theme: Education",
+              "S: Talking about education & exams"
+            ]
           },
           {
             "lesson_id": "1bac_w3_l2",
             "title": "Vocabulary: Education & exams",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Education & exams vocabulary",
+              "Collocations"
+            ]
           },
           {
             "lesson_id": "1bac_w3_l3",
             "title": "Listening: An audio chat on the net",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"An audio chat on the net\": the British educational system"
+            ]
           },
           {
             "lesson_id": "1bac_w3_l4",
             "title": "Functions: Asking for & giving advice",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Seeking & giving advice",
+              "Talking about education & exams"
+            ]
           }
         ]
       },
@@ -90,22 +138,37 @@
           {
             "lesson_id": "1bac_w4_l1",
             "title": "Reading: Illiteracy & schooling",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Illiteracy & schooling (main vs secondary ideas, referents)"
+            ]
           },
           {
             "lesson_id": "1bac_w4_l2",
             "title": "Grammar: Simple past vs past continuous; used to",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple past vs past continuous",
+              "\"Used to\""
+            ]
           },
           {
             "lesson_id": "1bac_w4_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Educational system in England vs Morocco",
+              "LT: Preparing better for exams & tests",
+              "Review 1: Units 1 & 2"
+            ]
           },
           {
             "lesson_id": "1bac_w4_l4",
             "title": "Writing: Brainstorming & outlining",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Brainstorming & outlining"
+            ]
           }
         ]
       }
@@ -121,22 +184,38 @@
           {
             "lesson_id": "1bac_w5_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 24–29",
+              "Introduce unit theme: Media",
+              "S: Presenting data via graphs"
+            ]
           },
           {
             "lesson_id": "1bac_w5_l2",
             "title": "Vocabulary: Media & categorising",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Media vocabulary",
+              "Categorising vocabulary"
+            ]
           },
           {
             "lesson_id": "1bac_w5_l3",
             "title": "Listening: Reality TV",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Reality TV\" (details, specific information)"
+            ]
           },
           {
             "lesson_id": "1bac_w5_l4",
             "title": "Functions: Expressing surprise & interest",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing surprise & interest",
+              "Talking about types of media"
+            ]
           }
         ]
       },
@@ -146,22 +225,36 @@
           {
             "lesson_id": "1bac_w6_l1",
             "title": "Reading: TV, the Internet & newspapers",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Three texts on TV, the Internet & newspapers (main ideas, reacting)"
+            ]
           },
           {
             "lesson_id": "1bac_w6_l2",
             "title": "Grammar: Present perfect simple & continuous",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present perfect simple & continuous"
+            ]
           },
           {
             "lesson_id": "1bac_w6_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Media preferences in the USA",
+              "LT: Using the dictionary (Part 1)",
+              "Project 2: Conduct a survey (graphs)"
+            ]
           },
           {
             "lesson_id": "1bac_w6_l4",
             "title": "Writing: A personal letter",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A personal letter (correct format)"
+            ]
           }
         ]
       }
@@ -177,22 +270,38 @@
           {
             "lesson_id": "1bac_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 30–34",
+              "Introduce unit theme: Leisure & Entertainment",
+              "S: Talking about leisure activities"
+            ]
           },
           {
             "lesson_id": "1bac_w7_l2",
             "title": "Vocabulary: Leisure & entertainment",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Leisure & entertainment vocabulary",
+              "Adjectives ending in -ed / -ing"
+            ]
           },
           {
             "lesson_id": "1bac_w7_l3",
             "title": "Listening: Entertainment in China",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Entertainment in China\" (main idea, details, guessing meaning)"
+            ]
           },
           {
             "lesson_id": "1bac_w7_l4",
             "title": "Functions: Expressing feelings & emotions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing feelings & emotions",
+              "Talking about leisure activities"
+            ]
           }
         ]
       },
@@ -202,22 +311,38 @@
           {
             "lesson_id": "1bac_w8_l1",
             "title": "Reading: The Empty Orchestra",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"The Empty Orchestra\" (main ideas, scanning, inferring)"
+            ]
           },
           {
             "lesson_id": "1bac_w8_l2",
             "title": "Grammar: too & enough; future; prepositions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "\"Too\" & \"enough\"",
+              "Future with \"going to\" & \"will\"",
+              "Prepositions of time & place"
+            ]
           },
           {
             "lesson_id": "1bac_w8_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Leisure & entertainment in China & Japan",
+              "LT: Reading & writing an e-mail",
+              "Review 2: Units 3 & 4"
+            ]
           },
           {
             "lesson_id": "1bac_w8_l4",
             "title": "Writing: An e-mail (correct format)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An e-mail (correct format)"
+            ]
           }
         ]
       }
@@ -233,22 +358,37 @@
           {
             "lesson_id": "1bac_w9_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 35–40",
+              "Introduce unit theme: Celebrations",
+              "S: Talking about celebrations & festivals"
+            ]
           },
           {
             "lesson_id": "1bac_w9_l2",
             "title": "Vocabulary: Celebrations & festivals",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Celebrations & festivals vocabulary"
+            ]
           },
           {
             "lesson_id": "1bac_w9_l3",
             "title": "Listening: Radio programme on celebrations",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Radio programme on celebrations (guessing topic, main idea, details)"
+            ]
           },
           {
             "lesson_id": "1bac_w9_l4",
             "title": "Functions: Expressing promises",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing promises",
+              "Talking about celebrations & festivals"
+            ]
           }
         ]
       },
@@ -258,22 +398,37 @@
           {
             "lesson_id": "1bac_w10_l1",
             "title": "Reading: The Imilchil Festival",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"The Imilchil Festival\" (writer's purpose, specific information)"
+            ]
           },
           {
             "lesson_id": "1bac_w10_l2",
             "title": "Grammar: Relative pronouns; the passive voice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Relative pronouns",
+              "The passive voice"
+            ]
           },
           {
             "lesson_id": "1bac_w10_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Festivals from other countries; Moroccan festivals for foreigners",
+              "LT: Using the dictionary (Part 2)",
+              "Project 3: Poster (\"A festival to visit!\")"
+            ]
           },
           {
             "lesson_id": "1bac_w10_l4",
             "title": "Writing: An article (outline & draft)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An article (outline, first draft, revise & rewrite)"
+            ]
           }
         ]
       }
@@ -289,22 +444,38 @@
           {
             "lesson_id": "1bac_w11_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 41–45",
+              "Introduce unit theme: Health & Welfare",
+              "S: Talking about healthy habits"
+            ]
           },
           {
             "lesson_id": "1bac_w11_l2",
             "title": "Vocabulary: Health & welfare, collocations",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Health & welfare vocabulary",
+              "Collocations"
+            ]
           },
           {
             "lesson_id": "1bac_w11_l3",
             "title": "Listening: Health talk (note-taking)",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Health talk (main idea, specific information, note-taking)"
+            ]
           },
           {
             "lesson_id": "1bac_w11_l4",
             "title": "Functions: Expressing & responding to complaints",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing & responding to complaints",
+              "Talking about healthy habits"
+            ]
           }
         ]
       },
@@ -314,22 +485,37 @@
           {
             "lesson_id": "1bac_w12_l1",
             "title": "Reading: Child health & obesity",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Child health & obesity (predicting, recalling, 80-word summary)"
+            ]
           },
           {
             "lesson_id": "1bac_w12_l2",
             "title": "Grammar: Conditionals 0 & 1; modal auxiliaries",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Conditionals \"0\" & \"1\"",
+              "Modal auxiliaries"
+            ]
           },
           {
             "lesson_id": "1bac_w12_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Child health around the world; healthy food (Science, Sport)",
+              "LT: Evaluating websites",
+              "Review 3: Units 5 & 6"
+            ]
           },
           {
             "lesson_id": "1bac_w12_l4",
             "title": "Writing: A personal letter about healthy habits",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A personal letter about healthy habits & practices"
+            ]
           }
         ]
       }
@@ -345,22 +531,38 @@
           {
             "lesson_id": "1bac_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 46–51",
+              "Introduce unit theme: Ecology",
+              "S: Discussing ecology problems"
+            ]
           },
           {
             "lesson_id": "1bac_w13_l2",
             "title": "Vocabulary: Ecology & word derivation",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Ecology vocabulary",
+              "Word derivation & context clues"
+            ]
           },
           {
             "lesson_id": "1bac_w13_l3",
             "title": "Listening: Saving fish species",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Saving fish species\" (main idea, details, specific information)"
+            ]
           },
           {
             "lesson_id": "1bac_w13_l4",
             "title": "Functions: Expressing hopes & wishes",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing hopes & wishes",
+              "Discussing ecology problems"
+            ]
           }
         ]
       },
@@ -370,22 +572,37 @@
           {
             "lesson_id": "1bac_w14_l1",
             "title": "Reading: Ecology problems",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Ecology problems (main idea, specific information)"
+            ]
           },
           {
             "lesson_id": "1bac_w14_l2",
             "title": "Grammar: Conditional type 2; hope vs wish",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Conditional type 2",
+              "\"Hope\" vs \"wish\""
+            ]
           },
           {
             "lesson_id": "1bac_w14_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Ecology problems around the world (Science, Geography)",
+              "LT: Building vocabulary through context clues",
+              "Project 4: Make a brochure"
+            ]
           },
           {
             "lesson_id": "1bac_w14_l4",
             "title": "Writing: A formal letter",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A formal letter"
+            ]
           }
         ]
       }
@@ -401,22 +618,37 @@
           {
             "lesson_id": "1bac_w15_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 52–56",
+              "Introduce unit theme: Society & Social Problems",
+              "S: Discussing social problems"
+            ]
           },
           {
             "lesson_id": "1bac_w15_l2",
             "title": "Vocabulary: Social problems",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Social problems vocabulary"
+            ]
           },
           {
             "lesson_id": "1bac_w15_l3",
             "title": "Listening: Solving some social problems",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Solving some social problems\" (topic, main ideas, details)"
+            ]
           },
           {
             "lesson_id": "1bac_w15_l4",
             "title": "Functions: Making suggestions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Making suggestions",
+              "Discussing social problems"
+            ]
           }
         ]
       },
@@ -426,22 +658,38 @@
           {
             "lesson_id": "1bac_w16_l1",
             "title": "Reading: Street children",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Street children (general idea, main ideas, specific information)"
+            ]
           },
           {
             "lesson_id": "1bac_w16_l2",
             "title": "Grammar: Reported speech 1; phrasal verbs 1; reflexive pronouns",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reported speech (1)",
+              "Phrasal verbs (1)",
+              "Reflexive pronouns"
+            ]
           },
           {
             "lesson_id": "1bac_w16_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Social problems around the world; making posters",
+              "LT: Raising awareness of road accidents; problem solving",
+              "Review 4: Units 7 & 8"
+            ]
           },
           {
             "lesson_id": "1bac_w16_l4",
             "title": "Writing: An article",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An article"
+            ]
           }
         ]
       }
@@ -457,22 +705,38 @@
           {
             "lesson_id": "1bac_w17_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 57–61",
+              "Introduce unit theme: Human Rights",
+              "S: Talking about human & child rights; giving a speech"
+            ]
           },
           {
             "lesson_id": "1bac_w17_l2",
             "title": "Vocabulary: Human & child rights; suffixes",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Human & child rights vocabulary",
+              "Suffixes"
+            ]
           },
           {
             "lesson_id": "1bac_w17_l3",
             "title": "Listening: The right to be a child",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"The right to be a child\" (guessing the topic, specific information)"
+            ]
           },
           {
             "lesson_id": "1bac_w17_l4",
             "title": "Functions: Apologising",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Apologising",
+              "Talking about human & child rights"
+            ]
           }
         ]
       },
@@ -482,22 +746,36 @@
           {
             "lesson_id": "1bac_w18_l1",
             "title": "Reading: Trafficked people: Questions and answers",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"Trafficked people: Questions and answers\" (predicting, general ideas)"
+            ]
           },
           {
             "lesson_id": "1bac_w18_l2",
             "title": "Grammar: Phrasal verbs 2",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Phrasal verbs (2)"
+            ]
           },
           {
             "lesson_id": "1bac_w18_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Human & child rights in different parts of the world",
+              "LT: Public-speaking skills: \"Ten golden tips\"",
+              "Project 5: Prepare & deliver a public speech"
+            ]
           },
           {
             "lesson_id": "1bac_w18_l4",
             "title": "Writing: A report on child rights violated",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A report on child rights violated in your area"
+            ]
           }
         ]
       }
@@ -513,22 +791,38 @@
           {
             "lesson_id": "1bac_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 62–66",
+              "Introduce unit theme: Travel",
+              "S: Discussing types of travel & tourism"
+            ]
           },
           {
             "lesson_id": "1bac_w19_l2",
             "title": "Vocabulary: Travel; guessing meaning",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Travel vocabulary",
+              "Guessing meaning from context; word derivation"
+            ]
           },
           {
             "lesson_id": "1bac_w19_l3",
             "title": "Listening: Promoting rural tourism in Morocco",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Promoting rural tourism in Morocco\" (main idea, details)"
+            ]
           },
           {
             "lesson_id": "1bac_w19_l4",
             "title": "Functions: Expressing possibility",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing possibility",
+              "Discussing types of travel & tourism"
+            ]
           }
         ]
       },
@@ -538,22 +832,36 @@
           {
             "lesson_id": "1bac_w20_l1",
             "title": "Reading: The future of travel",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"The future of travel\" (general ideas, details, guessing vocabulary)"
+            ]
           },
           {
             "lesson_id": "1bac_w20_l2",
             "title": "Grammar: Reported speech 2",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reported speech (2)"
+            ]
           },
           {
             "lesson_id": "1bac_w20_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "C: Local travel attractions; negative sides of international tourism",
+              "LT: Using reference sources to search for information",
+              "Review 5: Units 9 & 10"
+            ]
           },
           {
             "lesson_id": "1bac_w20_l4",
             "title": "Writing: A biography",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A biography"
+            ]
           }
         ]
       }

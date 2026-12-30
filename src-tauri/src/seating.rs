@@ -329,6 +329,13 @@ pub fn upsert_student_session_event_in_conn(
     )
     .map_err(|e| format!("Failed to upsert student session event: {e}"))?;
 
+    let _ = crate::student_insights::try_auto_sync_student_for_date_in_conn(
+        conn,
+        class_id,
+        student_id,
+        &norm_date,
+    );
+
     conn.query_row(
         "SELECT id, class_id, student_id, session_date,
                 COALESCE(attendance, 'present'), behavior_color,
@@ -438,7 +445,7 @@ pub fn get_seating_session(
     let mut s_stmt = conn
         .prepare(
             "SELECT id, class_id, full_name, seat_row, seat_col, seat_side,
-                    COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0)
+                    COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0), massar_code
              FROM students
              WHERE class_id = ?1
              ORDER BY roster_order ASC, rowid ASC",
@@ -456,6 +463,7 @@ pub fn get_seating_session(
                 task_flag: row.get(6)?,
                 task_note: row.get(7)?,
                 roster_order: row.get(8)?,
+                massar_code: row.get(9)?,
             })
         })
         .map_err(|e| format!("Failed to query seating students: {e}"))?
@@ -560,7 +568,7 @@ pub fn update_student_task_flag(
 
     conn.query_row(
         "SELECT id, class_id, full_name, seat_row, seat_col, seat_side,
-                COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0)
+                COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0), massar_code
          FROM students WHERE id = ?1",
         params![student_id],
         |row| {
@@ -574,6 +582,7 @@ pub fn update_student_task_flag(
                 task_flag: row.get(6)?,
                 task_note: row.get(7)?,
                 roster_order: row.get(8)?,
+                massar_code: row.get(9)?,
             })
         },
     )

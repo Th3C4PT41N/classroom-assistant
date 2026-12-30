@@ -7,6 +7,7 @@ import React, {
   useState,
 } from "react";
 import {
+  gcalClearCalendar,
   gcalConnect,
   gcalDisconnect,
   gcalGetStatus,
@@ -25,6 +26,7 @@ interface GcalSyncContextValue {
   status: GcalStatus | null;
   loading: boolean;
   syncing: boolean;
+  clearing: boolean;
   connecting: boolean;
   lastSummary: GcalSyncSummary | null;
   refreshStatus: () => Promise<void>;
@@ -32,6 +34,7 @@ interface GcalSyncContextValue {
   connect: () => Promise<GcalStatus>;
   disconnect: () => Promise<GcalStatus>;
   syncNow: (silent?: boolean) => Promise<GcalSyncSummary | null>;
+  clearCalendar: () => Promise<number | null>;
   scheduleAutoSync: () => void;
 }
 
@@ -44,6 +47,7 @@ export function GcalSyncProvider({ children }: { children: React.ReactNode }) {
   const [status, setStatus] = useState<GcalStatus | null>(null);
   const [loading, setLoading] = useState(true);
   const [syncing, setSyncing] = useState(false);
+  const [clearing, setClearing] = useState(false);
   const [connecting, setConnecting] = useState(false);
   const [lastSummary, setLastSummary] = useState<GcalSyncSummary | null>(null);
 
@@ -143,6 +147,28 @@ export function GcalSyncProvider({ children }: { children: React.ReactNode }) {
     [refreshStatus, showToast]
   );
 
+  const clearCalendar = useCallback(async (): Promise<number | null> => {
+    if (!isTauriRuntime()) return null;
+    setClearing(true);
+    try {
+      const deleted = await gcalClearCalendar();
+      setLastSummary(null);
+      await refreshStatus();
+      showToast(
+        `Cleared ${deleted} event${deleted === 1 ? "" : "s"} from Classroom Assistant calendar.`,
+        "success",
+        "Calendar Cleared"
+      );
+      return deleted;
+    } catch (err) {
+      await refreshStatus();
+      showToast(String(err), "error", "Failed to Clear Calendar");
+      return null;
+    } finally {
+      setClearing(false);
+    }
+  }, [refreshStatus, showToast]);
+
   const scheduleAutoSync = useCallback(() => {
     const current = statusRef.current;
     if (!current?.connected || !current?.auto_sync) return;
@@ -162,6 +188,7 @@ export function GcalSyncProvider({ children }: { children: React.ReactNode }) {
         status,
         loading,
         syncing,
+        clearing,
         connecting,
         lastSummary,
         refreshStatus,
@@ -169,6 +196,7 @@ export function GcalSyncProvider({ children }: { children: React.ReactNode }) {
         connect,
         disconnect,
         syncNow,
+        clearCalendar,
         scheduleAutoSync,
       }}
     >

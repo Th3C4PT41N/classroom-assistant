@@ -8,12 +8,14 @@ import {
   Plus,
   Trash2,
   Upload,
+  User,
   UserPlus,
   Users,
   X,
 } from "lucide-react";
 import { BulkRosterModal } from "../components/classes/BulkRosterModal";
 import { ClassFormModal } from "../components/classes/ClassFormModal";
+import { StudentProfileDrawer } from "../components/students/StudentProfileDrawer";
 import { useGcalSync } from "../context/GcalSyncContext";
 import {
   addStudent,
@@ -59,6 +61,7 @@ export function ClassesRostersView() {
   const [newStudentName, setNewStudentName] = useState("");
   const [renamingId, setRenamingId] = useState<string | null>(null);
   const [renameDraft, setRenameDraft] = useState("");
+  const [profileStudentId, setProfileStudentId] = useState<string | null>(null);
 
   const textbookMap = useMemo(() => {
     const map = new Map<string, string>();
@@ -421,9 +424,13 @@ export function ClassesRostersView() {
                               className="flex-1 rounded-lg bg-bg-surface border border-accent px-2.5 py-1 text-sm text-text-main focus:outline-none"
                             />
                           ) : (
-                            <span className="text-sm font-medium text-text-main truncate">
+                            <button
+                              type="button"
+                              onClick={() => setProfileStudentId(student.id)}
+                              className="text-sm font-medium text-text-main hover:text-accent truncate text-left cursor-pointer transition-colors"
+                            >
                               {student.full_name}
-                            </span>
+                            </button>
                           )}
                         </div>
 
@@ -449,6 +456,15 @@ export function ClassesRostersView() {
                             </>
                           ) : (
                             <>
+                              <button
+                                type="button"
+                                onClick={() => setProfileStudentId(student.id)}
+                                aria-label={`View profile for ${student.full_name}`}
+                                title="View Student Profile"
+                                className="rounded-lg bg-bg-surface border border-border p-1.5 text-text-muted hover:text-accent hover:border-accent cursor-pointer"
+                              >
+                                <User className="h-3.5 w-3.5" />
+                              </button>
                               <button
                                 type="button"
                                 disabled={idx === 0}
@@ -518,6 +534,12 @@ export function ClassesRostersView() {
           onImported={() => void handleBulkImported()}
         />
       )}
+
+      <StudentProfileDrawer
+        studentId={profileStudentId}
+        onClose={() => setProfileStudentId(null)}
+        onDataChanged={() => void loadStudents(selectedClassId)}
+      />
     </div>
   );
 }

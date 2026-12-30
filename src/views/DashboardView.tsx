@@ -438,6 +438,18 @@ export function DashboardView({ onOpenClasses }: DashboardViewProps) {
                               {card.current_lesson.title}
                             </div>
 
+                            {card.current_lesson.sub_points &&
+                              card.current_lesson.sub_points.length > 0 && (
+                                <ul className="space-y-0.5 text-xs text-text-muted pt-0.5">
+                                  {card.current_lesson.sub_points.map((pt, i) => (
+                                    <li key={i} className="flex items-start gap-1.5">
+                                      <span className="text-accent leading-tight mt-[1px]">•</span>
+                                      <span className="leading-snug">{pt}</span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+
                             <div className="flex items-center gap-2 text-[11px] text-text-muted tabular-nums">
                               <span>Week {card.current_lesson.week_number}</span>
                               <span>·</span>

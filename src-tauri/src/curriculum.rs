@@ -24,6 +24,8 @@ pub struct CurriculumLesson {
     pub title: String,
     #[serde(rename = "type")]
     pub lesson_type: String,
+    #[serde(default)]
+    pub sub_points: Vec<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -188,6 +190,12 @@ mod tests {
                 for w in &u.weeks {
                     for l in &w.lessons {
                         assert!(!l.lesson_id.trim().is_empty(), "empty lesson_id in {}", tb.id);
+                        assert!(
+                            !l.sub_points.is_empty(),
+                            "missing sub_points for lesson '{}' in {}",
+                            l.lesson_id,
+                            tb.id
+                        );
                         assert!(
                             seen_ids.insert(l.lesson_id.clone()),
                             "duplicate opaque lesson_id '{}' in {}",

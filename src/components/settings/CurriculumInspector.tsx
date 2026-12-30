@@ -297,19 +297,31 @@ export function CurriculumInspector() {
                                 {week.lessons.map((lesson) => (
                                   <div
                                     key={lesson.lesson_id}
-                                    className="rounded-lg bg-bg-surface border border-border px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-xs"
+                                    className="rounded-lg bg-bg-surface border border-border px-3 py-2 space-y-1.5 text-xs"
                                   >
-                                    <div className="flex items-center gap-2 min-w-0">
-                                      <span className="rounded bg-bg-main border border-border px-1.5 py-0.5 text-[10px] font-semibold text-accent shrink-0">
-                                        {lesson.type}
-                                      </span>
-                                      <span className="text-text-main truncate">
-                                        {lesson.title}
+                                    <div className="flex flex-wrap items-center justify-between gap-2">
+                                      <div className="flex items-center gap-2 min-w-0">
+                                        <span className="rounded bg-bg-main border border-border px-1.5 py-0.5 text-[10px] font-semibold text-accent shrink-0">
+                                          {lesson.type}
+                                        </span>
+                                        <span className="text-text-main font-medium truncate">
+                                          {lesson.title}
+                                        </span>
+                                      </div>
+                                      <span className="font-mono text-[10px] text-text-muted shrink-0">
+                                        {lesson.lesson_id}
                                       </span>
                                     </div>
-                                    <span className="font-mono text-[10px] text-text-muted shrink-0">
-                                      {lesson.lesson_id}
-                                    </span>
+                                    {lesson.sub_points && lesson.sub_points.length > 0 && (
+                                      <ul className="space-y-0.5 text-[11px] text-text-muted pl-1">
+                                        {lesson.sub_points.map((pt, i) => (
+                                          <li key={i} className="flex items-start gap-1.5">
+                                            <span className="text-accent leading-tight">•</span>
+                                            <span className="leading-snug">{pt}</span>
+                                          </li>
+                                        ))}
+                                      </ul>
+                                    )}
                                   </div>
                                 ))}
                               </div>

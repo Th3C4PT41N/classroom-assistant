@@ -8,11 +8,11 @@ use crate::db::DbState;
 
 const VALID_DAYS: &[&str] = &["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
-const DEFAULT_GRADE_COLUMNS: &[(&str, f64, f64, i32)] = &[
-    ("Quiz 1", 25.0, 20.0, 1),
-    ("Quiz 2", 25.0, 20.0, 2),
-    ("Global Exam", 25.0, 20.0, 3),
-    ("Participation / Extra", 25.0, 20.0, 4),
+const DEFAULT_GRADE_COLUMNS: &[(&str, f64, f64, i32, Option<&str>)] = &[
+    ("Quiz 1", 25.0, 20.0, 1, None),
+    ("Quiz 2", 25.0, 20.0, 2, None),
+    ("Global Exam", 25.0, 20.0, 3, None),
+    ("Participation / Extra", 25.0, 20.0, 4, Some("extra")),
 ];
 
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
@@ -68,6 +68,8 @@ pub struct StudentRecord {
     pub task_flag: i32,
     pub task_note: Option<String>,
     pub roster_order: i32,
+    #[serde(default)]
+    pub massar_code: Option<String>,
 }
 
 pub fn parse_schedule_json(raw: &str) -> Result<Vec<ScheduleSlot>, String> {
@@ -104,12 +106,12 @@ fn validate_grade(grade: &str) -> Result<(), String> {
 
 fn seed_default_grade_columns(tx: &Transaction<'_>, class_id: &str) -> Result<(), rusqlite::Error> {
     for semester in [1_i32, 2_i32] {
-        for (name, weight, max_score, sort_order) in DEFAULT_GRADE_COLUMNS {
+        for (name, weight, max_score, sort_order, system_role) in DEFAULT_GRADE_COLUMNS {
             let col_id = Uuid::new_v4().to_string();
             tx.execute(
-                "INSERT INTO grade_columns (id, class_id, semester, name, weight, max_score, sort_order)
-                 VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)",
-                params![col_id, class_id, semester, name, weight, max_score, sort_order],
+                "INSERT INTO grade_columns (id, class_id, semester, name, weight, max_score, sort_order, system_role)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)",
+                params![col_id, class_id, semester, name, weight, max_score, sort_order, system_role],
             )?;
         }
     }
@@ -258,6 +260,13 @@ pub fn delete_class_in_conn(conn: &mut Connection, class_id: &str) -> Result<(),
     .map_err(|e| format!("Failed to delete class grades: {e}"))?;
 
     tx.execute(
+        "DELETE FROM student_extra_scores
+         WHERE student_id IN (SELECT id FROM students WHERE class_id = ?1)",
+        params![class_id],
+    )
+    .map_err(|e| format!("Failed to delete student extra scores: {e}"))?;
+
+    tx.execute(
         "DELETE FROM grade_columns WHERE class_id = ?1",
         params![class_id],
     )
@@ -278,11 +287,36 @@ pub fn delete_class_in_conn(conn: &mut Connection, class_id: &str) -> Result<(),
     tx.execute("DELETE FROM students WHERE class_id = ?1", params![class_id])
         .map_err(|e| format!("Failed to delete students: {e}"))?;
 
+    let template_paths: Vec<String> = tx
+        .prepare("SELECT stored_path FROM massar_templates WHERE class_id = ?1")
+        .map_err(|e| format!("Failed to prepare massar templates cleanup query: {e}"))?
+        .query_map(params![class_id], |r| r.get(0))
+        .map_err(|e| format!("Failed to query massar templates for cleanup: {e}"))?
+        .collect::<Result<Vec<_>, _>>()
+        .map_err(|e| format!("Failed to read massar template paths: {e}"))?;
+
+    tx.execute(
+        "DELETE FROM massar_column_mappings WHERE class_id = ?1",
+        params![class_id],
+    )
+    .map_err(|e| format!("Failed to delete massar column mappings: {e}"))?;
+
+    tx.execute(
+        "DELETE FROM massar_templates WHERE class_id = ?1",
+        params![class_id],
+    )
+    .map_err(|e| format!("Failed to delete massar templates: {e}"))?;
+
     tx.execute("DELETE FROM classes WHERE id = ?1", params![class_id])
         .map_err(|e| format!("Failed to delete class: {e}"))?;
 
     tx.commit()
-        .map_err(|e| format!("Failed to commit class deletion: {e}"))
+        .map_err(|e| format!("Failed to commit class deletion: {e}"))?;
+
+    for path in template_paths {
+        let _ = std::fs::remove_file(path);
+    }
+    Ok(())
 }
 
 pub fn bulk_add_students_in_conn(
@@ -327,6 +361,7 @@ pub fn bulk_add_students_in_conn(
             task_flag: 0,
             task_note: None,
             roster_order: next_order,
+            massar_code: None,
         });
     }
 
@@ -441,7 +476,7 @@ pub fn list_students(
     let mut stmt = conn
         .prepare(
             "SELECT id, class_id, full_name, seat_row, seat_col, seat_side,
-                    COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0)
+                    COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0), massar_code
              FROM students
              WHERE class_id = ?1
              ORDER BY roster_order ASC, rowid ASC",
@@ -460,6 +495,7 @@ pub fn list_students(
                 task_flag: row.get(6)?,
                 task_note: row.get(7)?,
                 roster_order: row.get(8)?,
+                massar_code: row.get(9)?,
             })
         })
         .map_err(|e| format!("Failed to query students: {e}"))?
@@ -543,7 +579,7 @@ pub fn rename_student(
 
     conn.query_row(
         "SELECT id, class_id, full_name, seat_row, seat_col, seat_side,
-                COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0)
+                COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0), massar_code
          FROM students WHERE id = ?1",
         params![student_id],
         |row| {
@@ -557,6 +593,7 @@ pub fn rename_student(
                 task_flag: row.get(6)?,
                 task_note: row.get(7)?,
                 roster_order: row.get(8)?,
+                massar_code: row.get(9)?,
             })
         },
     )
@@ -583,6 +620,12 @@ pub fn delete_student(state: State<'_, DbState>, student_id: String) -> Result<(
 
     tx.execute("DELETE FROM grades WHERE student_id = ?1", params![student_id])
         .map_err(|e| format!("Failed to delete student grades: {e}"))?;
+
+    tx.execute(
+        "DELETE FROM student_extra_scores WHERE student_id = ?1",
+        params![student_id],
+    )
+    .map_err(|e| format!("Failed to delete student extra scores: {e}"))?;
     tx.execute(
         "DELETE FROM student_session_events WHERE student_id = ?1",
         params![student_id],

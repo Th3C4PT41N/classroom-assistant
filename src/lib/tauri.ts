@@ -7,9 +7,13 @@ import type {
 import type {
   ClassCurriculumTree,
   ClassDashboardCard,
+  ClassExtraMatrixResponse,
   ClassRecord,
   CreateClassInput,
   DbFileInfo,
+  ExtraMatrixRow,
+  ExtraRubricRules,
+  ExtraRubricSettings,
   GcalConfigInput,
   GcalStatus,
   GcalSyncSummary,
@@ -18,10 +22,18 @@ import type {
   HolidayRecord,
   LessonResourceRecord,
   LogSessionInput,
+  MassarColumnMapping,
+  MassarExportSummary,
+  MassarRowOverride,
+  MassarTemplateInfo,
+  MassarTemplatePreview,
   SeatingSessionResponse,
+  SemesterDateRanges,
   SessionLogRecord,
+  StudentProfileResponse,
   StudentRecord,
   StudentSessionEvent,
+  SyncExtraResult,
   UpdateClassInput,
   UpsertStudentSessionEventInput,
 } from "../types/models";
@@ -492,4 +504,167 @@ export async function gcalDisconnect(): Promise<GcalStatus> {
 
 export async function gcalSyncNow(): Promise<GcalSyncSummary> {
   return invoke<GcalSyncSummary>("gcal_sync_now");
+}
+
+export async function gcalClearCalendar(): Promise<number> {
+  return invoke<number>("gcal_clear_calendar");
+}
+
+// --- Student Insights & Participation / Extra Rubric ---
+export async function getExtraRubricSettings(): Promise<ExtraRubricSettings> {
+  return invoke<ExtraRubricSettings>("get_extra_rubric_settings");
+}
+
+export async function saveExtraRubricSettings(
+  semesterRanges: SemesterDateRanges,
+  rules: ExtraRubricRules
+): Promise<ExtraRubricSettings> {
+  return invoke<ExtraRubricSettings>("save_extra_rubric_settings", {
+    semesterRanges,
+    rules,
+  });
+}
+
+export async function getClassExtraMatrix(
+  classId: string,
+  semester: number
+): Promise<ClassExtraMatrixResponse> {
+  return invoke<ClassExtraMatrixResponse>("get_class_extra_matrix", {
+    classId,
+    semester,
+  });
+}
+
+export async function upsertStudentExtraScores(
+  studentId: string,
+  semester: number,
+  behaviorOverride: number | null,
+  participationOverride: number | null,
+  homeworkScore: number | null,
+  notebookScore: number | null
+): Promise<ExtraMatrixRow> {
+  return invoke<ExtraMatrixRow>("upsert_student_extra_scores", {
+    studentId,
+    semester,
+    behaviorOverride,
+    participationOverride,
+    homeworkScore,
+    notebookScore,
+  });
+}
+
+export async function syncExtraToGradebook(
+  classId: string,
+  semester: number,
+  includeIncomplete: boolean
+): Promise<SyncExtraResult> {
+  return invoke<SyncExtraResult>("sync_extra_to_gradebook", {
+    classId,
+    semester,
+    includeIncomplete,
+  });
+}
+
+export async function linkExtraGradeColumn(
+  classId: string,
+  semester: number,
+  columnId: string
+): Promise<void> {
+  return invoke<void>("link_extra_grade_column", {
+    classId,
+    semester,
+    columnId,
+  });
+}
+
+export async function getStudentProfile(
+  studentId: string,
+  semester: number
+): Promise<StudentProfileResponse> {
+  return invoke<StudentProfileResponse>("get_student_profile", {
+    studentId,
+    semester,
+  });
+}
+
+export async function deleteStudentSessionEvent(eventId: string): Promise<void> {
+  return invoke<void>("delete_student_session_event", { eventId });
+}
+
+export async function exportExtraMatrixCsv(
+  classId: string,
+  semester: number,
+  destinationPath: string
+): Promise<number> {
+  return invoke<number>("export_extra_matrix_csv", {
+    classId,
+    semester,
+    destinationPath,
+  });
+}
+
+// --- Massar (.xlsx) Round-Trip Export ---
+export async function importMassarTemplate(
+  classId: string,
+  semester: number,
+  sourcePath: string
+): Promise<MassarTemplateInfo> {
+  return invoke<MassarTemplateInfo>("import_massar_template", {
+    classId,
+    semester,
+    sourcePath,
+  });
+}
+
+export async function getMassarTemplateInfo(
+  classId: string,
+  semester: number
+): Promise<MassarTemplatePreview | null> {
+  return invoke<MassarTemplatePreview | null>("get_massar_template_info", {
+    classId,
+    semester,
+  });
+}
+
+export async function deleteMassarTemplate(
+  classId: string,
+  semester: number
+): Promise<void> {
+  return invoke<void>("delete_massar_template", { classId, semester });
+}
+
+export async function saveMassarColumnMappings(
+  classId: string,
+  semester: number,
+  mappings: MassarColumnMapping[]
+): Promise<void> {
+  return invoke<void>("save_massar_column_mappings", {
+    classId,
+    semester,
+    mappings,
+  });
+}
+
+export async function saveStudentMassarLinks(
+  links: Array<[string, string]>
+): Promise<void> {
+  return invoke<void>("save_student_massar_links", { links });
+}
+
+export async function exportMassarXlsx(
+  classId: string,
+  semester: number,
+  destinationPath: string,
+  rowOverrides: MassarRowOverride[],
+  columnMappings: MassarColumnMapping[],
+  persistLinks: boolean
+): Promise<MassarExportSummary> {
+  return invoke<MassarExportSummary>("export_massar_xlsx", {
+    classId,
+    semester,
+    destinationPath,
+    rowOverrides,
+    columnMappings,
+    persistLinks,
+  });
 }

@@ -9,17 +9,30 @@
           {
             "lesson_id": "outlook_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 13–19",
+              "Introduce unit theme: Myself & Others",
+              "S: Interviewing classmates (profile form)"
+            ]
           },
           {
             "lesson_id": "outlook_w1_l2",
             "title": "Vocabulary: Names, titles, greetings",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Names & titles",
+              "Ways of greeting"
+            ]
           },
           {
             "lesson_id": "outlook_w1_l3",
             "title": "Grammar: Verb be, plurals",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Verb \"be\" (present simple)",
+              "Regular & irregular plurals"
+            ]
           }
         ]
       },
@@ -29,17 +42,28 @@
           {
             "lesson_id": "outlook_w2_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Sportsmen's likes",
+              "Pronunciation: /iː/ vs /ɪ/"
+            ]
           },
           {
             "lesson_id": "outlook_w2_l2",
             "title": "Functions: Introducing oneself, exchanging info",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Introducing oneself and others",
+              "Exchanging personal information"
+            ]
           },
           {
             "lesson_id": "outlook_w2_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "The Pygmies (encyclopaedia entry)"
+            ]
           }
         ]
       },
@@ -49,17 +73,28 @@
           {
             "lesson_id": "outlook_w3_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: verb \"be\" (present simple)",
+              "Regular & irregular plurals practice"
+            ]
           },
           {
             "lesson_id": "outlook_w3_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A personal letter (layout)"
+            ]
           },
           {
             "lesson_id": "outlook_w3_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Game – General Knowledge Quiz",
+              "Mini-project: \"About Me\" (individual)"
+            ]
           }
         ]
       }
@@ -75,17 +110,30 @@
           {
             "lesson_id": "outlook_w4_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 20–26",
+              "Introduce unit theme: What & How I Learn",
+              "S: Questionnaire on school life"
+            ]
           },
           {
             "lesson_id": "outlook_w4_l2",
             "title": "Vocabulary: School vocab, collocations",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "School vocabulary: people, places, equipment",
+              "Collocations (take an exam…)"
+            ]
           },
           {
             "lesson_id": "outlook_w4_l3",
             "title": "Grammar: Present simple, prepositions of time",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present simple (all forms)",
+              "Prepositions of time (in, at, on, from, to)"
+            ]
           }
         ]
       },
@@ -95,17 +143,28 @@
           {
             "lesson_id": "outlook_w5_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Exam tips",
+              "Pronunciation: /ð/ vs /θ/"
+            ]
           },
           {
             "lesson_id": "outlook_w5_l2",
             "title": "Functions: Expressing interest, preference",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing interest",
+              "Asking about & expressing preference"
+            ]
           },
           {
             "lesson_id": "outlook_w5_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Veronica's letter (scanning)"
+            ]
           }
         ]
       },
@@ -115,17 +174,28 @@
           {
             "lesson_id": "outlook_w6_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: present simple (all forms)",
+              "Prepositions of time (in, at, on, from, to)"
+            ]
           },
           {
             "lesson_id": "outlook_w6_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A short report (capitalization)"
+            ]
           },
           {
             "lesson_id": "outlook_w6_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Song – \"Stay in School\"",
+              "Checkpoint: review of Units 1 & 2"
+            ]
           }
         ]
       }
@@ -141,17 +211,31 @@
           {
             "lesson_id": "outlook_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 27–32",
+              "Introduce unit theme: Our Shopping Habits",
+              "S: Buying & selling role-plays"
+            ]
           },
           {
             "lesson_id": "outlook_w7_l2",
             "title": "Vocabulary: Household articles, clothing",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Household articles & clothing",
+              "Shops & shopping (word association)"
+            ]
           },
           {
             "lesson_id": "outlook_w7_l3",
             "title": "Grammar: Comparatives, pronouns, possessive adj",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Comparatives (short, long, irregular)",
+              "Subject / object / possessive pronouns",
+              "Possessive adjectives"
+            ]
           }
         ]
       },
@@ -161,17 +245,28 @@
           {
             "lesson_id": "outlook_w8_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Shopping lists",
+              "Pronunciation: /uː/ vs /ʊ/"
+            ]
           },
           {
             "lesson_id": "outlook_w8_l2",
             "title": "Functions: Asking opinions, prices",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Asking for & giving opinions",
+              "Asking about prices"
+            ]
           },
           {
             "lesson_id": "outlook_w8_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"Goodbye Corner Shops\" (referents)"
+            ]
           }
         ]
       },
@@ -181,17 +276,28 @@
           {
             "lesson_id": "outlook_w9_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: comparatives (short/long/irregular)",
+              "Pronouns & possessive adjectives"
+            ]
           },
           {
             "lesson_id": "outlook_w9_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A letter of reply (asking for information)"
+            ]
           },
           {
             "lesson_id": "outlook_w9_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Game – Shopping List",
+              "Mini-project: \"Spending Habits\" (charts)"
+            ]
           }
         ]
       }
@@ -207,17 +313,30 @@
           {
             "lesson_id": "outlook_w10_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 33–39",
+              "Introduce unit theme: Artistic Interests",
+              "S: Talking about favorite movies"
+            ]
           },
           {
             "lesson_id": "outlook_w10_l2",
             "title": "Vocabulary: Entertainment, collocations",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Entertainment word search",
+              "Collocations (play a role, book a seat…)"
+            ]
           },
           {
             "lesson_id": "outlook_w10_l3",
             "title": "Grammar: Adverbs of frequency, Wh-questions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Adverbs of frequency",
+              "Wh-questions (How often / long / many / much)"
+            ]
           }
         ]
       },
@@ -227,17 +346,28 @@
           {
             "lesson_id": "outlook_w11_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"What do they like?\"",
+              "Pronunciation: /s/ /z/ /ɪz/"
+            ]
           },
           {
             "lesson_id": "outlook_w11_l2",
             "title": "Functions: Expressing likes/dislikes, inviting",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing likes & dislikes",
+              "Inviting"
+            ]
           },
           {
             "lesson_id": "outlook_w11_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Harry Potter (factual details)"
+            ]
           }
         ]
       },
@@ -247,17 +377,28 @@
           {
             "lesson_id": "outlook_w12_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: adverbs of frequency",
+              "Wh-questions (How often/long/many/much)"
+            ]
           },
           {
             "lesson_id": "outlook_w12_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A film review"
+            ]
           },
           {
             "lesson_id": "outlook_w12_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Song – \"Too Much Entertainment\"",
+              "Checkpoint: review of Units 3 & 4"
+            ]
           }
         ]
       }
@@ -273,17 +414,32 @@
           {
             "lesson_id": "outlook_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 40–46",
+              "Introduce unit theme: Our Eating Habits",
+              "S: Reciting a poem (tongue-twister style)"
+            ]
           },
           {
             "lesson_id": "outlook_w13_l2",
             "title": "Vocabulary: Food collocations, cooking",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Food collocations (a jar of…)",
+              "Cooking methods",
+              "How to make an omelette"
+            ]
           },
           {
             "lesson_id": "outlook_w13_l3",
             "title": "Grammar: Present continuous, quantifiers, articles",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present continuous",
+              "Quantifiers",
+              "Articles (a, an, the, no article)"
+            ]
           }
         ]
       },
@@ -293,17 +449,27 @@
           {
             "lesson_id": "outlook_w14_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Orders, please!\""
+            ]
           },
           {
             "lesson_id": "outlook_w14_l2",
             "title": "Functions: Agreeing/disagreeing, ordering",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Agreeing & disagreeing",
+              "Ordering a meal"
+            ]
           },
           {
             "lesson_id": "outlook_w14_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"Food for Thought\" (skimming, inferring)"
+            ]
           }
         ]
       },
@@ -313,17 +479,28 @@
           {
             "lesson_id": "outlook_w15_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: present continuous & quantifiers",
+              "Articles (a, an, the, no article)"
+            ]
           },
           {
             "lesson_id": "outlook_w15_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A recipe (Moroccan dishes)"
+            ]
           },
           {
             "lesson_id": "outlook_w15_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Game – Food Chain",
+              "Mini-project: \"Food in Morocco\" (map + graphs)"
+            ]
           }
         ]
       }
@@ -339,17 +516,30 @@
           {
             "lesson_id": "outlook_w16_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 47–52",
+              "Introduce unit theme: How We Keep Healthy",
+              "S: Uses of medicines (group work)"
+            ]
           },
           {
             "lesson_id": "outlook_w16_l2",
             "title": "Vocabulary: Personal hygiene, medical care",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Personal hygiene, medical care, prevention",
+              "Health puzzles & collocations (take pills…)"
+            ]
           },
           {
             "lesson_id": "outlook_w16_l3",
             "title": "Grammar: Must/mustn't, reflexive pronouns",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Must / mustn't / don't have to",
+              "Reflexive pronouns"
+            ]
           }
         ]
       },
@@ -359,17 +549,27 @@
           {
             "lesson_id": "outlook_w17_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Unruly Patients\""
+            ]
           },
           {
             "lesson_id": "outlook_w17_l2",
             "title": "Functions: Asking about health, advice",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Asking about health",
+              "Asking for & giving advice"
+            ]
           },
           {
             "lesson_id": "outlook_w17_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Health Problems: Asthma (gist, writer's purpose)"
+            ]
           }
         ]
       },
@@ -379,17 +579,28 @@
           {
             "lesson_id": "outlook_w18_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: must/mustn't/don't have to",
+              "Reflexive pronouns practice"
+            ]
           },
           {
             "lesson_id": "outlook_w18_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A letter of advice"
+            ]
           },
           {
             "lesson_id": "outlook_w18_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Song – \"Health Will Fade\"",
+              "Checkpoint: review of Units 5 & 6"
+            ]
           }
         ]
       }
@@ -405,17 +616,30 @@
           {
             "lesson_id": "outlook_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 53–59",
+              "Introduce unit theme: Our Hobbies",
+              "S: \"Dangerous Sports\" survey"
+            ]
           },
           {
             "lesson_id": "outlook_w19_l2",
             "title": "Vocabulary: Sports, hobbies",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Sports & hobbies (play / do / go)",
+              "Dictionary skills"
+            ]
           },
           {
             "lesson_id": "outlook_w19_l3",
             "title": "Grammar: Past simple of be, prepositions of place",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past simple of \"be\"",
+              "Prepositions of place"
+            ]
           }
         ]
       },
@@ -425,17 +649,27 @@
           {
             "lesson_id": "outlook_w20_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Identifying events & places",
+              "Note-taking"
+            ]
           },
           {
             "lesson_id": "outlook_w20_l2",
             "title": "Functions: Describing past actions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Describing past actions"
+            ]
           },
           {
             "lesson_id": "outlook_w20_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"The King of Soccer\" (Pelé)"
+            ]
           }
         ]
       },
@@ -445,17 +679,28 @@
           {
             "lesson_id": "outlook_w21_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: past simple of \"be\"",
+              "Prepositions of place practice"
+            ]
           },
           {
             "lesson_id": "outlook_w21_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A personal letter about a hobby"
+            ]
           },
           {
             "lesson_id": "outlook_w21_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Game – Starmania",
+              "Mini-project: \"Recreational Activities\" poster (group)"
+            ]
           }
         ]
       }
@@ -471,17 +716,30 @@
           {
             "lesson_id": "outlook_w22_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 60–67",
+              "Introduce unit theme: Keep Our Environment Clean",
+              "S: \"High Quality Environment\" questionnaire"
+            ]
           },
           {
             "lesson_id": "outlook_w22_l2",
             "title": "Vocabulary: Environment, endangered species",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Clean environment & endangered species",
+              "Collocations: do's & don'ts"
+            ]
           },
           {
             "lesson_id": "outlook_w22_l3",
             "title": "Grammar: Past simple regular, question tags",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past simple of regular verbs",
+              "Question tags"
+            ]
           }
         ]
       },
@@ -491,17 +749,28 @@
           {
             "lesson_id": "outlook_w23_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Tsunami interview",
+              "Pronunciation: /t/ /d/ /ɪd/"
+            ]
           },
           {
             "lesson_id": "outlook_w23_l2",
             "title": "Functions: Asking permission, responding",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Asking for permission",
+              "Responding positively / negatively"
+            ]
           },
           {
             "lesson_id": "outlook_w23_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"Feeling the Heat\" (skimming, context clues)"
+            ]
           }
         ]
       },
@@ -511,17 +780,28 @@
           {
             "lesson_id": "outlook_w24_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: past simple regular verbs",
+              "Question tags practice"
+            ]
           },
           {
             "lesson_id": "outlook_w24_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Coherent paragraphs (letter to the school magazine)"
+            ]
           },
           {
             "lesson_id": "outlook_w24_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Song – \"Fake Plastic Trees\"",
+              "Checkpoint: review of Units 7 & 8"
+            ]
           }
         ]
       }
@@ -537,17 +817,30 @@
           {
             "lesson_id": "outlook_w25_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 68–75",
+              "Introduce unit theme: The World of Money",
+              "S: Debate: a supermarket in the neighborhood"
+            ]
           },
           {
             "lesson_id": "outlook_w25_l2",
             "title": "Vocabulary: Economy, money",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Economy & money",
+              "Dictionary skills & antonyms"
+            ]
           },
           {
             "lesson_id": "outlook_w25_l3",
             "title": "Grammar: Past simple irregular, superlatives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past simple of irregular verbs",
+              "Superlatives"
+            ]
           }
         ]
       },
@@ -557,17 +850,27 @@
           {
             "lesson_id": "outlook_w26_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Where would he like to work?\"",
+              "Pronunciation: /e/ vs /eɪ/"
+            ]
           },
           {
             "lesson_id": "outlook_w26_l2",
             "title": "Functions: Asking about & expressing ability",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Asking about & expressing ability"
+            ]
           },
           {
             "lesson_id": "outlook_w26_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"What's a Bank?\" (main ideas, guessing meaning)"
+            ]
           }
         ]
       },
@@ -577,17 +880,28 @@
           {
             "lesson_id": "outlook_w27_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: past simple irregular verbs",
+              "Superlatives practice"
+            ]
           },
           {
             "lesson_id": "outlook_w27_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A story (\"The Story of McDonald's\" as model)"
+            ]
           },
           {
             "lesson_id": "outlook_w27_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Song – \"Taking Care of Business\"",
+              "Mini-project: \"How Money Travels\" (optional)"
+            ]
           }
         ]
       }
@@ -603,17 +917,30 @@
           {
             "lesson_id": "outlook_w28_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 76–83",
+              "Introduce unit theme: New Technologies",
+              "S: Debate: for or against the Internet"
+            ]
           },
           {
             "lesson_id": "outlook_w28_l2",
             "title": "Vocabulary: Computer vocab, uses",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Computer vocabulary",
+              "Computer uses (collocations)"
+            ]
           },
           {
             "lesson_id": "outlook_w28_l3",
             "title": "Grammar: Present perfect simple, future simple",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present perfect simple (ever, never, already, yet)",
+              "Future simple \"will\""
+            ]
           }
         ]
       },
@@ -623,17 +950,26 @@
           {
             "lesson_id": "outlook_w29_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "\"Girls & Computers\" (inferred meaning)"
+            ]
           },
           {
             "lesson_id": "outlook_w29_l2",
             "title": "Functions: Expressing possibility",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing possibility"
+            ]
           },
           {
             "lesson_id": "outlook_w29_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "\"Big Changes in Technology\" (inferences)"
+            ]
           }
         ]
       },
@@ -643,17 +979,28 @@
           {
             "lesson_id": "outlook_w30_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: present perfect simple (ever/never/already/yet)",
+              "Future simple \"will\" practice"
+            ]
           },
           {
             "lesson_id": "outlook_w30_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A composition (advantages of mobile phones)"
+            ]
           },
           {
             "lesson_id": "outlook_w30_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Fun: Game – Wacky Words",
+              "Checkpoint: review of Units 9 & 10"
+            ]
           }
         ]
       }

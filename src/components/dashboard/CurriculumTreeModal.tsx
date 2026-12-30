@@ -350,6 +350,17 @@ export function CurriculumTreeModal({
                                   <div className="text-sm font-semibold text-text-main">
                                     {item.lesson.title}
                                   </div>
+                                  {item.lesson.sub_points &&
+                                    item.lesson.sub_points.length > 0 && (
+                                      <ul className="space-y-0.5 text-[11px] text-text-muted mt-1">
+                                        {item.lesson.sub_points.map((pt, i) => (
+                                          <li key={i} className="flex items-start gap-1.5">
+                                            <span className="text-accent leading-tight">•</span>
+                                            <span className="leading-snug">{pt}</span>
+                                          </li>
+                                        ))}
+                                      </ul>
+                                    )}
                                   {item.projected_date && (
                                     <div className="inline-flex items-center gap-1 text-[11px] text-text-muted mt-1">
                                       <Calendar className="h-3 w-3 text-accent" />

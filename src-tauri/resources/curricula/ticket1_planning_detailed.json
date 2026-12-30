@@ -9,22 +9,38 @@
           {
             "lesson_id": "ticket1_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 11–18",
+              "Introduce unit theme: Education",
+              "S: Talk about schools now and in the past"
+            ]
           },
           {
             "lesson_id": "ticket1_w1_l2",
             "title": "Vocabulary: School, degree, scholarship, gender",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "break, timetable, courtyard, laboratory, degree, scholarship, graduate, abroad",
+              "search, single-sex, co-educational, grow up, expectations, gender, stereotypes, fellow, trend, awarded"
+            ]
           },
           {
             "lesson_id": "ticket1_w1_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for details"
+            ]
           },
           {
             "lesson_id": "ticket1_w1_l4",
             "title": "Functions: Express opinions, agree/disagree",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Express opinions",
+              "Agree and disagree"
+            ]
           }
         ]
       },
@@ -34,22 +50,37 @@
           {
             "lesson_id": "ticket1_w2_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read to get the main idea of paragraphs"
+            ]
           },
           {
             "lesson_id": "ticket1_w2_l2",
             "title": "Grammar: Past simple, reflexive pronouns",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past simple",
+              "Reflexive pronouns"
+            ]
           },
           {
             "lesson_id": "ticket1_w2_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Education across cultures",
+              "English & Fun: Picture crossword puzzle",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w2_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a postcard"
+            ]
           }
         ]
       }
@@ -65,22 +96,37 @@
           {
             "lesson_id": "ticket1_w4_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 19–26",
+              "Introduce unit theme: Society",
+              "S: Engage in a short debate on social problems"
+            ]
           },
           {
             "lesson_id": "ticket1_w4_l2",
             "title": "Vocabulary: Generation gap, disabled, homeless",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "generation gap, disabled, adolescents, shelter, non-profit, juvenile delinquent",
+              "hospitality, to socialize, homeless, autonomy, divorce, jobless, tolerance, handicapped, intolerance"
+            ]
           },
           {
             "lesson_id": "ticket1_w4_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen to give opinions and transfer information"
+            ]
           },
           {
             "lesson_id": "ticket1_w4_l4",
             "title": "Functions: Ways of complaining",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Know and use ways of complaining"
+            ]
           }
         ]
       },
@@ -90,22 +136,37 @@
           {
             "lesson_id": "ticket1_w5_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for word association"
+            ]
           },
           {
             "lesson_id": "ticket1_w5_l2",
             "title": "Grammar: Used to, articles",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Used to",
+              "Articles"
+            ]
           },
           {
             "lesson_id": "ticket1_w5_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Social practices",
+              "Project Work Units 1–2: Surfing the net about social matters",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w5_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write about past habits"
+            ]
           }
         ]
       }
@@ -121,22 +182,37 @@
           {
             "lesson_id": "ticket1_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 27–34",
+              "Introduce unit theme: Health & Welfare",
+              "S: Discuss health-related issues"
+            ]
           },
           {
             "lesson_id": "ticket1_w7_l2",
             "title": "Vocabulary: Diet, obesity, fitness",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "diet, awareness, exercising, obesity, fitness"
+            ]
           },
           {
             "lesson_id": "ticket1_w7_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for the speaker's preferences"
+            ]
           },
           {
             "lesson_id": "ticket1_w7_l4",
             "title": "Functions: Seek & give advice, health problems",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Seek & give advice",
+              "Talk about health problems"
+            ]
           }
         ]
       },
@@ -146,22 +222,37 @@
           {
             "lesson_id": "ticket1_w8_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read, take notes and summarise a text"
+            ]
           },
           {
             "lesson_id": "ticket1_w8_l2",
             "title": "Grammar: Modals, present perfect",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Modals",
+              "Present perfect"
+            ]
           },
           {
             "lesson_id": "ticket1_w8_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Obesity",
+              "English & Fun: Caricature decoding",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w8_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a letter to seek advice"
+            ]
           }
         ]
       }
@@ -177,22 +268,39 @@
           {
             "lesson_id": "ticket1_w10_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 35–43",
+              "Introduce unit theme: Environment & Ecology",
+              "S: Engage in debates on the environment; present short presentations"
+            ]
           },
           {
             "lesson_id": "ticket1_w10_l2",
             "title": "Vocabulary: Waste, pollution, recycling",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "environment, waste, garbage, rubbish, sewage, landfill, dumps, toxic fumes",
+              "pollution, recycling, solar, nuclear, wind, renewable energy"
+            ]
           },
           {
             "lesson_id": "ticket1_w10_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for details",
+              "Identify speaker & theme"
+            ]
           },
           {
             "lesson_id": "ticket1_w10_l4",
             "title": "Functions: Make & respond to suggestions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Make & respond to suggestions",
+              "Accept / decline a suggestion"
+            ]
           }
         ]
       },
@@ -202,22 +310,37 @@
           {
             "lesson_id": "ticket1_w11_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read about waste problems"
+            ]
           },
           {
             "lesson_id": "ticket1_w11_l2",
             "title": "Grammar: too/enough, prepositions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "too / enough",
+              "Prepositions of time & place"
+            ]
           },
           {
             "lesson_id": "ticket1_w11_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Local & international green associations",
+              "Project Work Units 3–4: Environmental awareness posters",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w11_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a paragraph giving opinions"
+            ]
           }
         ]
       }
@@ -233,22 +356,36 @@
           {
             "lesson_id": "ticket1_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 44–50",
+              "Introduce unit theme: Entertainment",
+              "S: Talk about personal leisure activities"
+            ]
           },
           {
             "lesson_id": "ticket1_w13_l2",
             "title": "Vocabulary: Pastime, hobbies, leisure",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "entertainment, pastime, passion, hobbies, spend, enjoy, leisure"
+            ]
           },
           {
             "lesson_id": "ticket1_w13_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen, check predictions, listen for gist"
+            ]
           },
           {
             "lesson_id": "ticket1_w13_l4",
             "title": "Functions: Express interest and indifference",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Express interest and indifference"
+            ]
           }
         ]
       },
@@ -258,22 +395,36 @@
           {
             "lesson_id": "ticket1_w14_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Survey, skim & scan a text"
+            ]
           },
           {
             "lesson_id": "ticket1_w14_l2",
             "title": "Grammar: Past continuous",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past continuous"
+            ]
           },
           {
             "lesson_id": "ticket1_w14_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Sports contrast (Moroccan & Anglo-Saxon)",
+              "English & Fun: Crossword puzzle",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w14_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a film review"
+            ]
           }
         ]
       }
@@ -289,22 +440,37 @@
           {
             "lesson_id": "ticket1_w16_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 55–62",
+              "Introduce unit theme: Mass Media",
+              "S: Make an oral presentation; be a good communicator"
+            ]
           },
           {
             "lesson_id": "ticket1_w16_l2",
             "title": "Vocabulary: Mass media, network, audience",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "mass media, network, advert, editorial, audience, soap opera, sitcom, paparazzi, headlines",
+              "terrified, furious, disappointed, ecstatic, anxious, exhausted"
+            ]
           },
           {
             "lesson_id": "ticket1_w16_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen to news on the radio"
+            ]
           },
           {
             "lesson_id": "ticket1_w16_l4",
             "title": "Functions: Talk about emotions and surprise",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about emotions, feelings, attitudes and surprise"
+            ]
           }
         ]
       },
@@ -314,22 +480,36 @@
           {
             "lesson_id": "ticket1_w17_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read to recall"
+            ]
           },
           {
             "lesson_id": "ticket1_w17_l2",
             "title": "Grammar: Passive and active constructions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Passive and active constructions"
+            ]
           },
           {
             "lesson_id": "ticket1_w17_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Stereotypes",
+              "Project Work Units 5–6: Poster design",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w17_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write an e-mail"
+            ]
           }
         ]
       }
@@ -345,22 +525,38 @@
           {
             "lesson_id": "ticket1_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 63–69",
+              "Introduce unit theme: Celebrations",
+              "S: Talk about different celebrations"
+            ]
           },
           {
             "lesson_id": "ticket1_w19_l2",
             "title": "Vocabulary: Holidays, customs, traditions",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "holidays, festivities, celebrations, customs, traditions",
+              "Halloween, Thanksgiving, Saint Valentine, Easter, Weddings, Mother's Day, Ashura, Ramadan"
+            ]
           },
           {
             "lesson_id": "ticket1_w19_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Identify the topic",
+              "Distinguish national / international celebrations"
+            ]
           },
           {
             "lesson_id": "ticket1_w19_l4",
             "title": "Functions: Ways of apologising politely",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Ways of apologising politely"
+            ]
           }
         ]
       },
@@ -370,22 +566,38 @@
           {
             "lesson_id": "ticket1_w20_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read to check predictions",
+              "Reorder ideas"
+            ]
           },
           {
             "lesson_id": "ticket1_w20_l2",
             "title": "Grammar: Relative clauses & pronouns",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Relative clauses",
+              "Relative pronouns / adverbs"
+            ]
           },
           {
             "lesson_id": "ticket1_w20_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Compare celebrations across cultures",
+              "Review: Units 5–6",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w20_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a personal letter describing a celebration"
+            ]
           }
         ]
       }
@@ -401,22 +613,38 @@
           {
             "lesson_id": "ticket1_w22_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 70–78",
+              "Introduce unit theme: Our Cultural Heritage",
+              "S: Talk about Morocco's cultural heritage"
+            ]
           },
           {
             "lesson_id": "ticket1_w22_l2",
             "title": "Vocabulary: Values, greeting customs, patrimony",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "artistic & aesthetic performances, human values and standards",
+              "greeting and eating customs, cultural patrimony"
+            ]
           },
           {
             "lesson_id": "ticket1_w22_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for details",
+              "Take notes"
+            ]
           },
           {
             "lesson_id": "ticket1_w22_l4",
             "title": "Functions: Express possibility",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Express possibility (can / could / may / might)"
+            ]
           }
         ]
       },
@@ -426,22 +654,37 @@
           {
             "lesson_id": "ticket1_w23_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for writer's purpose & specific information"
+            ]
           },
           {
             "lesson_id": "ticket1_w23_l2",
             "title": "Grammar: Conditional 0 and 1, phrasal verbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Conditional 0 and 1",
+              "Phrasal verbs"
+            ]
           },
           {
             "lesson_id": "ticket1_w23_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: British vs Moroccan eating manners — do's and don'ts",
+              "Project Work Units 7–8: E-mail questionnaire on celebrations",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w23_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a biography"
+            ]
           }
         ]
       }
@@ -457,22 +700,36 @@
           {
             "lesson_id": "ticket1_w25_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 79–85",
+              "Introduce unit theme: Human Rights",
+              "S: Talk about Human Rights"
+            ]
           },
           {
             "lesson_id": "ticket1_w25_l2",
             "title": "Vocabulary: Right, dignity, tolerance",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "right, dignity, penalty, maltreatment, amnesty, non-violent, conscience, tolerance"
+            ]
           },
           {
             "lesson_id": "ticket1_w25_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen to a song about human rights and solidarity"
+            ]
           },
           {
             "lesson_id": "ticket1_w25_l4",
             "title": "Functions: Express hopes and wishes",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Express hopes and wishes"
+            ]
           }
         ]
       },
@@ -482,22 +739,37 @@
           {
             "lesson_id": "ticket1_w26_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for specific information"
+            ]
           },
           {
             "lesson_id": "ticket1_w26_l2",
             "title": "Grammar: Reported speech, conditional 2",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reported speech",
+              "Conditional 2"
+            ]
           },
           {
             "lesson_id": "ticket1_w26_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Human Rights associations",
+              "English & Fun: Funny signs",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w26_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a formal letter to a VIP official"
+            ]
           }
         ]
       }
@@ -513,22 +785,37 @@
           {
             "lesson_id": "ticket1_w28_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 86–93",
+              "Introduce unit theme: Travel & Holiday",
+              "S: Talk about travel"
+            ]
           },
           {
             "lesson_id": "ticket1_w28_l2",
             "title": "Vocabulary: Journey, luggage, destination",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "journey, head for, check in, luggage, destination, hitch-hike, accommodation"
+            ]
           },
           {
             "lesson_id": "ticket1_w28_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for gist",
+              "Take notes"
+            ]
           },
           {
             "lesson_id": "ticket1_w28_l4",
             "title": "Functions: Make promises and show surprise",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Make promises and show surprise"
+            ]
           }
         ]
       },
@@ -538,22 +825,37 @@
           {
             "lesson_id": "ticket1_w29_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read to check predictions",
+              "Information transfer"
+            ]
           },
           {
             "lesson_id": "ticket1_w29_l2",
             "title": "Grammar: Future simple and future plans",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Future simple and future plans (will vs going to)"
+            ]
           },
           {
             "lesson_id": "ticket1_w29_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: British vs Moroccan travel habits",
+              "Project Work Units 9–10: Design a tour guide",
+              "Grammar & language practice"
+            ]
           },
           {
             "lesson_id": "ticket1_w29_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write a personal letter"
+            ]
           }
         ]
       }

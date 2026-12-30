@@ -5,6 +5,7 @@ import {
   ArrowLeft,
   ArrowRight,
   Download,
+  FileSpreadsheet,
   GraduationCap,
   Loader2,
   Pencil,
@@ -13,6 +14,9 @@ import {
   Trash2,
   X,
 } from "lucide-react";
+import { ExtraRubricView } from "../components/gradebook/ExtraRubricView";
+import { MassarExportModal } from "../components/gradebook/MassarExportModal";
+import { StudentProfileDrawer } from "../components/students/StudentProfileDrawer";
 import { useLiveCockpit } from "../context/LiveCockpitContext";
 import {
   createGradeColumn,
@@ -41,6 +45,10 @@ export function GradebookView() {
   const [classes, setClasses] = useState<ClassRecord[]>([]);
   const [selectedClassId, setSelectedClassId] = useState<string | null>(cockpitClassId);
   const [semester, setSemester] = useState<1 | 2>(1);
+  const [subTab, setSubTab] = useState<"main" | "extra">("main");
+  const [profileStudentId, setProfileStudentId] = useState<string | null>(null);
+  const [massarModalOpen, setMassarModalOpen] = useState(false);
+  const [extraRefreshToken, setExtraRefreshToken] = useState(0);
   const [data, setData] = useState<GradebookResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -438,36 +446,84 @@ export function GradebookView() {
               </button>
             ))}
           </div>
+
+          <div className="segmented-track">
+            {(
+              [
+                { key: "main", label: "Main Grades" },
+                { key: "extra", label: "Participation / Extra" },
+              ] as const
+            ).map((tab) => (
+              <button
+                key={tab.key}
+                type="button"
+                onClick={() => {
+                  setSubTab(tab.key);
+                  if (tab.key === "main") {
+                    void loadGradebook(selectedClassId, semester);
+                  }
+                }}
+                className={`rounded-lg px-3.5 py-1.5 text-xs cursor-pointer transition-colors ${
+                  subTab === tab.key
+                    ? "segmented-pill-active"
+                    : "font-medium text-text-muted hover:text-text-main"
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <span
-            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold tabular-nums ${
-              weightIsExact ? "wcag-pass-badge" : "wcag-warning-banner"
-            }`}
-          >
-            {weightIsExact
-              ? `Total: ${formattedTotalWeight}%`
-              : `Total: ${formattedTotalWeight}% (should equal 100%)`}
-          </span>
-          <button
-            type="button"
-            onClick={openAddColumn}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-accent px-3.5 py-2 text-xs font-bold text-bg-main hover:opacity-90 cursor-pointer transition-opacity"
-          >
-            <Plus className="h-3.5 w-3.5" />
-            Add Column
-          </button>
-          <button
-            type="button"
-            onClick={() => void handleExportCsv()}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-bg-elevated border border-border px-3.5 py-2 text-xs font-semibold text-text-main hover:border-accent cursor-pointer transition-colors"
-          >
-            <Download className="h-3.5 w-3.5 text-accent" />
-            Export CSV
-          </button>
-        </div>
+        {subTab === "main" && (
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold tabular-nums ${
+                weightIsExact ? "wcag-pass-badge" : "wcag-warning-banner"
+              }`}
+            >
+              {weightIsExact
+                ? `Total: ${formattedTotalWeight}%`
+                : `Total: ${formattedTotalWeight}% (should equal 100%)`}
+            </span>
+            <button
+              type="button"
+              onClick={openAddColumn}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-accent px-3.5 py-2 text-xs font-bold text-bg-main hover:opacity-90 cursor-pointer transition-opacity"
+            >
+              <Plus className="h-3.5 w-3.5" />
+              Add Column
+            </button>
+            <button
+              type="button"
+              onClick={() => void handleExportCsv()}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-bg-elevated border border-border px-3.5 py-2 text-xs font-semibold text-text-main hover:border-accent cursor-pointer transition-colors"
+            >
+              <Download className="h-3.5 w-3.5 text-accent" />
+              Export CSV
+            </button>
+            <button
+              type="button"
+              onClick={() => setMassarModalOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-bg-elevated border border-accent/60 px-3.5 py-2 text-xs font-semibold text-accent hover:bg-accent hover:text-bg-main cursor-pointer transition-colors"
+            >
+              <FileSpreadsheet className="h-3.5 w-3.5" />
+              Export for Massar
+            </button>
+          </div>
+        )}
       </section>
+
+      {subTab === "extra" && selectedClassId ? (
+        <ExtraRubricView
+          classId={selectedClassId}
+          semester={semester}
+          refreshToken={extraRefreshToken}
+          onSelectStudent={(sid) => setProfileStudentId(sid)}
+          onSynced={() => void loadGradebook(selectedClassId, semester)}
+        />
+      ) : (
+        <>
 
       {error && (
         <div className="wcag-warning-banner rounded-xl px-4 py-2.5 text-xs">{error}</div>
@@ -498,6 +554,13 @@ export function GradebookView() {
                     <div className="font-bold text-text-main text-xs truncate" title={col.name}>
                       {col.name}
                     </div>
+                    {col.system_role === "extra" && (
+                      <div className="mt-0.5">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-bg-elevated border border-accent/60 px-2 py-0.5 text-[9px] font-bold text-accent">
+                          Linked
+                        </span>
+                      </div>
+                    )}
                     <div className="text-[10px] font-mono text-text-muted mt-0.5">
                       {Number.isInteger(col.weight)
                         ? `${col.weight}%`
@@ -570,7 +633,13 @@ export function GradebookView() {
                         {student.roster_order || rowIdx + 1}
                       </td>
                       <td className="sticky left-[48px] z-10 bg-bg-surface border-r border-border px-4 py-2 font-semibold text-text-main">
-                        {student.full_name}
+                        <button
+                          type="button"
+                          onClick={() => setProfileStudentId(student.id)}
+                          className="text-left hover:text-accent cursor-pointer transition-colors"
+                        >
+                          {student.full_name}
+                        </button>
                       </td>
 
                       {(data?.columns ?? []).map((col, colIdx) => {
@@ -664,8 +733,35 @@ export function GradebookView() {
       <p className="text-[11px] text-text-muted">
         Keyboard shortcuts: <kbd className="font-mono">Enter</kbd> / <kbd className="font-mono">↓</kbd>{" "}
         save &amp; move down · <kbd className="font-mono">Tab</kbd> move right · Arrow keys navigate.
-        Clear a cell to remove a grade.
+        Clear a cell to remove a grade. Click any student name to view their profile.
       </p>
+        </>
+      )}
+
+      <StudentProfileDrawer
+        studentId={profileStudentId}
+        initialSemester={semester}
+        onClose={() => setProfileStudentId(null)}
+        onDataChanged={() => {
+          void loadGradebook(selectedClassId, semester);
+          setExtraRefreshToken((t) => t + 1);
+        }}
+      />
+
+      {massarModalOpen && selectedClassId && data && (
+        <MassarExportModal
+          classId={selectedClassId}
+          className={data.class_name}
+          semester={semester}
+          onClose={() => setMassarModalOpen(false)}
+          onExported={(summary) => {
+            flashNotice(
+              `Massar export saved (${summary.written_cells} written · ${summary.kept_template_cells} kept · ${summary.skipped_unmatched} unmatched).`
+            );
+            void loadGradebook(selectedClassId, semester);
+          }}
+        />
+      )}
 
       {/* Add / Edit Column Modal */}
       {columnModalOpen && (

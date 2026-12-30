@@ -16,6 +16,8 @@ pub struct GradeColumnRecord {
     pub weight: f64,
     pub max_score: f64,
     pub sort_order: i32,
+    #[serde(default)]
+    pub system_role: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -74,7 +76,8 @@ pub fn get_gradebook_in_conn(
     let mut c_stmt = conn
         .prepare(
             "SELECT id, class_id, semester, name,
-                    COALESCE(weight, 25.0), COALESCE(max_score, 20.0), COALESCE(sort_order, 0)
+                    COALESCE(weight, 25.0), COALESCE(max_score, 20.0), COALESCE(sort_order, 0),
+                    system_role
              FROM grade_columns
              WHERE class_id = ?1 AND semester = ?2
              ORDER BY sort_order ASC, name COLLATE NOCASE ASC",
@@ -90,6 +93,7 @@ pub fn get_gradebook_in_conn(
                 weight: row.get(4)?,
                 max_score: row.get(5)?,
                 sort_order: row.get(6)?,
+                system_role: row.get(7)?,
             })
         })
         .map_err(|e| format!("Failed to query grade columns: {e}"))?
@@ -99,7 +103,7 @@ pub fn get_gradebook_in_conn(
     let mut s_stmt = conn
         .prepare(
             "SELECT id, class_id, full_name, seat_row, seat_col, seat_side,
-                    COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0)
+                    COALESCE(task_flag, 0), task_note, COALESCE(roster_order, 0), massar_code
              FROM students
              WHERE class_id = ?1
              ORDER BY roster_order ASC, rowid ASC",
@@ -117,6 +121,7 @@ pub fn get_gradebook_in_conn(
                 task_flag: row.get(6)?,
                 task_note: row.get(7)?,
                 roster_order: row.get(8)?,
+                massar_code: row.get(9)?,
             })
         })
         .map_err(|e| format!("Failed to query students: {e}"))?
@@ -188,6 +193,7 @@ pub fn create_grade_column_in_conn(
         weight,
         max_score,
         sort_order: next_order,
+        system_role: None,
     })
 }
 
@@ -211,7 +217,8 @@ pub fn update_grade_column_in_conn(
 
     conn.query_row(
         "SELECT id, class_id, semester, name,
-                COALESCE(weight, 1.0), COALESCE(max_score, 20.0), COALESCE(sort_order, 0)
+                COALESCE(weight, 1.0), COALESCE(max_score, 20.0), COALESCE(sort_order, 0),
+                system_role
          FROM grade_columns WHERE id = ?1",
         params![column_id],
         |row| {
@@ -223,6 +230,7 @@ pub fn update_grade_column_in_conn(
                 weight: row.get(4)?,
                 max_score: row.get(5)?,
                 sort_order: row.get(6)?,
+                system_role: row.get(7)?,
             })
         },
     )

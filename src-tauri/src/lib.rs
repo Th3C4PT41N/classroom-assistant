@@ -5,11 +5,13 @@ mod db;
 mod gcal;
 mod gradebook;
 mod holidays;
+mod massar;
 mod progression;
 mod projector;
 mod resources;
 mod seating;
 mod shortcuts;
+mod student_insights;
 
 use tauri::{Manager, RunEvent, WindowEvent};
 #[cfg(desktop)]
@@ -126,6 +128,22 @@ pub fn run() {
             gcal::gcal_connect,
             gcal::gcal_disconnect,
             gcal::gcal_sync_now,
+            gcal::gcal_clear_calendar,
+            student_insights::get_extra_rubric_settings,
+            student_insights::save_extra_rubric_settings,
+            student_insights::get_class_extra_matrix,
+            student_insights::upsert_student_extra_scores,
+            student_insights::sync_extra_to_gradebook,
+            student_insights::link_extra_grade_column,
+            student_insights::get_student_profile,
+            student_insights::delete_student_session_event,
+            student_insights::export_extra_matrix_csv,
+            massar::import_massar_template,
+            massar::get_massar_template_info,
+            massar::delete_massar_template,
+            massar::save_massar_column_mappings,
+            massar::save_student_massar_links,
+            massar::export_massar_xlsx,
         ])
         .build(tauri::generate_context!());
 

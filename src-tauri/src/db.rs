@@ -42,7 +42,8 @@ CREATE TABLE IF NOT EXISTS students (
     seat_side TEXT,
     task_flag INT DEFAULT 0,
     task_note TEXT,
-    roster_order INTEGER DEFAULT 0
+    roster_order INTEGER DEFAULT 0,
+    massar_code TEXT
 );
 
 CREATE TABLE IF NOT EXISTS session_logs (
@@ -84,7 +85,19 @@ CREATE TABLE IF NOT EXISTS grade_columns (
     name TEXT,
     weight REAL DEFAULT 25.0,
     max_score REAL DEFAULT 20.0,
-    sort_order INT
+    sort_order INT,
+    system_role TEXT
+);
+
+CREATE TABLE IF NOT EXISTS student_extra_scores (
+    student_id TEXT NOT NULL,
+    semester INTEGER NOT NULL,
+    behavior_override REAL,
+    participation_override REAL,
+    homework_score REAL,
+    notebook_score REAL,
+    updated_at TEXT,
+    PRIMARY KEY(student_id, semester)
 );
 
 CREATE TABLE IF NOT EXISTS grades (
@@ -112,6 +125,29 @@ CREATE TABLE IF NOT EXISTS calendar_sync_map (
     google_event_id TEXT NOT NULL,
     payload_hash TEXT NOT NULL,
     synced_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS massar_templates (
+    class_id TEXT NOT NULL,
+    semester INTEGER NOT NULL,
+    stored_path TEXT NOT NULL,
+    original_filename TEXT NOT NULL,
+    sheet_class_label TEXT,
+    template_semester INTEGER,
+    subject_code TEXT,
+    student_count INTEGER,
+    imported_at TEXT NOT NULL,
+    PRIMARY KEY(class_id, semester)
+);
+
+CREATE TABLE IF NOT EXISTS massar_column_mappings (
+    class_id TEXT NOT NULL,
+    semester INTEGER NOT NULL,
+    massar_marker TEXT NOT NULL,
+    grade_column_ids_json TEXT NOT NULL DEFAULT '[]',
+    combine_mode TEXT NOT NULL DEFAULT 'avg_equal',
+    overwrite_existing INTEGER DEFAULT 0,
+    PRIMARY KEY(class_id, semester, massar_marker)
 );
 "#;
 
@@ -235,10 +271,92 @@ fn migrate_legacy_grade_weights(conn: &Connection) -> Result<(), rusqlite::Error
     Ok(())
 }
 
+fn migrate_grade_columns_system_role(conn: &Connection) -> Result<(), rusqlite::Error> {
+    let mut has_column = false;
+    {
+        let mut stmt = conn.prepare("PRAGMA table_info(grade_columns)")?;
+        let rows = stmt.query_map([], |row| row.get::<_, String>(1))?;
+        for col_name in rows {
+            if col_name? == "system_role" {
+                has_column = true;
+                break;
+            }
+        }
+    }
+
+    if !has_column {
+        conn.execute_batch("ALTER TABLE grade_columns ADD COLUMN system_role TEXT;")?;
+    }
+
+    let groups: Vec<(String, i32)> = {
+        let mut stmt = conn.prepare("SELECT DISTINCT class_id, semester FROM grade_columns")?;
+        let rows = stmt.query_map([], |row| Ok((row.get::<_, String>(0)?, row.get::<_, i32>(1)?)))?;
+        let mut out = Vec::new();
+        for r in rows {
+            out.push(r?);
+        }
+        out
+    };
+
+    for (class_id, semester) in groups {
+        let already_linked: i64 = conn.query_row(
+            "SELECT COUNT(*) FROM grade_columns
+             WHERE class_id = ?1 AND semester = ?2 AND system_role = 'extra'",
+            params![class_id, semester],
+            |row| row.get(0),
+        )?;
+        if already_linked > 0 {
+            continue;
+        }
+
+        let candidate: Option<String> = conn
+            .query_row(
+                "SELECT id FROM grade_columns
+                 WHERE class_id = ?1 AND semester = ?2
+                   AND (LOWER(TRIM(name)) LIKE '%participation%' OR LOWER(TRIM(name)) LIKE '%extra%')
+                 ORDER BY sort_order ASC, rowid ASC
+                 LIMIT 1",
+                params![class_id, semester],
+                |row| row.get(0),
+            )
+            .optional()?;
+
+        if let Some(col_id) = candidate {
+            conn.execute(
+                "UPDATE grade_columns SET system_role = 'extra' WHERE id = ?1",
+                params![col_id],
+            )?;
+        }
+    }
+
+    Ok(())
+}
+
+fn migrate_students_massar_code(conn: &Connection) -> Result<(), rusqlite::Error> {
+    let mut has_column = false;
+    {
+        let mut stmt = conn.prepare("PRAGMA table_info(students)")?;
+        let rows = stmt.query_map([], |row| row.get::<_, String>(1))?;
+        for col_name in rows {
+            if col_name? == "massar_code" {
+                has_column = true;
+                break;
+            }
+        }
+    }
+
+    if !has_column {
+        conn.execute_batch("ALTER TABLE students ADD COLUMN massar_code TEXT;")?;
+    }
+    Ok(())
+}
+
 pub fn run_migrations(conn: &Connection) -> Result<(), rusqlite::Error> {
     conn.execute_batch(SCHEMA_SQL)?;
     migrate_students_roster_order(conn)?;
     migrate_legacy_grade_weights(conn)?;
+    migrate_grade_columns_system_role(conn)?;
+    migrate_students_massar_code(conn)?;
     Ok(())
 }
 
@@ -388,8 +506,11 @@ mod tests {
             "grades",
             "holidays",
             "lesson_resources",
+            "massar_column_mappings",
+            "massar_templates",
             "session_logs",
             "settings",
+            "student_extra_scores",
             "student_session_events",
             "students",
         ];
@@ -458,5 +579,35 @@ mod tests {
                 .collect()
         };
         assert_eq!(weights, vec![25.0, 25.0, 25.0, 25.0]);
+
+        let roles: Vec<(String, Option<String>)> = {
+            let mut stmt = conn
+                .prepare("SELECT id, system_role FROM grade_columns WHERE class_id = 'c1' AND semester = 1 ORDER BY sort_order ASC")
+                .unwrap();
+            stmt.query_map([], |r| Ok((r.get(0)?, r.get(1)?)))
+                .unwrap()
+                .map(|r| r.unwrap())
+                .collect()
+        };
+        assert_eq!(
+            roles,
+            vec![
+                ("g1".into(), None),
+                ("g2".into(), None),
+                ("g3".into(), None),
+                ("g4".into(), Some("extra".into())),
+            ]
+        );
+
+        let has_massar_code: bool = {
+            let mut stmt = conn.prepare("PRAGMA table_info(students)").unwrap();
+            let cols: Vec<String> = stmt
+                .query_map([], |r| r.get(1))
+                .unwrap()
+                .map(|r| r.unwrap())
+                .collect();
+            cols.iter().any(|c| c == "massar_code")
+        };
+        assert!(has_massar_code);
     }
 }

@@ -9,17 +9,32 @@
           {
             "lesson_id": "cc_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 12–19",
+              "Introduce unit theme: Personal Relations",
+              "S: Introducing oneself to the class",
+              "L: Identifying participants, roles & setting"
+            ]
           },
           {
             "lesson_id": "cc_w1_l2",
             "title": "Grammar: Verb to be; subject pronouns",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Verb \"to be\" (all forms)",
+              "Subject pronouns"
+            ]
           },
           {
             "lesson_id": "cc_w1_l3",
             "title": "Functions: Introducing self & others; greeting",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Introducing self & others",
+              "Greeting",
+              "Talking about family"
+            ]
           }
         ]
       },
@@ -29,17 +44,28 @@
           {
             "lesson_id": "cc_w2_l1",
             "title": "Vocabulary: Countries, nationalities, languages & family",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Countries, nationalities & languages",
+              "Family members",
+              "Physical appearance & character"
+            ]
           },
           {
             "lesson_id": "cc_w2_l2",
             "title": "Grammar: Possessive adjectives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Possessive adjectives (my, your, his, her, its, our, their)"
+            ]
           },
           {
             "lesson_id": "cc_w2_l3",
             "title": "Reading: Reading for specific information",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Reading for specific information"
+            ]
           }
         ]
       },
@@ -49,17 +75,27 @@
           {
             "lesson_id": "cc_w3_l1",
             "title": "Grammar: Wh-questions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Wh-questions (who, what, where, how old…)"
+            ]
           },
           {
             "lesson_id": "cc_w3_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Greetings; proverbs; word connotations",
+              "Grammar review / consolidation"
+            ]
           },
           {
             "lesson_id": "cc_w3_l3",
             "title": "Writing: A short text following a model",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A short text following a model"
+            ]
           }
         ]
       }
@@ -75,17 +111,31 @@
           {
             "lesson_id": "cc_w4_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 20–26",
+              "Introduce unit theme: Education",
+              "S: Talking about the family tree",
+              "L: Listening for specific information; note-taking"
+            ]
           },
           {
             "lesson_id": "cc_w4_l2",
             "title": "Grammar: Possessive case; simple present",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Possessive case ('s / s')",
+              "Simple present tense"
+            ]
           },
           {
             "lesson_id": "cc_w4_l3",
             "title": "Functions: Exchanging personal information; timetables",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Exchanging personal information",
+              "Daily activities & timetables"
+            ]
           }
         ]
       },
@@ -95,17 +145,29 @@
           {
             "lesson_id": "cc_w5_l1",
             "title": "Vocabulary: Classroom objects, occupations, subjects",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Classroom objects",
+              "Occupations",
+              "School subjects"
+            ]
           },
           {
             "lesson_id": "cc_w5_l2",
             "title": "Grammar: Prepositions of time",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Prepositions of time (in, on, at…)"
+            ]
           },
           {
             "lesson_id": "cc_w5_l3",
             "title": "Reading: Predicting; reference; scanning & skimming",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Predicting & reference",
+              "Scanning & skimming"
+            ]
           }
         ]
       },
@@ -115,17 +177,27 @@
           {
             "lesson_id": "cc_w6_l1",
             "title": "Grammar: Frequency adverbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Frequency adverbs (always, usually, often, sometimes, never)"
+            ]
           },
           {
             "lesson_id": "cc_w6_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: School uniforms & holidays; education systems",
+              "Project & Review: Units 1–2"
+            ]
           },
           {
             "lesson_id": "cc_w6_l3",
             "title": "Writing: Short texts following a model",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Short texts following a model or from notes"
+            ]
           }
         ]
       }
@@ -141,17 +213,31 @@
           {
             "lesson_id": "cc_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 27–34",
+              "Introduce unit theme: Food",
+              "S: Talking about eating habits in Morocco",
+              "L: Setting, topic & process; note-taking"
+            ]
           },
           {
             "lesson_id": "cc_w7_l2",
             "title": "Grammar: Intensifiers: some, any, a lot",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Intensifiers & quantifiers: some, any, a lot of"
+            ]
           },
           {
             "lesson_id": "cc_w7_l3",
             "title": "Functions: Ordering a meal; inviting, accepting, declining",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Ordering a meal",
+              "Inviting, accepting & declining",
+              "Talking about quantities"
+            ]
           }
         ]
       },
@@ -161,17 +247,28 @@
           {
             "lesson_id": "cc_w8_l1",
             "title": "Vocabulary: Food items & containers",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Food items: vegetables, fruits, meat, grains, dairy",
+              "Food containers"
+            ]
           },
           {
             "lesson_id": "cc_w8_l2",
             "title": "Grammar: Quantifiers: much, many",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Quantifiers: much & many"
+            ]
           },
           {
             "lesson_id": "cc_w8_l3",
             "title": "Reading: Menus; predicting; understanding a process",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Menus & predicting",
+              "Understanding a process"
+            ]
           }
         ]
       },
@@ -181,17 +278,28 @@
           {
             "lesson_id": "cc_w9_l1",
             "title": "Grammar: A few, a little",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Quantifiers: a few & a little"
+            ]
           },
           {
             "lesson_id": "cc_w9_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Food & food habits across cultures",
+              "Grammar review / consolidation"
+            ]
           },
           {
             "lesson_id": "cc_w9_l3",
             "title": "Writing: Describing a process; paragraph from cues",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Describing a process",
+              "Paragraph from cues"
+            ]
           }
         ]
       }
@@ -207,17 +315,31 @@
           {
             "lesson_id": "cc_w10_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 35–42",
+              "Introduce unit theme: Shopping",
+              "S: Presenting a recipe",
+              "L: Setting, participants & roles; note-taking"
+            ]
           },
           {
             "lesson_id": "cc_w10_l2",
             "title": "Grammar: Comparatives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Comparatives (short, long, irregular)"
+            ]
           },
           {
             "lesson_id": "cc_w10_l3",
             "title": "Functions: Asking about prices; preferences; comparisons",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Asking about prices",
+              "Preferences & comparisons",
+              "Offering help"
+            ]
           }
         ]
       },
@@ -227,17 +349,29 @@
           {
             "lesson_id": "cc_w11_l1",
             "title": "Vocabulary: Shopping places, clothes, colours",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Shopping places",
+              "Clothes for men, women & children",
+              "Colours & materials"
+            ]
           },
           {
             "lesson_id": "cc_w11_l2",
             "title": "Grammar: Demonstratives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Demonstratives (this, that, these, those)"
+            ]
           },
           {
             "lesson_id": "cc_w11_l3",
             "title": "Reading: Main idea; meaning from context; reading ads",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Main idea & meaning from context",
+              "Reading ads"
+            ]
           }
         ]
       },
@@ -247,17 +381,28 @@
           {
             "lesson_id": "cc_w12_l1",
             "title": "Grammar: Present continuous",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present continuous tense"
+            ]
           },
           {
             "lesson_id": "cc_w12_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Shopping & bargaining across cultures",
+              "Project & Review: Units 3–4"
+            ]
           },
           {
             "lesson_id": "cc_w12_l3",
             "title": "Writing: Capitalisation; scrambled sentences",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Capitalisation",
+              "Scrambled sentences → conversation"
+            ]
           }
         ]
       }
@@ -273,17 +418,31 @@
           {
             "lesson_id": "cc_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 43–50",
+              "Introduce unit theme: Recreation",
+              "S: Presenting survey results about watching TV",
+              "L: Note-taking; interpreting a picture"
+            ]
           },
           {
             "lesson_id": "cc_w13_l2",
             "title": "Grammar: Comparatives & superlatives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Comparatives & superlatives"
+            ]
           },
           {
             "lesson_id": "cc_w13_l3",
             "title": "Functions: Likes & dislikes; invitations; opinions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Likes & dislikes",
+              "Invitations & opinions",
+              "Agreeing & disagreeing"
+            ]
           }
         ]
       },
@@ -293,17 +452,27 @@
           {
             "lesson_id": "cc_w14_l1",
             "title": "Vocabulary: Recreation activities: outdoors & indoors",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Recreation activities: outdoors & indoors"
+            ]
           },
           {
             "lesson_id": "cc_w14_l2",
             "title": "Grammar: Future: present continuous",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Future using present continuous"
+            ]
           },
           {
             "lesson_id": "cc_w14_l3",
             "title": "Reading: Cohesive devices; newspaper listings & brochures",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Cohesive devices",
+              "Newspaper listings & brochures"
+            ]
           }
         ]
       },
@@ -313,17 +482,28 @@
           {
             "lesson_id": "cc_w15_l1",
             "title": "Grammar: Future: going to, will",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Future: \"going to\" & \"will\""
+            ]
           },
           {
             "lesson_id": "cc_w15_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Leisure time & vacation jobs across cultures",
+              "Grammar review / consolidation"
+            ]
           },
           {
             "lesson_id": "cc_w15_l3",
             "title": "Writing: Capitalisation; a text from interview notes",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Capitalisation",
+              "A text from interview notes"
+            ]
           }
         ]
       }
@@ -339,17 +519,31 @@
           {
             "lesson_id": "cc_w16_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 54–61",
+              "Introduce unit theme: Health & Welfare",
+              "S: Presenting research results about vitamins",
+              "L: Note-taking; listening for specific information"
+            ]
           },
           {
             "lesson_id": "cc_w16_l2",
             "title": "Grammar: Modals: can, may, must, have to",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Modals: can, may, must, mustn't, have to, don't have to"
+            ]
           },
           {
             "lesson_id": "cc_w16_l3",
             "title": "Functions: Making suggestions; asking permission; ability",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Making suggestions",
+              "Asking for & giving permission",
+              "Expressing ability & necessity; making appointments"
+            ]
           }
         ]
       },
@@ -359,17 +553,29 @@
           {
             "lesson_id": "cc_w17_l1",
             "title": "Vocabulary: Parts of the body, health problems, medications",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Parts of the body",
+              "Health problems & common illnesses",
+              "Medications & practitioners"
+            ]
           },
           {
             "lesson_id": "cc_w17_l2",
             "title": "Grammar: If + imperative",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "If + imperative"
+            ]
           },
           {
             "lesson_id": "cc_w17_l3",
             "title": "Reading: Medical labels; deducing meaning; statistics",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Medical labels",
+              "Deducing meaning & reading statistics"
+            ]
           }
         ]
       },
@@ -379,17 +585,28 @@
           {
             "lesson_id": "cc_w18_l1",
             "title": "Grammar: Conjunctions: and, but, so, because",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Conjunctions: and, but, so, because"
+            ]
           },
           {
             "lesson_id": "cc_w18_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Staying healthy; where medicines are sold; home remedies",
+              "Project & Review: Units 5–6"
+            ]
           },
           {
             "lesson_id": "cc_w18_l3",
             "title": "Writing: Scrambled words & sentences; a short letter",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Scrambled words & sentences",
+              "A short letter"
+            ]
           }
         ]
       }
@@ -405,17 +622,30 @@
           {
             "lesson_id": "cc_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 62–68",
+              "Introduce unit theme: The Arts",
+              "S: Presenting the biography of a famous person",
+              "L: Note-taking; specific information & gist"
+            ]
           },
           {
             "lesson_id": "cc_w19_l2",
             "title": "Grammar: Simple past: regular verbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple past: regular verbs (all forms)"
+            ]
           },
           {
             "lesson_id": "cc_w19_l3",
             "title": "Functions: Describing past events; talking about art forms",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Describing past events",
+              "Talking about art forms & artists"
+            ]
           }
         ]
       },
@@ -425,17 +655,27 @@
           {
             "lesson_id": "cc_w20_l1",
             "title": "Vocabulary: Art forms: music, cinema, painting",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Art forms: music, cinema, painting"
+            ]
           },
           {
             "lesson_id": "cc_w20_l2",
             "title": "Grammar: Simple past: irregular verbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple past: irregular verbs (all forms)"
+            ]
           },
           {
             "lesson_id": "cc_w20_l3",
             "title": "Reading: Answering factual questions; scanning",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Answering factual questions",
+              "Scanning & skimming"
+            ]
           }
         ]
       },
@@ -445,17 +685,28 @@
           {
             "lesson_id": "cc_w21_l1",
             "title": "Grammar: Wh-questions in the past",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Wh-questions in the past"
+            ]
           },
           {
             "lesson_id": "cc_w21_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Moroccan music as cultural heritage; value of folk music",
+              "Biography presentations"
+            ]
           },
           {
             "lesson_id": "cc_w21_l3",
             "title": "Writing: Copying a short text; writing a biography",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Copying a short text",
+              "Writing a biography"
+            ]
           }
         ]
       }
@@ -471,17 +722,30 @@
           {
             "lesson_id": "cc_w22_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 69–75",
+              "Introduce unit theme: Science & Technology",
+              "S: Presenting research on a scientist or an inventor",
+              "L: Specific information; note-taking; topic & referents"
+            ]
           },
           {
             "lesson_id": "cc_w22_l2",
             "title": "Grammar: Question tags",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Question tags"
+            ]
           },
           {
             "lesson_id": "cc_w22_l3",
             "title": "Functions: Giving & eliciting information about past events",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Giving & eliciting information about past events",
+              "Talking about inventions & inventors"
+            ]
           }
         ]
       },
@@ -491,17 +755,28 @@
           {
             "lesson_id": "cc_w23_l1",
             "title": "Vocabulary: Science & technology, computers",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Science & technology",
+              "Computer vocabulary & word derivation"
+            ]
           },
           {
             "lesson_id": "cc_w23_l2",
             "title": "Grammar: Reflexive pronouns",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reflexive pronouns"
+            ]
           },
           {
             "lesson_id": "cc_w23_l3",
             "title": "Reading: Scanning & skimming; inferring; acronyms",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Scanning & skimming",
+              "Inferring, reference & acronyms"
+            ]
           }
         ]
       },
@@ -511,17 +786,28 @@
           {
             "lesson_id": "cc_w24_l1",
             "title": "Grammar: Past continuous vs simple past",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past continuous vs simple past"
+            ]
           },
           {
             "lesson_id": "cc_w24_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Famous Arab scientists & modern science",
+              "Project & Review: Units 7–8"
+            ]
           },
           {
             "lesson_id": "cc_w24_l3",
             "title": "Writing: A bio sketch; short e-mail messages",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A bio sketch",
+              "Short e-mail messages to friends"
+            ]
           }
         ]
       }
@@ -537,17 +823,31 @@
           {
             "lesson_id": "cc_w25_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 76–83",
+              "Introduce unit theme: Environment & Ecology",
+              "S: Presenting dos & don'ts related to ecology",
+              "L: Listening for details; setting; note-taking"
+            ]
           },
           {
             "lesson_id": "cc_w25_l2",
             "title": "Grammar: Present perfect with yet, already",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present perfect with yet & already"
+            ]
           },
           {
             "lesson_id": "cc_w25_l3",
             "title": "Functions: Talking about environmental issues; possibility",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talking about environmental issues",
+              "Expressing possibility & opinions",
+              "Agreeing & disagreeing"
+            ]
           }
         ]
       },
@@ -557,17 +857,27 @@
           {
             "lesson_id": "cc_w26_l1",
             "title": "Vocabulary: Environment: pollution, deforestation",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Environment: pollution, deforestation, desertification…"
+            ]
           },
           {
             "lesson_id": "cc_w26_l2",
             "title": "Grammar: Present perfect with ever, never",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present perfect with ever & never"
+            ]
           },
           {
             "lesson_id": "cc_w26_l3",
             "title": "Reading: Cause & effect; main idea; deducing meaning",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Cause & effect & main idea",
+              "Deducing meaning & predicting"
+            ]
           }
         ]
       },
@@ -577,17 +887,29 @@
           {
             "lesson_id": "cc_w27_l1",
             "title": "Grammar: Present perfect vs simple past; may=could",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present perfect vs simple past",
+              "May = could (possibility)"
+            ]
           },
           {
             "lesson_id": "cc_w27_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Ecological issues & their effects on the environment",
+              "Grammar review / consolidation"
+            ]
           },
           {
             "lesson_id": "cc_w27_l3",
             "title": "Writing: Reviewing & rewriting; a formal letter",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Reviewing & rewriting own work",
+              "A formal letter"
+            ]
           }
         ]
       }
@@ -603,17 +925,31 @@
           {
             "lesson_id": "cc_w28_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 84–90",
+              "Introduce unit theme: Economy",
+              "S: Presenting art work related to the environment",
+              "L: Main idea, details & gist"
+            ]
           },
           {
             "lesson_id": "cc_w28_l2",
             "title": "Grammar: Review of tenses (present)",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Review of tenses: simple present & present continuous"
+            ]
           },
           {
             "lesson_id": "cc_w28_l3",
             "title": "Functions: Rehearsed oral presentation; giving directions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Rehearsed oral presentation",
+              "Talking about surveys & economic issues",
+              "Asking for & giving directions"
+            ]
           }
         ]
       },
@@ -623,17 +959,27 @@
           {
             "lesson_id": "cc_w29_l1",
             "title": "Vocabulary: Economy: money, banking, agriculture",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Economy: money, banking, agriculture, industry"
+            ]
           },
           {
             "lesson_id": "cc_w29_l2",
             "title": "Grammar: Review of tenses (past & future)",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Review of tenses: future, simple past & present perfect"
+            ]
           },
           {
             "lesson_id": "cc_w29_l3",
             "title": "Reading: Deducing meaning; interpreting graphs",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Deducing meaning & reference",
+              "Interpreting graphs & statistics"
+            ]
           }
         ]
       },
@@ -643,17 +989,28 @@
           {
             "lesson_id": "cc_w30_l1",
             "title": "Grammar: Comparatives & superlatives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Comparatives & superlatives"
+            ]
           },
           {
             "lesson_id": "cc_w30_l2",
             "title": "Flex Slot (Grammar Review or Culture)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: Children's allowances; geography & consumption habits",
+              "Project & Review: Units 9–10"
+            ]
           },
           {
             "lesson_id": "cc_w30_l3",
             "title": "Writing: Completing sentences; short messages",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Completing sentences",
+              "Short messages to a friend"
+            ]
           }
         ]
       }

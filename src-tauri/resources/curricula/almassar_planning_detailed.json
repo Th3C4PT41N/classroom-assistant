@@ -9,17 +9,32 @@
           {
             "lesson_id": "almassar_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 21–26",
+              "Introduce unit theme: Personal Relations",
+              "S: Introduce oneself & others; spell names"
+            ]
           },
           {
             "lesson_id": "almassar_w1_l2",
             "title": "Vocabulary: Classroom objects, numbers, family",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Numbers",
+              "Family relations (father, mother, grandparents…)",
+              "Nationalities, flags & capitals"
+            ]
           },
           {
             "lesson_id": "almassar_w1_l3",
             "title": "Grammar: Verb to be, demonstratives, wh-questions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Verb \"to be\" (all forms, all subject pronouns)",
+              "Indefinite article: a / an / zero",
+              "Yes/no & Wh-questions (where…from)"
+            ]
           }
         ]
       },
@@ -29,17 +44,29 @@
           {
             "lesson_id": "almassar_w2_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Identify context",
+              "Listen for specific information"
+            ]
           },
           {
             "lesson_id": "almassar_w2_l2",
             "title": "Functions: Introduce self & others",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Introduce self & others",
+              "Greet people",
+              "Give/ask names, ages, nationalities"
+            ]
           },
           {
             "lesson_id": "almassar_w2_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for specific information"
+            ]
           }
         ]
       },
@@ -49,17 +76,32 @@
           {
             "lesson_id": "almassar_w3_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: verb \"to be\" (all forms)",
+              "Indefinite articles (a / an / zero)",
+              "Yes/no & Wh-questions practice"
+            ]
           },
           {
             "lesson_id": "almassar_w3_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Unscramble sentences",
+              "Dialogue completion",
+              "Information transfer",
+              "Write an e-mail"
+            ]
           },
           {
             "lesson_id": "almassar_w3_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: greetings & family roles across cultures",
+              "Oral participation: family tree activity"
+            ]
           }
         ]
       }
@@ -75,17 +117,32 @@
           {
             "lesson_id": "almassar_w4_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 27–33",
+              "Introduce unit theme: Technology"
+            ]
           },
           {
             "lesson_id": "almassar_w4_l2",
             "title": "Vocabulary: Technology items, furniture",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Technology items (camera, laptop, printer…)",
+              "Furniture & British currency",
+              "LTL: dictionary skills (alphabet order)"
+            ]
           },
           {
             "lesson_id": "almassar_w4_l3",
             "title": "Grammar: Have got, there is/are, plurals",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Have got (all forms)",
+              "There is / are + some / any",
+              "Wh- words (who / what / where)",
+              "Regular & irregular plurals"
+            ]
           }
         ]
       },
@@ -95,17 +152,31 @@
           {
             "lesson_id": "almassar_w5_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Identify participants",
+              "Infer attitudes & meaning from gist"
+            ]
           },
           {
             "lesson_id": "almassar_w5_l2",
             "title": "Functions: Talk about possessions, describe home",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about possessions",
+              "Describe one's home",
+              "Apologise; answer a phone call"
+            ]
           },
           {
             "lesson_id": "almassar_w5_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Make predictions",
+              "Answer factual questions",
+              "Transfer information"
+            ]
           }
         ]
       },
@@ -115,17 +186,30 @@
           {
             "lesson_id": "almassar_w6_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: have got, there is/are + some/any",
+              "Wh- words & regular/irregular plurals"
+            ]
           },
           {
             "lesson_id": "almassar_w6_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Linking words (but / and)",
+              "Write about a famous person",
+              "Cloze & short paragraph"
+            ]
           },
           {
             "lesson_id": "almassar_w6_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "LTL: requesting & thanking for clarification",
+              "Unit 1–2 Review (TB p. 34: comprehension, articles/questions, writing)"
+            ]
           }
         ]
       }
@@ -141,17 +225,31 @@
           {
             "lesson_id": "almassar_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 35–40",
+              "Introduce unit theme: Entertainment (Celebrations & Holidays)"
+            ]
           },
           {
             "lesson_id": "almassar_w7_l2",
             "title": "Vocabulary: Numbers, months, birthdays",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Cardinal & ordinal numbers",
+              "Months & dates",
+              "Birthdays"
+            ]
           },
           {
             "lesson_id": "almassar_w7_l3",
             "title": "Grammar: Present progressive, going to",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present progressive (actions in progress)",
+              "Present progressive & \"going to\" for future plans",
+              "Idioms: \"fed up with\", \"to starve\""
+            ]
           }
         ]
       },
@@ -161,17 +259,30 @@
           {
             "lesson_id": "almassar_w8_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Infer meaning from gist & context"
+            ]
           },
           {
             "lesson_id": "almassar_w8_l2",
             "title": "Functions: Talk about celebrations & future plans",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about food & religious celebrations",
+              "Negotiate future plans",
+              "Talk about celebrations"
+            ]
           },
           {
             "lesson_id": "almassar_w8_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for gist",
+              "Infer meaning",
+              "Answer factual questions"
+            ]
           }
         ]
       },
@@ -181,17 +292,29 @@
           {
             "lesson_id": "almassar_w9_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: present progressive vs \"going to\"",
+              "Idioms review: \"fed up with\", \"to starve\""
+            ]
           },
           {
             "lesson_id": "almassar_w9_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Unscramble a paragraph",
+              "Cloze & short paragraph"
+            ]
           },
           {
             "lesson_id": "almassar_w9_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "LTL: asking for / giving clarification (e.g. \"nickname\")",
+              "Culture: Hina Matsuri, Thanksgiving, Valentine's Day, Chinese New Year"
+            ]
           }
         ]
       }
@@ -207,17 +330,31 @@
           {
             "lesson_id": "almassar_w10_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 41–46",
+              "Introduce unit theme: Economy and Education"
+            ]
           },
           {
             "lesson_id": "almassar_w10_l2",
             "title": "Vocabulary: Occupations, country facts",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Occupations",
+              "Country facts: kingdom / republic / capital / currency",
+              "LTL: word stress (record(n) vs record(v), desert vs dessert)"
+            ]
           },
           {
             "lesson_id": "almassar_w10_l3",
             "title": "Grammar: Simple present, possessives, prepositions",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple present (all forms, all subject pronouns)",
+              "Possessives",
+              "Prepositions of place & time"
+            ]
           }
         ]
       },
@@ -227,17 +364,31 @@
           {
             "lesson_id": "almassar_w11_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Anticipate content",
+              "Listen for specific information (school projects, the Internet)"
+            ]
           },
           {
             "lesson_id": "almassar_w11_l2",
             "title": "Functions: Opinions on jobs, directions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about a country's economy",
+              "Give opinions on jobs",
+              "Ask for & give directions"
+            ]
           },
           {
             "lesson_id": "almassar_w11_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Guess context & read for gist",
+              "Identify referents",
+              "Infer meaning"
+            ]
           }
         ]
       },
@@ -247,17 +398,28 @@
           {
             "lesson_id": "almassar_w12_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: simple present (all forms)",
+              "Possessives & prepositions of place & time"
+            ]
           },
           {
             "lesson_id": "almassar_w12_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Unscramble words/sentences into a paragraph"
+            ]
           },
           {
             "lesson_id": "almassar_w12_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Unit 3–4 Review (TB p. 47: tense correction, articles, writing)",
+              "Project check-in / presentations"
+            ]
           }
         ]
       }
@@ -273,17 +435,29 @@
           {
             "lesson_id": "almassar_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 48–52",
+              "Introduce unit theme: Recreation, Sports and Education"
+            ]
           },
           {
             "lesson_id": "almassar_w13_l2",
             "title": "Vocabulary: Sports collocations",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Sports collocations: do / go / play",
+              "LTL: dictionary guide words"
+            ]
           },
           {
             "lesson_id": "almassar_w13_l3",
             "title": "Grammar: Simple present + frequency, comparatives",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple present + adverbs of frequency (always/usually/often/sometimes/never)",
+              "Comparatives & superlatives (regular & irregular)"
+            ]
           }
         ]
       },
@@ -293,17 +467,31 @@
           {
             "lesson_id": "almassar_w14_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Identify context",
+              "Listen for specific information"
+            ]
           },
           {
             "lesson_id": "almassar_w14_l2",
             "title": "Functions: Give opinions, compare sports",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Give opinions",
+              "Agree / disagree",
+              "Compare sports"
+            ]
           },
           {
             "lesson_id": "almassar_w14_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Identify main idea",
+              "Infer meaning",
+              "React to text"
+            ]
           }
         ]
       },
@@ -313,17 +501,29 @@
           {
             "lesson_id": "almassar_w15_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: adverbs of frequency",
+              "Comparatives & superlatives practice"
+            ]
           },
           {
             "lesson_id": "almassar_w15_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Survey task run by students",
+              "Short write-up"
+            ]
           },
           {
             "lesson_id": "almassar_w15_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: sports crossword; sports around the world",
+              "Project presentations"
+            ]
           }
         ]
       }
@@ -339,17 +539,31 @@
           {
             "lesson_id": "almassar_w16_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 53–58",
+              "Introduce unit theme: Food and Holidays"
+            ]
           },
           {
             "lesson_id": "almassar_w16_l2",
             "title": "Vocabulary: Food items, vegetables, fruit",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Food items: vegetables, fruit, meat, dairy",
+              "Food collocations",
+              "LTL: using the dictionary (choosing the appropriate definition)"
+            ]
           },
           {
             "lesson_id": "almassar_w16_l3",
             "title": "Grammar: Simple past, modals, quantifiers",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Simple past of \"to be\" / \"to have\"",
+              "Can/can't (ability); may/could (possibility)",
+              "Countable/uncountable nouns; much/many/a lot/a few/a little"
+            ]
           }
         ]
       },
@@ -359,17 +573,30 @@
           {
             "lesson_id": "almassar_w17_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for specific information",
+              "Make a shopping list"
+            ]
           },
           {
             "lesson_id": "almassar_w17_l2",
             "title": "Functions: Likes & dislikes, talk about food",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Express likes & dislikes",
+              "Talk about food",
+              "Practice reduced sounds (can/can't)"
+            ]
           },
           {
             "lesson_id": "almassar_w17_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Identify semantic relationships",
+              "Understand written instructions (a recipe)"
+            ]
           }
         ]
       },
@@ -379,17 +606,28 @@
           {
             "lesson_id": "almassar_w18_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: simple past of be/have",
+              "Can/can't/may/could & quantifiers"
+            ]
           },
           {
             "lesson_id": "almassar_w18_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Write an invitation"
+            ]
           },
           {
             "lesson_id": "almassar_w18_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: food stereotypes across regions",
+              "Unit 5–6 Review (TB p. 59: tense/comparatives, can/can't/may, writing)"
+            ]
           }
         ]
       }
@@ -405,17 +643,31 @@
           {
             "lesson_id": "almassar_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 60–64",
+              "Introduce unit theme: Shopping"
+            ]
           },
           {
             "lesson_id": "almassar_w19_l2",
             "title": "Vocabulary: Colors, clothes",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Colors",
+              "Clothes for men, women & children",
+              "LTL: word stress (economy vs economics)"
+            ]
           },
           {
             "lesson_id": "almassar_w19_l3",
             "title": "Grammar: Will future, simple past, exclamations",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "\"Will\" future (all forms)",
+              "Simple past regular & irregular verbs (-ed: /t/ /d/ /ɪd/)",
+              "Exclamations (What a…! / What…!)"
+            ]
           }
         ]
       },
@@ -425,17 +677,29 @@
           {
             "lesson_id": "almassar_w20_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Anticipate content",
+              "Repeat after tape (intonation drills)"
+            ]
           },
           {
             "lesson_id": "almassar_w20_l2",
             "title": "Functions: Future activities, shopping expressions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about future activities",
+              "Shopping expressions (size, try, changing room, credit card)"
+            ]
           },
           {
             "lesson_id": "almassar_w20_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Scan for specific information",
+              "Derive meaning from context"
+            ]
           }
         ]
       },
@@ -445,17 +709,28 @@
           {
             "lesson_id": "almassar_w21_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: \"will\" future & simple past",
+              "-ed pronunciation (/t/ /d/ /ɪd/) & exclamations"
+            ]
           },
           {
             "lesson_id": "almassar_w21_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Complete a shopping dialogue",
+              "Produce & act out a dialogue"
+            ]
           },
           {
             "lesson_id": "almassar_w21_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: origins of garments worn around the world"
+            ]
           }
         ]
       }
@@ -471,17 +746,30 @@
           {
             "lesson_id": "almassar_w22_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 65–70",
+              "Introduce unit theme: Arts and Education"
+            ]
           },
           {
             "lesson_id": "almassar_w22_l2",
             "title": "Vocabulary: Types of entertainment, music",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Types of entertainment (music, plays, films, TV)",
+              "Noun suffixes for artists/professions (-ist, -er, -or, -ian)"
+            ]
           },
           {
             "lesson_id": "almassar_w22_l3",
             "title": "Grammar: Reflexive pronouns, tag questions, gerunds",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reflexive pronouns",
+              "Tag questions",
+              "Like / love / hate / prefer + gerund"
+            ]
           }
         ]
       },
@@ -491,17 +779,30 @@
           {
             "lesson_id": "almassar_w23_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Gain insight into music genres",
+              "Infer meaning from intonation"
+            ]
           },
           {
             "lesson_id": "almassar_w23_l2",
             "title": "Functions: Interview about likes, ask permission",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Class poll on likes/preferences",
+              "Interview classmates about likes",
+              "Ask for & grant permission"
+            ]
           },
           {
             "lesson_id": "almassar_w23_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Look for specific information",
+              "Insight into US schooling (electives vs. basic classes)"
+            ]
           }
         ]
       },
@@ -511,17 +812,30 @@
           {
             "lesson_id": "almassar_w24_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: reflexive pronouns & tag questions (review)",
+              "Noun suffixes (-ist, -er, -or, -ian) & gerunds"
+            ]
           },
           {
             "lesson_id": "almassar_w24_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Produce a paragraph following a model",
+              "Review, edit & rewrite own work"
+            ]
           },
           {
             "lesson_id": "almassar_w24_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "LTL: grammatical categories & semantic relationships",
+              "Culture: celebrity \"Ten Questions\" game; art-knowledge quiz",
+              "Unit 7–8 Review (TB p. 70: biography, tenses, shopping dialogue)"
+            ]
           }
         ]
       }
@@ -537,17 +851,30 @@
           {
             "lesson_id": "almassar_w25_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 71–74",
+              "Introduce unit theme: Health, Welfare and Science"
+            ]
           },
           {
             "lesson_id": "almassar_w25_l2",
             "title": "Vocabulary: Parts of the body, health problems",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Parts of the body",
+              "Health problems & medicines",
+              "LTL: word formation (prefixes/suffixes)"
+            ]
           },
           {
             "lesson_id": "almassar_w25_l3",
             "title": "Grammar: Present perfect, can/may for requests",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Present perfect (already / yet / ever / never)",
+              "Can / may for polite requests"
+            ]
           }
         ]
       },
@@ -557,17 +884,31 @@
           {
             "lesson_id": "almassar_w26_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Anticipate content",
+              "Listen for specific information"
+            ]
           },
           {
             "lesson_id": "almassar_w26_l2",
             "title": "Functions: Talk about health, give suggestions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about health problems",
+              "Give suggestions",
+              "Ask for & give permission"
+            ]
           },
           {
             "lesson_id": "almassar_w26_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Anticipate content & identify main idea",
+              "Infer meaning",
+              "US health-care insight"
+            ]
           }
         ]
       },
@@ -577,17 +918,29 @@
           {
             "lesson_id": "almassar_w27_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: present perfect (already/yet/ever/never)",
+              "Can/may polite requests practice"
+            ]
           },
           {
             "lesson_id": "almassar_w27_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Arrange scrambled sentences into a paragraph",
+              "Produce a biography"
+            ]
           },
           {
             "lesson_id": "almassar_w27_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Culture: doctor jokes",
+              "Review & remediation"
+            ]
           }
         ]
       }
@@ -603,17 +956,31 @@
           {
             "lesson_id": "almassar_w28_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 75–79",
+              "Introduce unit theme: Environment and Ecology"
+            ]
           },
           {
             "lesson_id": "almassar_w28_l2",
             "title": "Vocabulary: Seasons, weather, environment",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Seasons & weather",
+              "Environment: pollution, recycling, deforestation",
+              "LTL: compound nouns"
+            ]
           },
           {
             "lesson_id": "almassar_w28_l3",
             "title": "Grammar: Modals (must, have to), past continuous vs simple past",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Must/have to (obligation); mustn't (prohibition)",
+              "Don't have to / don't need to (lack of obligation)",
+              "Past continuous vs simple past (while/when)"
+            ]
           }
         ]
       },
@@ -623,17 +990,30 @@
           {
             "lesson_id": "almassar_w29_l1",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Make guesses",
+              "Infer meaning from context",
+              "Complete sentences"
+            ]
           },
           {
             "lesson_id": "almassar_w29_l2",
             "title": "Functions: Weather effect, invitations",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talk about the weather's effect on people's lives",
+              "Offer, accept & decline an invitation"
+            ]
           },
           {
             "lesson_id": "almassar_w29_l3",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Predict content & guess meaning from context",
+              "Ask intelligent questions; negotiate & persuade"
+            ]
           }
         ]
       },
@@ -643,17 +1023,28 @@
           {
             "lesson_id": "almassar_w30_l1",
             "title": "Grammar Review & Practice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Consolidate: obligation/prohibition/lack of obligation",
+              "Past continuous vs simple past — review of tenses"
+            ]
           },
           {
             "lesson_id": "almassar_w30_l2",
             "title": "Writing Practice",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Combine sentences with connectors",
+              "Scrambled paragraph"
+            ]
           },
           {
             "lesson_id": "almassar_w30_l3",
             "title": "Check Your Progress / Flex",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Unit 9–10 Review (TB p. 79: tenses, environment)"
+            ]
           }
         ]
       }

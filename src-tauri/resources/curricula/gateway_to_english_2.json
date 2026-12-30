@@ -9,22 +9,40 @@
           {
             "lesson_id": "2bac_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 11–16",
+              "Introduce unit theme: Formal, Informal & Non-formal Education",
+              "S: Discuss ideas about education"
+            ]
           },
           {
             "lesson_id": "2bac_w1_l2",
             "title": "Vocabulary: Education vocab & linking words",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Education vocabulary & collocations",
+              "Linking words"
+            ]
           },
           {
             "lesson_id": "2bac_w1_l3",
             "title": "Listening: Listen for specific content, infer meaning",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Check content",
+              "Listen for specific content",
+              "Infer meaning"
+            ]
           },
           {
             "lesson_id": "2bac_w1_l4",
             "title": "Functions: Talking about forms of education; requests",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Talking about forms of education",
+              "Making and responding to requests"
+            ]
           }
         ]
       },
@@ -34,22 +52,37 @@
           {
             "lesson_id": "2bac_w2_l1",
             "title": "Reading: Predict main idea, survey the text",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Predict main idea; question & survey the text",
+              "Locate referents; transfer content into a diagram"
+            ]
           },
           {
             "lesson_id": "2bac_w2_l2",
             "title": "Grammar: Infinitive & gerund",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Infinitive & gerund (forms, verb patterns, uses)"
+            ]
           },
           {
             "lesson_id": "2bac_w2_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: know your learning style",
+              "Culture: different forms of education",
+              "Project 1: make interviews and write a report"
+            ]
           },
           {
             "lesson_id": "2bac_w2_l4",
             "title": "Writing: A paragraph using cohesive devices",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A paragraph using cohesive devices (linking words)"
+            ]
           }
         ]
       }
@@ -65,22 +98,40 @@
           {
             "lesson_id": "2bac_w3_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 17–22",
+              "Introduce unit theme: Cultural Issues & Values",
+              "S: Talk about cultural issues and values"
+            ]
           },
           {
             "lesson_id": "2bac_w3_l2",
             "title": "Vocabulary: Cultural values & compound adjectives",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Cultural values & traditions vocabulary",
+              "Compound adjectives"
+            ]
           },
           {
             "lesson_id": "2bac_w3_l3",
             "title": "Listening: Predict topic, listen for specific content",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Predict topic",
+              "Listen for specific content",
+              "Check & show understanding"
+            ]
           },
           {
             "lesson_id": "2bac_w3_l4",
             "title": "Functions: Expressing lack of understanding; clarification",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing lack of understanding",
+              "Asking for clarification"
+            ]
           }
         ]
       },
@@ -90,22 +141,38 @@
           {
             "lesson_id": "2bac_w4_l1",
             "title": "Reading: Read for main idea, order ideas",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for main idea & details",
+              "Discuss and order ideas"
+            ]
           },
           {
             "lesson_id": "2bac_w4_l2",
             "title": "Grammar: Past perfect; linking words",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past perfect",
+              "Linking words"
+            ]
           },
           {
             "lesson_id": "2bac_w4_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: strategies for learning vocabulary",
+              "Culture: marriage procedures, celebrations",
+              "Review 1: Units 1 & 2 (TB)"
+            ]
           },
           {
             "lesson_id": "2bac_w4_l4",
             "title": "Writing: Describe a process & narrate events",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Describe a process & narrate events with cohesive devices and transitions"
+            ]
           }
         ]
       }
@@ -121,22 +188,41 @@
           {
             "lesson_id": "2bac_w5_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 23–28",
+              "Introduce unit theme: Gifts of Youth",
+              "S: Talk about youth issues"
+            ]
           },
           {
             "lesson_id": "2bac_w5_l2",
             "title": "Vocabulary: Youth & talent; idiomatic expressions",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Youth & talent vocabulary",
+              "Idiomatic expressions",
+              "Expressions of cause & effect"
+            ]
           },
           {
             "lesson_id": "2bac_w5_l3",
             "title": "Listening: Check information, explain from context",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Check information",
+              "Listen for specific information",
+              "Explain from context"
+            ]
           },
           {
             "lesson_id": "2bac_w5_l4",
             "title": "Functions: Making and responding to complaints",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Making and responding to complaints",
+              "Expressing opinions about youth"
+            ]
           }
         ]
       },
@@ -146,22 +232,37 @@
           {
             "lesson_id": "2bac_w6_l1",
             "title": "Reading: Read a poem & infer meaning",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read a poem & infer meaning",
+              "Survey the text, locate referents, specify writer's attitude"
+            ]
           },
           {
             "lesson_id": "2bac_w6_l2",
             "title": "Grammar: Phrasal verbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Phrasal verbs"
+            ]
           },
           {
             "lesson_id": "2bac_w6_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: how to read effectively",
+              "Culture: Canadian youth & youth culture",
+              "Project 2: prepare an action plan"
+            ]
           },
           {
             "lesson_id": "2bac_w6_l4",
             "title": "Writing: An email using cause & effect",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An email using cause & effect"
+            ]
           }
         ]
       }
@@ -177,22 +278,38 @@
           {
             "lesson_id": "2bac_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 29–34",
+              "Introduce unit theme: Women and Power",
+              "S: Talk about issues related to women"
+            ]
           },
           {
             "lesson_id": "2bac_w7_l2",
             "title": "Vocabulary: Women's roles; suffixes & prefixes",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Vocabulary on women's roles & status",
+              "Suffixes & prefixes"
+            ]
           },
           {
             "lesson_id": "2bac_w7_l3",
             "title": "Listening: Listen for specific information, interpret",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for specific information",
+              "Recall information & interpret ideas"
+            ]
           },
           {
             "lesson_id": "2bac_w7_l4",
             "title": "Functions: Making and responding to apologies",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Making and responding to apologies"
+            ]
           }
         ]
       },
@@ -202,22 +319,37 @@
           {
             "lesson_id": "2bac_w8_l1",
             "title": "Reading: Question & survey the text, infer",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Question & survey the text",
+              "Read for general understanding; vocabulary from context; recall & review"
+            ]
           },
           {
             "lesson_id": "2bac_w8_l2",
             "title": "Grammar: Passive voice (all tenses & modals)",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Passive voice (all tenses; passive with modals)"
+            ]
           },
           {
             "lesson_id": "2bac_w8_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Connections: transform information into a diagram",
+              "Culture: women in different cultures",
+              "Review 2: Units 3 & 4 (TB)"
+            ]
           },
           {
             "lesson_id": "2bac_w8_l4",
             "title": "Writing: Process writing: an argumentative essay",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Process writing: an argumentative essay"
+            ]
           }
         ]
       }
@@ -233,22 +365,39 @@
           {
             "lesson_id": "2bac_w9_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 35–40",
+              "Introduce unit theme: Advances in Science & Technology",
+              "S: Talk about technology issues"
+            ]
           },
           {
             "lesson_id": "2bac_w9_l2",
             "title": "Vocabulary: Science & technology; data language",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Science & technology vocabulary",
+              "Word formation around the theme",
+              "Data & chart language"
+            ]
           },
           {
             "lesson_id": "2bac_w9_l3",
             "title": "Listening: Listen for main idea, discuss ideas",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Listen for main idea",
+              "Check, explain from context & discuss ideas"
+            ]
           },
           {
             "lesson_id": "2bac_w9_l4",
             "title": "Functions: Expressing and responding to opinions",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing and responding to opinions"
+            ]
           }
         ]
       },
@@ -258,22 +407,37 @@
           {
             "lesson_id": "2bac_w10_l1",
             "title": "Reading: Read for specific information, notes",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Predict main idea & survey the text",
+              "Read for specific information; transform information into notes"
+            ]
           },
           {
             "lesson_id": "2bac_w10_l2",
             "title": "Grammar: Future perfect",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Future perfect (will have + past participle)"
+            ]
           },
           {
             "lesson_id": "2bac_w10_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: mind-maps",
+              "Culture: technology solutions for Africa; Japanese food",
+              "Project 3: collecting and presenting data"
+            ]
           },
           {
             "lesson_id": "2bac_w10_l4",
             "title": "Writing: A descriptive essay",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A descriptive essay"
+            ]
           }
         ]
       }
@@ -289,22 +453,39 @@
           {
             "lesson_id": "2bac_w11_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 41–45",
+              "Introduce unit theme: Humour",
+              "S: Talk about humour"
+            ]
           },
           {
             "lesson_id": "2bac_w11_l2",
             "title": "Vocabulary: Humour; collocations with make & do",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Humour vocabulary",
+              "Collocations with make & do"
+            ]
           },
           {
             "lesson_id": "2bac_w11_l3",
             "title": "Listening: Guess the topic, specific information",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Guess the topic",
+              "Listen for specific information",
+              "Answer comprehension questions"
+            ]
           },
           {
             "lesson_id": "2bac_w11_l4",
             "title": "Functions: Expressing agreement & disagreement",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing agreement & disagreement"
+            ]
           }
         ]
       },
@@ -314,22 +495,37 @@
           {
             "lesson_id": "2bac_w12_l1",
             "title": "Reading: Question & survey content, interpret",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Question & survey content",
+              "Recall & review; specific information; interpret ideas"
+            ]
           },
           {
             "lesson_id": "2bac_w12_l2",
             "title": "Grammar: Conditional type 3",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Conditional type 3"
+            ]
           },
           {
             "lesson_id": "2bac_w12_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: evaluate your own learning",
+              "Culture: foreign jokes & humour",
+              "Review 3: Units 5 & 6 (TB)"
+            ]
           },
           {
             "lesson_id": "2bac_w12_l4",
             "title": "Writing: An informal letter (supporting arguments)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An informal letter: outline, cohesive devices, supporting arguments"
+            ]
           }
         ]
       }
@@ -345,22 +541,39 @@
           {
             "lesson_id": "2bac_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 46–52",
+              "Introduce unit theme: Citizenship",
+              "S: Talk about citizenship"
+            ]
           },
           {
             "lesson_id": "2bac_w13_l2",
             "title": "Vocabulary: Citizenship; idiomatic expressions",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Citizenship vocabulary",
+              "Idiomatic expressions"
+            ]
           },
           {
             "lesson_id": "2bac_w13_l3",
             "title": "Listening: Predict main idea, specify attitude",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Predict main idea",
+              "Listen for details",
+              "Specify the speaker's attitude"
+            ]
           },
           {
             "lesson_id": "2bac_w13_l4",
             "title": "Functions: Expressing regret",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing regret"
+            ]
           }
         ]
       },
@@ -370,22 +583,38 @@
           {
             "lesson_id": "2bac_w14_l1",
             "title": "Reading: Survey the text for main idea, paraphrase",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Survey the text for main idea & specific information",
+              "Expand an idea by examples; paraphrase"
+            ]
           },
           {
             "lesson_id": "2bac_w14_l2",
             "title": "Grammar: Reported speech; if only / wish in the past",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reported speech",
+              "If only / wish in the past"
+            ]
           },
           {
             "lesson_id": "2bac_w14_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: listening skills; making a brochure",
+              "Culture: English idioms, civic education",
+              "Project 4: make a brochure"
+            ]
           },
           {
             "lesson_id": "2bac_w14_l4",
             "title": "Writing: Argumentative essay (informal letter format)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An argumentative essay in the form of an informal letter"
+            ]
           }
         ]
       }
@@ -401,22 +630,39 @@
           {
             "lesson_id": "2bac_w15_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 53–59",
+              "Introduce unit theme: Brain Drain",
+              "S: Discuss issues related to brain drain"
+            ]
           },
           {
             "lesson_id": "2bac_w15_l2",
             "title": "Vocabulary: Brain drain; metaphors & similes",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Brain drain vocabulary",
+              "Metaphors & similes"
+            ]
           },
           {
             "lesson_id": "2bac_w15_l3",
             "title": "Listening: Guess the topic, relate to personal experience",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Guess the topic",
+              "Listen for specific information",
+              "Relate the topic to personal experience"
+            ]
           },
           {
             "lesson_id": "2bac_w15_l4",
             "title": "Functions: Giving and asking for advice",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Giving and asking for advice"
+            ]
           }
         ]
       },
@@ -426,22 +672,38 @@
           {
             "lesson_id": "2bac_w16_l1",
             "title": "Reading: Identify topic sentences, make inferences",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Read for main idea & identify topic sentences",
+              "Specify referents; make correct inferences"
+            ]
           },
           {
             "lesson_id": "2bac_w16_l2",
             "title": "Grammar: Restrictive & non-restrictive relative clauses",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Restrictive & non-restrictive relative clauses"
+            ]
           },
           {
             "lesson_id": "2bac_w16_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: effective note-taking",
+              "Culture: African problems; a Moroccan artist",
+              "Review 4: Units 7 & 8 (TB)"
+            ]
           },
           {
             "lesson_id": "2bac_w16_l4",
             "title": "Writing: A formal letter with cause and effect",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A formal letter with cause and effect",
+              "Making an outline"
+            ]
           }
         ]
       }
@@ -457,22 +719,39 @@
           {
             "lesson_id": "2bac_w17_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 60–66",
+              "Introduce unit theme: Sustainable Development",
+              "S: Talk about sustainable development"
+            ]
           },
           {
             "lesson_id": "2bac_w17_l2",
             "title": "Vocabulary: Sustainable development; action-plan",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Sustainable development vocabulary",
+              "Presentation & report language",
+              "Action-plan and data vocabulary"
+            ]
           },
           {
             "lesson_id": "2bac_w17_l3",
             "title": "Listening: Interpret title, listen for detail",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Interpret the title and check",
+              "Listen for specific information and for detail"
+            ]
           },
           {
             "lesson_id": "2bac_w17_l4",
             "title": "Functions: Expressing certainty & uncertainty",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing certainty & uncertainty"
+            ]
           }
         ]
       },
@@ -482,22 +761,38 @@
           {
             "lesson_id": "2bac_w18_l1",
             "title": "Reading: Match paragraphs, relate to experience",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Survey the text & match paragraphs with main ideas",
+              "Relate the text to personal experience"
+            ]
           },
           {
             "lesson_id": "2bac_w18_l2",
             "title": "Grammar: Modals: present, past and passive",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Modals: present, past and passive"
+            ]
           },
           {
             "lesson_id": "2bac_w18_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: giving presentations, writing a report",
+              "Culture: community action, development banks",
+              "Project 5: report on an action plan of a project"
+            ]
           },
           {
             "lesson_id": "2bac_w18_l4",
             "title": "Writing: A film review; a report on an action plan",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A film review",
+              "A report on the action plan of a project"
+            ]
           }
         ]
       }
@@ -513,22 +808,40 @@
           {
             "lesson_id": "2bac_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 67–72",
+              "Introduce unit theme: International Organisations",
+              "S: Talk about international organisations"
+            ]
           },
           {
             "lesson_id": "2bac_w19_l2",
             "title": "Vocabulary: International organisations; prefixes",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "International organisations vocabulary",
+              "More suffixes & prefixes",
+              "Comparison and contrast expressions"
+            ]
           },
           {
             "lesson_id": "2bac_w19_l3",
             "title": "Listening: Guess the topic, infer word meaning",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Guess the topic",
+              "Answer comprehension questions",
+              "Infer word meaning from context"
+            ]
           },
           {
             "lesson_id": "2bac_w19_l4",
             "title": "Functions: Responding to good and bad news",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Responding to good and bad news"
+            ]
           }
         ]
       },
@@ -538,22 +851,37 @@
           {
             "lesson_id": "2bac_w20_l1",
             "title": "Reading: Predict & survey content, infer meaning",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Predict & survey content",
+              "Read for specific information; infer meaning; discuss ideas"
+            ]
           },
           {
             "lesson_id": "2bac_w20_l2",
             "title": "Grammar: More about phrasal verbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "More about phrasal verbs"
+            ]
           },
           {
             "lesson_id": "2bac_w20_l3",
             "title": "Flex slot (Culture / Learner Training)",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Learner Training: prepare yourself for university",
+              "Culture: the Red Cross, prisoners' problems",
+              "Review 5: Units 9 & 10 (TB)"
+            ]
           },
           {
             "lesson_id": "2bac_w20_l4",
             "title": "Writing: Writing about similarities (comparison/contrast)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Writing about similarities using comparison & contrast expressions"
+            ]
           }
         ]
       }

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { Minus, Plus, UserMinus, X } from "lucide-react";
+import { Minus, Plus, User, UserMinus, X } from "lucide-react";
 import type {
   AttendanceStatus,
   BehaviorColor,
@@ -21,6 +21,7 @@ interface SeatActionPopoverProps {
   }) => void;
   onSaveTaskFlag: (taskFlag: boolean, taskNote: string | null) => void;
   onUnseat: () => void;
+  onOpenProfile?: () => void;
 }
 
 const BEHAVIOR_OPTIONS: Array<{
@@ -43,6 +44,7 @@ export function SeatActionPopover({
   onSaveEvent,
   onSaveTaskFlag,
   onUnseat,
+  onOpenProfile,
 }: SeatActionPopoverProps) {
   const popoverRef = useRef<HTMLDivElement | null>(null);
   const [coords, setCoords] = useState<{ left: number; top: number }>({
@@ -352,6 +354,19 @@ export function SeatActionPopover({
           />
         </div>
       </div>
+
+      {onOpenProfile && (
+        <div className="pt-2 border-t border-border">
+          <button
+            type="button"
+            onClick={onOpenProfile}
+            className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-bg-elevated border border-border px-3 py-1.5 text-xs font-semibold text-text-main hover:border-accent hover:text-accent cursor-pointer transition-colors"
+          >
+            <User className="h-3.5 w-3.5" />
+            View Full Profile
+          </button>
+        </div>
+      )}
     </div>
   );
 }

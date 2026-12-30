@@ -21,6 +21,8 @@ pub struct FlattenedLesson {
     pub title: String,
     #[serde(rename = "type")]
     pub lesson_type: String,
+    #[serde(default)]
+    pub sub_points: Vec<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -123,6 +125,7 @@ pub fn flatten_curriculum(units: &[CurriculumUnit]) -> Vec<FlattenedLesson> {
                     lesson_id: lesson.lesson_id.clone(),
                     title: lesson.title.clone(),
                     lesson_type: lesson.lesson_type.clone(),
+                    sub_points: lesson.sub_points.clone(),
                 });
                 index += 1;
             }
@@ -755,16 +758,19 @@ mod tests {
                         lesson_id: "opaque_alpha".to_string(),
                         title: "Intro".to_string(),
                         lesson_type: "Intro".to_string(),
+                        sub_points: vec![],
                     },
                     CurriculumLesson {
                         lesson_id: "opaque_beta".to_string(),
                         title: "Vocab".to_string(),
                         lesson_type: "Vocabulary".to_string(),
+                        sub_points: vec![],
                     },
                     CurriculumLesson {
                         lesson_id: "opaque_gamma".to_string(),
                         title: "Grammar".to_string(),
                         lesson_type: "Grammar".to_string(),
+                        sub_points: vec![],
                     },
                 ],
             }],

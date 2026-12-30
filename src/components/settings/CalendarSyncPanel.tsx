@@ -9,6 +9,7 @@ import {
   RefreshCw,
   Save,
   ShieldCheck,
+  Trash2,
   Unlink,
 } from "lucide-react";
 import { useGcalSync } from "../../context/GcalSyncContext";
@@ -50,12 +51,14 @@ export function CalendarSyncPanel() {
     status,
     loading,
     syncing,
+    clearing,
     connecting,
     lastSummary,
     saveConfig,
     connect,
     disconnect,
     syncNow,
+    clearCalendar,
   } = useGcalSync();
 
   const detectedTz = useMemo(
@@ -70,6 +73,7 @@ export function CalendarSyncPanel() {
   const [timezone, setTimezone] = useState(detectedTz);
   const [autoSync, setAutoSync] = useState(false);
   const [saving, setSaving] = useState(false);
+  const [confirmClearOpen, setConfirmClearOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [hydrated, setHydrated] = useState(false);
 
@@ -78,7 +82,7 @@ export function CalendarSyncPanel() {
     setClientId(status.client_id || "");
     setHorizonWeeks(status.horizon_weeks || 4);
     setDurationMin(String(status.session_duration_min || 55));
-    setTimezone(status.timezone && status.timezone !== "UTC" ? status.timezone : detectedTz);
+    setTimezone(status.timezone ? status.timezone : detectedTz);
     setAutoSync(Boolean(status.auto_sync));
     setHydrated(true);
   }, [status, hydrated, detectedTz]);
@@ -440,6 +444,11 @@ export function CalendarSyncPanel() {
               Detect
             </button>
           </div>
+          <p className="text-[11px] text-text-muted">
+            Match this to your Google Calendar display timezone (e.g.,{" "}
+            <code className="font-mono">Africa/Casablanca</code> for GMT+1, or{" "}
+            <code className="font-mono">UTC</code> for GMT+0).
+          </p>
         </div>
 
         {/* Auto-sync Toggle */}
@@ -483,15 +492,30 @@ export function CalendarSyncPanel() {
             </p>
           </div>
 
-          <button
-            type="button"
-            disabled={!isConnected || syncing}
-            onClick={() => void syncNow(false)}
-            className="inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-xs font-bold text-bg-main hover:opacity-90 cursor-pointer disabled:opacity-45 transition-opacity"
-          >
-            <RefreshCw className={`h-3.5 w-3.5 ${syncing ? "animate-spin" : ""}`} />
-            {syncing ? "Syncing..." : "Sync Now"}
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              disabled={!isConnected || syncing || clearing}
+              onClick={() => setConfirmClearOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-bg-elevated border border-[#ef4444]/50 px-3.5 py-2 text-xs font-semibold text-[#ef4444] hover:border-[#ef4444] hover:bg-[#ef4444]/10 cursor-pointer disabled:opacity-45 transition-colors"
+            >
+              {clearing ? (
+                <Loader2 className="h-3.5 w-3.5 animate-spin" />
+              ) : (
+                <Trash2 className="h-3.5 w-3.5" />
+              )}
+              {clearing ? "Clearing..." : "Clear Calendar"}
+            </button>
+            <button
+              type="button"
+              disabled={!isConnected || syncing || clearing}
+              onClick={() => void syncNow(false)}
+              className="inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-xs font-bold text-bg-main hover:opacity-90 cursor-pointer disabled:opacity-45 transition-opacity"
+            >
+              <RefreshCw className={`h-3.5 w-3.5 ${syncing ? "animate-spin" : ""}`} />
+              {syncing ? "Syncing..." : "Sync Now"}
+            </button>
+          </div>
         </div>
 
         {lastSummary && (
@@ -529,6 +553,65 @@ export function CalendarSyncPanel() {
           </div>
         ) : null}
       </section>
+
+      {/* Clear Calendar Confirmation Dialog */}
+      {confirmClearOpen && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center p-4"
+          style={{ backgroundColor: "rgba(0, 0, 0, 0.65)" }}
+        >
+          <div
+            role="alertdialog"
+            aria-modal="true"
+            aria-labelledby="clear-gcal-title"
+            className="w-full max-w-md rounded-2xl bg-bg-surface border border-border shadow-2xl p-6 space-y-4"
+          >
+            <div className="flex items-start gap-3">
+              <div className="h-9 w-9 rounded-xl bg-[#ef4444]/10 border border-[#ef4444]/40 flex items-center justify-center shrink-0">
+                <AlertTriangle className="h-4.5 w-4.5 text-[#ef4444]" />
+              </div>
+              <div className="min-w-0 space-y-1.5">
+                <h4 id="clear-gcal-title" className="text-sm font-bold text-text-main">
+                  Clear Classroom Assistant Calendar?
+                </h4>
+                <p className="text-xs text-text-muted leading-relaxed">
+                  This deletes all events inside the dedicated{" "}
+                  <span className="font-semibold text-text-main">
+                    Classroom Assistant
+                  </span>{" "}
+                  Google Calendar and resets the local sync map. Your classes, logs,
+                  grades, and personal calendars will not be affected. You can click{" "}
+                  <span className="font-semibold text-text-main">Sync Now</span>{" "}
+                  afterward for a clean refresh.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center justify-end gap-2 pt-2 border-t border-border">
+              <button
+                type="button"
+                disabled={clearing}
+                onClick={() => setConfirmClearOpen(false)}
+                className="rounded-xl bg-bg-elevated border border-border px-4 py-2 text-xs font-semibold text-text-main hover:border-accent cursor-pointer disabled:opacity-50"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                disabled={clearing}
+                onClick={() => {
+                  setConfirmClearOpen(false);
+                  void clearCalendar();
+                }}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#ef4444] px-4 py-2 text-xs font-bold text-[#fef2f2] hover:opacity-90 cursor-pointer disabled:opacity-50"
+              >
+                <Trash2 className="h-3.5 w-3.5" />
+                Clear All Events
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

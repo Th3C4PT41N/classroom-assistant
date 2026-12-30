@@ -10,6 +10,7 @@ import {
   Wand2,
 } from "lucide-react";
 import { SeatActionPopover } from "../components/seating/SeatActionPopover";
+import { StudentProfileDrawer } from "../components/students/StudentProfileDrawer";
 import { useLiveCockpit } from "../context/LiveCockpitContext";
 import { getTodayIso } from "../lib/rosterParser";
 import {
@@ -108,6 +109,7 @@ export function SeatingChartView() {
   const [activeDrag, setActiveDrag] = useState<ActiveDragVisual | null>(null);
   const [dropTargetKey, setDropTargetKey] = useState<string | null>(null);
   const [popover, setPopover] = useState<ActivePopoverState | null>(null);
+  const [profileStudentId, setProfileStudentId] = useState<string | null>(null);
 
   const pendingDragRef = useRef<PendingDragSession | null>(null);
   const dropTargetRef = useRef<string | null>(null);
@@ -917,8 +919,22 @@ export function SeatingChartView() {
             void handleSaveTaskFlag(popoverStudent.id, flag, note)
           }
           onUnseat={() => void handleUnseatFromPopover(popoverStudent.id)}
+          onOpenProfile={() => {
+            const targetId = popoverStudent.id;
+            setPopover(null);
+            setProfileStudentId(targetId);
+          }}
         />
       )}
+
+      <StudentProfileDrawer
+        studentId={profileStudentId}
+        onClose={() => setProfileStudentId(null)}
+        onDataChanged={() => {
+          void loadSession(selectedClassId, sessionDate);
+          void refreshActiveClassData();
+        }}
+      />
 
       {/* Floating Ghost Pill while Pointer-Dragging */}
       {activeDrag && (

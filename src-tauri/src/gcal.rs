@@ -1,6 +1,6 @@
 use base64::engine::general_purpose::URL_SAFE_NO_PAD;
 use base64::Engine;
-use chrono::{Datelike, Duration, Local, NaiveDate, NaiveDateTime, NaiveTime, TimeZone, Utc};
+use chrono::{Datelike, Duration, Local, NaiveDate, NaiveDateTime, NaiveTime, Utc};
 use chrono_tz::Tz;
 use rand::RngCore;
 use reqwest::{Client, Method, StatusCode};
@@ -224,8 +224,8 @@ fn load_status_from_db(state: &DbState) -> Result<GcalStatus, String> {
         .filter(|&m| m >= 10 && m <= 360)
         .unwrap_or(55);
     let timezone = read_setting(&conn, KEY_TIMEZONE)?
-        .filter(|s| !s.trim().is_empty())
-        .unwrap_or_else(|| "UTC".to_string());
+        .map(|s| s.trim().to_string())
+        .unwrap_or_default();
     let auto_sync = read_setting(&conn, KEY_AUTO_SYNC)?
         .map(|s| s == "true" || s == "1")
         .unwrap_or(false);
@@ -317,18 +317,8 @@ fn parse_hhmm(raw: &str) -> Option<NaiveTime> {
         .ok()
 }
 
-fn build_rfc3339_in_tz(
-    date: NaiveDate,
-    time: NaiveTime,
-    tz: Tz,
-    tz_name: &str,
-) -> Result<String, String> {
-    let naive_dt = NaiveDateTime::new(date, time);
-    tz.from_local_datetime(&naive_dt)
-        .earliest()
-        .or_else(|| tz.from_local_datetime(&naive_dt).latest())
-        .map(|dt| dt.to_rfc3339())
-        .ok_or_else(|| format!("Invalid local time {naive_dt} in timezone '{tz_name}'"))
+fn format_local_datetime(date: NaiveDate, time: NaiveTime) -> String {
+    NaiveDateTime::new(date, time).format("%Y-%m-%dT%H:%M:%S").to_string()
 }
 
 fn build_description(
@@ -336,6 +326,7 @@ fn build_description(
     textbook_title: &str,
     unit_theme: Option<&str>,
     lesson_type: Option<&str>,
+    sub_points: &[String],
     resource_labels: &[String],
 ) -> String {
     let mut lines = vec![
@@ -350,6 +341,15 @@ fn build_description(
     if let Some(ltype) = lesson_type {
         if !ltype.trim().is_empty() {
             lines.push(format!("Type: {ltype}"));
+        }
+    }
+    if !sub_points.is_empty() {
+        lines.push("Target Points:".to_string());
+        for pt in sub_points {
+            let trimmed = pt.trim();
+            if !trimmed.is_empty() {
+                lines.push(format!("• {trimmed}"));
+            }
         }
     }
     if !resource_labels.is_empty() {
@@ -368,7 +368,7 @@ fn make_desired_event(
     slot_start_str: &str,
     slot_end_opt: Option<&str>,
     duration_min: u32,
-    tz: Tz,
+    _tz: Tz,
     tz_name: &str,
     color_id: &str,
     lesson: Option<&FlattenedLesson>,
@@ -390,8 +390,9 @@ fn make_desired_event(
         date
     };
 
-    let start_iso = build_rfc3339_in_tz(date, start_time_val, tz, tz_name)?;
-    let end_iso = build_rfc3339_in_tz(end_date, end_time_val, tz, tz_name)?;
+    // Naive wall-clock dateTime paired with explicit IANA timeZone avoids offset/DST conflicts
+    let start_iso = format_local_datetime(date, start_time_val);
+    let end_iso = format_local_datetime(end_date, end_time_val);
     let session_date = date.format("%Y-%m-%d").to_string();
     let normalized_start = start_time_val.format("%H:%M").to_string();
 
@@ -401,11 +402,13 @@ fn make_desired_event(
         .unwrap_or("Class Session");
     let title = format!("{prefix}{class_name} — {display_title}");
 
+    let sub_points = lesson.map(|l| l.sub_points.as_slice()).unwrap_or(&[]);
     let description = build_description(
         grade,
         textbook_title,
         lesson.map(|l| l.theme.as_str()),
         lesson.map(|l| l.lesson_type.as_str()),
+        sub_points,
         resource_labels,
     );
 
@@ -962,6 +965,20 @@ async fn ensure_calendar_exists(
         .await?;
 
         if resp.status().is_success() {
+            if let Ok(val) = resp.json::<serde_json::Value>().await {
+                let remote_tz = val.get("timeZone").and_then(|v| v.as_str()).unwrap_or("");
+                if !remote_tz.eq_ignore_ascii_case(timezone) {
+                    let patch_body = serde_json::json!({ "timeZone": timezone });
+                    let _ = gcal_request(
+                        client,
+                        db_state,
+                        Method::PATCH,
+                        &format!("{GOOGLE_CAL_API}/calendars/{encoded}"),
+                        Some(&patch_body),
+                    )
+                    .await;
+                }
+            }
             return Ok((cal_id, false));
         }
         if resp.status() != StatusCode::NOT_FOUND && resp.status() != StatusCode::GONE {
@@ -1231,13 +1248,17 @@ pub async fn gcal_sync_now(
         return Err("Google Calendar is not connected.".to_string());
     }
 
-    let tz: Tz = status
-        .timezone
+    let effective_tz = if status.timezone.trim().is_empty() {
+        "UTC".to_string()
+    } else {
+        status.timezone.trim().to_string()
+    };
+    let tz: Tz = effective_tz
         .parse()
-        .map_err(|_| format!("Invalid configured timezone '{}'", status.timezone))?;
+        .map_err(|_| format!("Invalid configured timezone '{effective_tz}'"))?;
 
     let client = build_http_client()?;
-    let (cal_id, recreated) = match ensure_calendar_exists(&client, &db_state, &status.timezone).await {
+    let (cal_id, recreated) = match ensure_calendar_exists(&client, &db_state, &effective_tz).await {
         Ok(res) => res,
         Err(e) => {
             set_last_error(&db_state, Some(&e));
@@ -1376,7 +1397,7 @@ pub async fn gcal_sync_now(
             status.horizon_weeks,
             status.session_duration_min,
             tz,
-            &status.timezone,
+            &effective_tz,
         )?;
         desired.extend(class_events);
     }
@@ -1549,6 +1570,143 @@ pub async fn gcal_sync_now(
     Ok(summary)
 }
 
+#[tauri::command]
+pub async fn gcal_clear_calendar(
+    db_state: State<'_, DbState>,
+    sync_state: State<'_, GcalSyncState>,
+) -> Result<usize, String> {
+    let _guard = sync_state.sync_lock.lock().await;
+
+    let status = load_status_from_db(&db_state)?;
+    if !status.connected {
+        return Err("Google Calendar is not connected.".to_string());
+    }
+
+    let cal_id = match status.calendar_id {
+        Some(id) if !id.trim().is_empty() => id,
+        _ => {
+            let conn = db_state
+                .conn
+                .lock()
+                .map_err(|_| "Database lock poisoned".to_string())?;
+            let _ = conn.execute("DELETE FROM calendar_sync_map", []);
+            let _ = remove_setting(&conn, KEY_LAST_ERROR);
+            return Ok(0);
+        }
+    };
+
+    let client = build_http_client()?;
+    let cal_encoded = urlencoding_path(&cal_id);
+
+    let mut event_ids: Vec<String> = Vec::new();
+    let mut page_token: Option<String> = None;
+
+    loop {
+        let mut list_url = format!(
+            "{GOOGLE_CAL_API}/calendars/{cal_encoded}/events?maxResults=250&singleEvents=false"
+        );
+        if let Some(ref pt) = page_token {
+            list_url.push_str("&pageToken=");
+            list_url.push_str(&urlencoding_path(pt));
+        }
+
+        let resp = match gcal_request(&client, &db_state, Method::GET, &list_url, None).await {
+            Ok(r) => r,
+            Err(e) => {
+                set_last_error(&db_state, Some(&e));
+                return Err(e);
+            }
+        };
+
+        if resp.status() == StatusCode::NOT_FOUND || resp.status() == StatusCode::GONE {
+            let conn = db_state
+                .conn
+                .lock()
+                .map_err(|_| "Database lock poisoned".to_string())?;
+            let _ = remove_setting(&conn, KEY_CALENDAR_ID);
+            let _ = conn.execute("DELETE FROM calendar_sync_map", []);
+            let _ = remove_setting(&conn, KEY_LAST_ERROR);
+            return Ok(0);
+        }
+
+        if !resp.status().is_success() {
+            let st = resp.status();
+            let txt = resp.text().await.unwrap_or_default();
+            let msg = format!("Failed to list Google Calendar events ({st}): {txt}");
+            set_last_error(&db_state, Some(&msg));
+            return Err(msg);
+        }
+
+        let val: serde_json::Value = resp
+            .json()
+            .await
+            .map_err(|e| format!("Failed to parse calendar events list: {e}"))?;
+
+        if let Some(items) = val.get("items").and_then(|v| v.as_array()) {
+            for item in items {
+                if let Some(id) = item.get("id").and_then(|v| v.as_str()) {
+                    event_ids.push(id.to_string());
+                }
+            }
+        }
+
+        match val.get("nextPageToken").and_then(|v| v.as_str()) {
+            Some(tok) if !tok.is_empty() => page_token = Some(tok.to_string()),
+            _ => break,
+        }
+    }
+
+    let mut deleted = 0_usize;
+    let mut errors: Vec<String> = Vec::new();
+
+    for ev_id in event_ids {
+        let ev_encoded = urlencoding_path(&ev_id);
+        let del_url = format!("{GOOGLE_CAL_API}/calendars/{cal_encoded}/events/{ev_encoded}");
+        match gcal_request(&client, &db_state, Method::DELETE, &del_url, None).await {
+            Ok(resp)
+                if resp.status().is_success()
+                    || resp.status() == StatusCode::NOT_FOUND
+                    || resp.status() == StatusCode::GONE =>
+            {
+                deleted += 1;
+            }
+            Ok(resp) => {
+                errors.push(format!("Delete '{ev_id}' failed ({})", resp.status()));
+            }
+            Err(e) => {
+                if e == SESSION_EXPIRED_MSG {
+                    set_last_error(&db_state, Some(&e));
+                    return Err(e);
+                }
+                errors.push(format!("Delete '{ev_id}': {e}"));
+            }
+        }
+    }
+
+    {
+        let conn = db_state
+            .conn
+            .lock()
+            .map_err(|_| "Database lock poisoned".to_string())?;
+        conn.execute("DELETE FROM calendar_sync_map", [])
+            .map_err(|e| format!("Failed to clear calendar sync map: {e}"))?;
+        if errors.is_empty() {
+            let _ = remove_setting(&conn, KEY_LAST_ERROR);
+        } else {
+            let _ = write_setting(&conn, KEY_LAST_ERROR, &errors[0]);
+        }
+    }
+
+    if !errors.is_empty() {
+        return Err(format!(
+            "Cleared {deleted} event(s), but encountered error: {}",
+            errors[0]
+        ));
+    }
+
+    Ok(deleted)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1564,6 +1722,7 @@ mod tests {
                 lesson_id: "opaque_1".to_string(),
                 title: "Greeting".to_string(),
                 lesson_type: "Speaking".to_string(),
+                sub_points: vec!["TB pp. 21-26".to_string(), "Say hello politely".to_string()],
             },
             FlattenedLesson {
                 index: 1,
@@ -1573,6 +1732,7 @@ mod tests {
                 lesson_id: "opaque_2".to_string(),
                 title: "Present Simple".to_string(),
                 lesson_type: "Grammar".to_string(),
+                sub_points: vec!["Affirmative, negative, questions".to_string()],
             },
         ]
     }
@@ -1659,8 +1819,13 @@ mod tests {
         assert_eq!(events.len(), 2);
         assert!(events[0].title.starts_with("✓ TC-1 — Greeting"));
         assert_eq!(events[0].session_date, "2026-12-28");
+        assert_eq!(events[0].start_iso, "2026-12-28T08:30:00");
+        assert_eq!(events[0].end_iso, "2026-12-28T09:25:00");
+        assert!(events[0].description.contains("Target Points:\n• TB pp. 21-26\n• Say hello politely"));
         assert!(events[1].title.starts_with("[Carry-over] TC-1 — Present Simple"));
         assert_eq!(events[1].session_date, "2027-01-04");
+        assert_eq!(events[1].start_iso, "2027-01-04T08:30:00");
+        assert!(events[1].description.contains("Target Points:\n• Affirmative, negative, questions"));
         assert!(events[1].description.contains("Resources: Grammar Slides"));
         assert!(!events[1].description.contains("C:\\"));
     }

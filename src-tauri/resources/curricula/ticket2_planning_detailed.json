@@ -9,22 +9,38 @@
           {
             "lesson_id": "ticket2_w1_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 12–17",
+              "Introduce unit theme: The Gifts of Youth",
+              "S: Talking about talents, gifts and performances of youth"
+            ]
           },
           {
             "lesson_id": "ticket2_w1_l2",
             "title": "Vocabulary: Qualities of youth, talent",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Qualities of youth: talent, vigour, audacity, ambition…",
+              "Word formation: noun → adjective (vigour / vigorous)"
+            ]
           },
           {
             "lesson_id": "ticket2_w1_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Panel discussion: what matters to teenagers (listen & guess, details)"
+            ]
           },
           {
             "lesson_id": "ticket2_w1_l4",
             "title": "Functions: Expressing opinions, agreeing",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing opinions",
+              "Agreeing & disagreeing"
+            ]
           }
         ]
       },
@@ -34,22 +50,36 @@
           {
             "lesson_id": "ticket2_w2_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Four gifted youths (take notes, fact vs opinion, infer meaning)"
+            ]
           },
           {
             "lesson_id": "ticket2_w2_l2",
             "title": "Grammar: Infinitive & gerund",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Infinitive & gerund (forms, verb patterns, uses)"
+            ]
           },
           {
             "lesson_id": "ticket2_w2_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: managing time & timetables",
+              "Culture: gifted people across cultures",
+              "Grammar practice & language check"
+            ]
           },
           {
             "lesson_id": "ticket2_w2_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A descriptive paragraph about a gifted person"
+            ]
           }
         ]
       }
@@ -65,22 +95,38 @@
           {
             "lesson_id": "ticket2_w4_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 18–24",
+              "Introduce unit theme: Humour",
+              "S: Talking about humor and favorite comedians"
+            ]
           },
           {
             "lesson_id": "ticket2_w4_l2",
             "title": "Vocabulary: Humor lexis, positive/negative emotions",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Humor lexis: witty, kidding, impression, silly…",
+              "Positive vs negative emotions; good / bad mood expressions"
+            ]
           },
           {
             "lesson_id": "ticket2_w4_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Radio chat with a retired comedian (gist, details, contractions)"
+            ]
           },
           {
             "lesson_id": "ticket2_w4_l4",
             "title": "Functions: Expressing lack of understanding, requests",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing lack of understanding",
+              "Asking for clarification; making requests"
+            ]
           }
         ]
       },
@@ -90,22 +136,36 @@
           {
             "lesson_id": "ticket2_w5_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "The benefits of humor (writer's attitude, sequence, reference)"
+            ]
           },
           {
             "lesson_id": "ticket2_w5_l2",
             "title": "Grammar: Modals (present and past)",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Modals, present and past (must, can't, had to, should have…)"
+            ]
           },
           {
             "lesson_id": "ticket2_w5_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: learning vocabulary effectively",
+              "Culture: Chaplin & Mr Bean",
+              "Check Your Progress: Units 1 & 2 (TB p. 24)"
+            ]
           },
           {
             "lesson_id": "ticket2_w5_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A story about a funny incident"
+            ]
           }
         ]
       }
@@ -121,22 +181,38 @@
           {
             "lesson_id": "ticket2_w7_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 25–30",
+              "Introduce unit theme: Formal, Informal & Non-formal Education",
+              "S: Discussion on education and illiteracy in Morocco"
+            ]
           },
           {
             "lesson_id": "ticket2_w7_l2",
             "title": "Vocabulary: Types of education, literacy",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Types of education: formal, non-formal, vocational, inclusive…",
+              "Literacy, dropouts, e-learning, compulsory, boarding school",
+              "Word definition & word forms"
+            ]
           },
           {
             "lesson_id": "ticket2_w7_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Interview with the Chairman of UNESCO (predictions, details)"
+            ]
           },
           {
             "lesson_id": "ticket2_w7_l4",
             "title": "Functions: Expressing purpose",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing purpose (so that, so as to, in order to…)"
+            ]
           }
         ]
       },
@@ -146,22 +222,36 @@
           {
             "lesson_id": "ticket2_w8_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Illiteracy survey & graphs (skim, main idea, scan)"
+            ]
           },
           {
             "lesson_id": "ticket2_w8_l2",
             "title": "Grammar: Past perfect",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Past perfect (uses; contrast with the past simple)"
+            ]
           },
           {
             "lesson_id": "ticket2_w8_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: the SQ4R reading method",
+              "Culture: literacy in England & the USA",
+              "Grammar practice & language check"
+            ]
           },
           {
             "lesson_id": "ticket2_w8_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A report on an educational issue"
+            ]
           }
         ]
       }
@@ -177,22 +267,37 @@
           {
             "lesson_id": "ticket2_w10_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 31–38",
+              "Introduce unit theme: Sustainable Development",
+              "S: Talking about sustaining development"
+            ]
           },
           {
             "lesson_id": "ticket2_w10_l2",
             "title": "Vocabulary: Social, economic issues, renewable energy",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Social, economic and environmental issues; renewable energy, civil society",
+              "Confusing words (capital / capitol), collocations & idioms"
+            ]
           },
           {
             "lesson_id": "ticket2_w10_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Dr Okpala on rural–urban linkage (summarise, take notes)"
+            ]
           },
           {
             "lesson_id": "ticket2_w10_l4",
             "title": "Functions: Expressing cause & effect",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing cause & effect (due to, because of, as a result…)"
+            ]
           }
         ]
       },
@@ -202,22 +307,36 @@
           {
             "lesson_id": "ticket2_w11_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Interview on NGOs: Zakoura & DABA 2007 (survey, skim, transfer information)"
+            ]
           },
           {
             "lesson_id": "ticket2_w11_l2",
             "title": "Grammar: Future perfect",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Future perfect (will have + past participle)"
+            ]
           },
           {
             "lesson_id": "ticket2_w11_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: navigating the Internet",
+              "Project: booklet on education for SD",
+              "Check Your Progress: Units 3 & 4 (TB p. 38)"
+            ]
           },
           {
             "lesson_id": "ticket2_w11_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A letter of application for a project grant"
+            ]
           }
         ]
       }
@@ -233,22 +352,38 @@
           {
             "lesson_id": "ticket2_w13_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 39–47",
+              "Introduce unit theme: Women and Power",
+              "S: Talking about women, power and their changing status"
+            ]
           },
           {
             "lesson_id": "ticket2_w13_l2",
             "title": "Vocabulary: Women's roles, emancipation",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Women's roles & conditions: family code, emancipation, polygamy",
+              "Noun suffixes: –ation, –ment, –ance/ence, –ism, –ity",
+              "Word association & word definition"
+            ]
           },
           {
             "lesson_id": "ticket2_w13_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Interview with Loubna Skalli (details, note-taking)"
+            ]
           },
           {
             "lesson_id": "ticket2_w13_l4",
             "title": "Functions: Expressing addition & concession",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing addition & concession (although, despite, moreover…)"
+            ]
           }
         ]
       },
@@ -258,22 +393,36 @@
           {
             "lesson_id": "ticket2_w14_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Four women leaders: Merkel, El Moutawakel, Ebadi, Thatcher (predict, scan, recall)"
+            ]
           },
           {
             "lesson_id": "ticket2_w14_l2",
             "title": "Grammar: Passive voice",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Passive voice: all tenses and passive with modals"
+            ]
           },
           {
             "lesson_id": "ticket2_w14_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: thinking critically",
+              "Culture: women stereotypes across cultures",
+              "Grammar practice & language check"
+            ]
           },
           {
             "lesson_id": "ticket2_w14_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A book review (model: \"The Last Chapter\")"
+            ]
           }
         ]
       }
@@ -289,22 +438,38 @@
           {
             "lesson_id": "ticket2_w16_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 53–59",
+              "Introduce unit theme: Cultural Values",
+              "S: Talking about cultural issues and values"
+            ]
           },
           {
             "lesson_id": "ticket2_w16_l2",
             "title": "Vocabulary: Values, cultural diversity",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Values and their antonyms; global citizenship, cultural diversity",
+              "Collocations, polysemy of \"value\", word definitions"
+            ]
           },
           {
             "lesson_id": "ticket2_w16_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Mini-lecture on culture shock: the four stages"
+            ]
           },
           {
             "lesson_id": "ticket2_w16_l4",
             "title": "Functions: Defining, complaining & apologising",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Defining",
+              "Complaining & apologising"
+            ]
           }
         ]
       },
@@ -314,22 +479,36 @@
           {
             "lesson_id": "ticket2_w17_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Two culture-shock stories: Morocco & the Dominican Republic (browse, compare)"
+            ]
           },
           {
             "lesson_id": "ticket2_w17_l2",
             "title": "Grammar: Phrasal verbs",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Phrasal verbs (apply for, turn down, put up with, hand in…)"
+            ]
           },
           {
             "lesson_id": "ticket2_w17_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: keeping records of your learning",
+              "Culture: Indian manners",
+              "Check Your Progress: Units 5 & 6 (TB p. 59)"
+            ]
           },
           {
             "lesson_id": "ticket2_w17_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An informal letter about cultural specificities"
+            ]
           }
         ]
       }
@@ -345,22 +524,37 @@
           {
             "lesson_id": "ticket2_w19_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 60–64",
+              "Introduce unit theme: Citizenship",
+              "S: Talking about the pillars of citizenship and good citizens"
+            ]
           },
           {
             "lesson_id": "ticket2_w19_l2",
             "title": "Vocabulary: Rights, volunteering, lobbying",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Rights & responsibilities: volunteering, lobbying, censorship, trade union",
+              "Word association & idiomatic expressions"
+            ]
           },
           {
             "lesson_id": "ticket2_w19_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "A committed song on citizenship & the environment (listen & guess, gap-fill)"
+            ]
           },
           {
             "lesson_id": "ticket2_w19_l4",
             "title": "Functions: Asking for and giving advice",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Asking for and giving advice"
+            ]
           }
         ]
       },
@@ -370,22 +564,36 @@
           {
             "lesson_id": "ticket2_w20_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "A school built by volunteers (cause vs consequence, drawing conclusions)"
+            ]
           },
           {
             "lesson_id": "ticket2_w20_l2",
             "title": "Grammar: Reported speech",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Reported speech: statements, questions & commands (present and past)"
+            ]
           },
           {
             "lesson_id": "ticket2_w20_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: studying in groups",
+              "Culture: British culture & the citizenship test",
+              "Mini-project: class survey on citizenship"
+            ]
           },
           {
             "lesson_id": "ticket2_w20_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "Filling in an application form for voluntary work"
+            ]
           }
         ]
       }
@@ -401,22 +609,37 @@
           {
             "lesson_id": "ticket2_w22_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 65–72",
+              "Introduce unit theme: International Organisations",
+              "S: Discussing the relevance of international organisations"
+            ]
           },
           {
             "lesson_id": "ticket2_w22_l2",
             "title": "Vocabulary: Acronyms, charter, diplomacy",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Acronyms: UNESCO, UNICEF, UNHCR, WHO, FAO, ICRC",
+              "Jargon: charter, resolution, sanctions, diplomacy, violation"
+            ]
           },
           {
             "lesson_id": "ticket2_w22_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Kofi Annan's farewell speech: the five lessons (note-taking)"
+            ]
           },
           {
             "lesson_id": "ticket2_w22_l4",
             "title": "Functions: Responding to good and bad news",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Responding to good and bad news"
+            ]
           }
         ]
       },
@@ -426,22 +649,36 @@
           {
             "lesson_id": "ticket2_w23_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Greenpeace, ICRC, UNICEF, Transparency International (transfer information, details)"
+            ]
           },
           {
             "lesson_id": "ticket2_w23_l2",
             "title": "Grammar: Linking words",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Linking words (because, although, despite, consequently, whereas…)"
+            ]
           },
           {
             "lesson_id": "ticket2_w23_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: memory techniques & mind-maps",
+              "Culture: attitudes towards the UN",
+              "Check Your Progress: Units 7 & 8 (TB p. 72)"
+            ]
           },
           {
             "lesson_id": "ticket2_w23_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "A formal e-mail to the UN Secretary General"
+            ]
           }
         ]
       }
@@ -457,22 +694,38 @@
           {
             "lesson_id": "ticket2_w25_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 73–78",
+              "Introduce unit theme: Advances in Science & Technology",
+              "S: Talking about scientific and technological inventions"
+            ]
           },
           {
             "lesson_id": "ticket2_w25_l2",
             "title": "Vocabulary: Branches of science, prefixes",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Branches of science & technology; names of inventions",
+              "Prefixes: inter–, super–, under–, over–; word formation",
+              "Collocations: side effects, genetically engineered…"
+            ]
           },
           {
             "lesson_id": "ticket2_w25_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Poem \"Give Me a Simple Life\" (attitude to modern life)"
+            ]
           },
           {
             "lesson_id": "ticket2_w25_l4",
             "title": "Functions: Expressing certainty & uncertainty",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing certainty & uncertainty"
+            ]
           }
         ]
       },
@@ -482,22 +735,37 @@
           {
             "lesson_id": "ticket2_w26_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "Biotechnology: benefits & risks (define a concept, read for details)"
+            ]
           },
           {
             "lesson_id": "ticket2_w26_l2",
             "title": "Grammar: Conditional type 3, wish/if only",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Conditional type 3",
+              "Wish / if only (present and past)"
+            ]
           },
           {
             "lesson_id": "ticket2_w26_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: taking notes (the 3Rs)",
+              "Culture: digital culture & online games",
+              "Mini-project: presentation on an invention (optional)"
+            ]
           },
           {
             "lesson_id": "ticket2_w26_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An expository article on modern mobile phones"
+            ]
           }
         ]
       }
@@ -513,22 +781,37 @@
           {
             "lesson_id": "ticket2_w28_l1",
             "title": "Unit Theme Intro",
-            "type": "Intro"
+            "type": "Intro",
+            "sub_points": [
+              "Teacher's Book pp. 79–87",
+              "Introduce unit theme: Brain Drain",
+              "S: Discussing brain drain and emigration"
+            ]
           },
           {
             "lesson_id": "ticket2_w28_l2",
             "title": "Vocabulary: Skilled workers, low pay",
-            "type": "Vocabulary"
+            "type": "Vocabulary",
+            "sub_points": [
+              "Brain drain lexis: skilled workers, low pay, tempting salaries",
+              "Prefixes, collocations & word formation"
+            ]
           },
           {
             "lesson_id": "ticket2_w28_l3",
             "title": "Listening Comprehension",
-            "type": "Listening"
+            "type": "Listening",
+            "sub_points": [
+              "Interview with Dr Philip Emeagwali (details, recall)"
+            ]
           },
           {
             "lesson_id": "ticket2_w28_l4",
             "title": "Functions: Expressing regret",
-            "type": "Functions"
+            "type": "Functions",
+            "sub_points": [
+              "Expressing regret (if only, should have, I regret…)"
+            ]
           }
         ]
       },
@@ -538,22 +821,36 @@
           {
             "lesson_id": "ticket2_w29_l1",
             "title": "Reading Comprehension",
-            "type": "Reading"
+            "type": "Reading",
+            "sub_points": [
+              "The migration of graduates (cause & effect; fact, example or opinion)"
+            ]
           },
           {
             "lesson_id": "ticket2_w29_l2",
             "title": "Grammar: Relative clauses",
-            "type": "Grammar"
+            "type": "Grammar",
+            "sub_points": [
+              "Restrictive & non-restrictive relative clauses (who, which, whose)"
+            ]
           },
           {
             "lesson_id": "ticket2_w29_l3",
             "title": "Grammar Practice / Language Check",
-            "type": "Flex"
+            "type": "Flex",
+            "sub_points": [
+              "Study Skills: exam strategy \"PIRATS\"",
+              "Culture: skilled workers living abroad",
+              "Check Your Progress: Units 9 & 10 (TB p. 87)"
+            ]
           },
           {
             "lesson_id": "ticket2_w29_l4",
             "title": "Writing (Drafting)",
-            "type": "Writing"
+            "type": "Writing",
+            "sub_points": [
+              "An argumentative essay: for or against brain drain"
+            ]
           }
         ]
       }
